@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Windows x64 playtest 0.5.0
+Steel & Standards 0.6.0
 
 ## Quick start
 
@@ -38,7 +38,13 @@ Each crest shows the number still standing, including human captains. You have 9
 
 ### Rival houses
 
-In the gallery, click the arrows, press **F** or **Shift + F**, or use the triggers to change difficulty. Recruit sends smaller raids with longer breaks. Standard keeps reserves and competes for supplies. Veteran watches your departures. Imperial can feint at the gate, send flankers or call the raid back to protect its own standard. Scouts relay temporary sightings to their own house. Rivals can race for a drop, try to catch returning haulers, block both supply roads or turn a noisy assault into a climb on the flank. A badly depleted force can withdraw. An exposed breach may convince survivors to send a fresh runner instead.
+In the gallery, click the arrows, press **F** or **Shift + F**, or use the triggers to change difficulty. **Recruit** sends smaller raids with longer breaks. **Standard** keeps reserves and competes for supplies.
+
+**Veteran** and **Imperial** send single scouts to watch the roads. Catch one away from its column for a duel. When a House has a full roster, expect seven or more attackers on Veteran and eight or more on Imperial. The main body forms up near a road fork. Break up the march before the gate crew, shields and climbers can attack together. A depleted House may send fewer.
+
+Look up before you charge. Bowmen take the walls while the garrison forms a line at the gate. Pull the guard to one side, send climbers over the other wall and leave room for your own spears. A broken gate can leave a second line on the hall steps. A raid can also cut a supply road or hit a returning load. Imperial can feint before storming a flank. Scouts share what they see with their own House. Sightings expire.
+
+Watch the return journey. Two escorts stay close to a stolen standard and the rest cover the flanks. An army already committed far from home can trust its garrison to answer an alarm. A successful invader remembers the road back and may return to a weakened House.
 
 Difficulty changes the mix of trained fighters and how the house responds to intelligence. An inexperienced fighter is slower to react, less accurate and easier to draw out of guard. An experienced fighter can time a parry, evade or counter. Even Champions can read a swing late or pass up a counter. They make one decision per visible threat. Switch your attack and vary the timing to avoid giving them a familiar rhythm. A tired guard leaves openings. Against their swords, a spear can draw a sidestep. Recover your point before they get inside it. Equipment and supplies still set damage and health.
 
@@ -54,7 +60,7 @@ Your house wins when it brings four enemy standards back to its keep. They can c
 
 ### When a house falls
 
-A House falls when a capture takes its last five followers. You join them in service to the conquering House. Use **Group 1** to direct that company and look for your new colors on the map. Native captains still command the whole House. Living captains keep their gear and position. If you died before the capture, your 30-second timer continues and you return at the new keep.
+A House falls when a capture takes its last five followers. Both players see the two crests and the name of the conqueror, even while waiting to respawn. The announcement waits for you to close any open panel. If your own House falls, you and the last five followers enter the conqueror’s service. Use **Group 1** to direct that company and look for your new colors on the map. Native captains still command the whole House. Living captains keep their gear and position. If you died before the capture, your 30-second timer continues and you return at the new keep.
 
 After the fourth return, the ArchGovernor crowns the winning House's native captain with the most personal returns. A tied score favors the earlier seat. An AI fighter can receive the crown for a House without a native captain. Press **Space** or controller **A** to skip the procession.
 
@@ -111,39 +117,45 @@ The **Arms** branch improves your fighting skills. Your captain keeps those skil
 
 Click a perk and **Learn**. Or move with the left stick or D-pad, then press **A**. **B** backs out. P1 can also use WASD and Enter. P2 uses arrows, Num 3 and Num 2. To rebind the shortcut, use **R** or P2 **Num 0** in the tree. Reset once per match beside a safe friendly equipment chest with **X** twice, P2 **Num 6** twice, or the Reset and Confirm buttons. Stay clear of combat for five seconds first.
 
-**House Power has 15 levels.** The number above your crest gives your level and Power. The gold half of the rim fills from the current threshold to the next. At 60 Power you are level 4 and 10 of the way through a 25-point interval. Check your armor grade in your inventory. Open **Map → Power** to see how your House compares and what the next level grants.
+**House Power has 18 levels.** The number above your crest gives your level and Power. The gold half of the rim fills from the current threshold to the next. At 60 Power you are halfway from level 3 to level 4. Check your armor grade in your inventory. Open **Map → Power** to compare Houses and see the next bonus.
 
 Take ground early and keep pressing once the roads are secure. A held post adds 1 Power per uncontested minute after the initial hold. Neutral posts and holding income can bring a House up to level 4. After that they can fill the ring to one point short of promotion. **Win a drop or take the fight to a rival to finish each promotion.**
 
 | Action | Power | How to earn it |
 | --- | ---: | --- |
 | Secure a watchpost | 15 | Keep it uncontested for 15 seconds after capture. Taking an enemy post can finish a promotion. |
-| Open a regional shipment | 15 | Hold the seal until the chest opens. |
-| Win Five Crossings | 25 | Contest the central drop. |
+| Open a regional shipment | 20 / 25 / 30 / 35 | The four grades of beam pay progressively more. |
+| Win Five Crossings | 35 / 40 / 45 / 50 | The central drop pays 15 more than a regional one of that grade. |
+| Take a contested drop | +10 | Start your seal within 24 seconds of a rival’s interrupted attempt. They must have worked for at least half a second. |
 | Win on enemy ground | 5 | Defeat a fighter within 125 m of their keep or 32 m of their post. The same victim pays your House once per 100 seconds. |
 | Breach a rival castle | 30 outer / 20 hall | Break each gate. Each has a separate three-minute reward cooldown. |
 | Return plunder | 15 | Bring stolen goods back through your gate. The same rival pays once per three minutes. |
 | Capture an enemy standard | 40 | Get it home. Four captures win the game. |
 
-Active captain participation adds 5 Power to the post or shipment award and 25 personal XP for each qualifying captain. Open a seal yourself or spend at least three seconds within 12 m as an ally opens it. A House at least two levels behind may earn another 5 Power on an offensive objective once per two minutes. Trading the same post over and over has a cooldown.
+A captain who helps secure a post or drop adds 5 Power to the House award. That bonus applies once even if both help. Each qualifying captain gets 25 proficiency. **A captain who opens a contested shipment gets 40 proficiency instead.** Open it yourself or cover the opener within 12 m for the final three seconds. A House at least two levels behind may earn another 5 Power on an offensive objective once per two minutes. Trading the same post over and over has a cooldown.
+
+Search fallen enemies. A captain who recovers a grade III or better weapon or suit from an enemy killed by a rival earns **10 proficiency**. One trophy award per casualty. Swapping spare gear into the bag cannot earn it again.
 
 | Level | Power | House HP bonus with 10+ food | Max HP with 50 food | Damage against fighters | Forge milestone |
 | ---: | ---: | ---: | ---: | ---: | --- |
 | 1 | 0 | +0 | 125 | +0% | Grade II |
-| 2 | 15 | +4 | 129 | +4% | — |
-| 3 | 30 | +8 | 133 | +8% | III after 3 jobs |
-| 4 | 50 | +12 | 137 | +12% | — |
-| 5 | 75 | +16 | 141 | +16% | — |
-| 6 | 105 | +25 | 150 | +20% | IV after 8 jobs |
-| 7 | 140 | +34 | 159 | +24% | — |
-| 8 | 185 | +43 | 168 | +28% | — |
-| 9 | 240 | +53 | 178 | +32% | — |
-| 10 | 305 | +64 | 189 | +36% | — |
-| 11 | 385 | +76 | 201 | +40% | — |
-| 12 | 480 | +89 | 214 | +44% | V armor after 16 jobs |
-| 13 | 600 | +103 | 228 | +48% | — |
-| 14 | 750 | +118 | 243 | +52% | — |
-| 15 | 950 | +135 | 260 | +56% | — |
+| 2 | 20 | +4 | 129 | +4% | — |
+| 3 | 45 | +8 | 133 | +8% | III after 3 jobs |
+| 4 | 75 | +12 | 137 | +12% | — |
+| 5 | 115 | +16 | 141 | +16% | — |
+| 6 | 165 | +25 | 150 | +20% | IV after 8 jobs |
+| 7 | 225 | +34 | 159 | +24% | — |
+| 8 | 300 | +43 | 168 | +28% | — |
+| 9 | 390 | +53 | 178 | +32% | — |
+| 10 | 500 | +64 | 189 | +36% | — |
+| 11 | 630 | +76 | 201 | +40% | — |
+| 12 | 780 | +89 | 214 | +44% | V armor after 16 jobs |
+| 13 | 950 | +103 | 228 | +48% | — |
+| 14 | 1150 | +118 | 243 | +52% | — |
+| 15 | 1380 | +135 | 260 | +56% | — |
+| 16 | 1650 | +152 | 277 | +60% | — |
+| 17 | 1960 | +170 | 295 | +64% | — |
+| 18 | 2320 | +190 | 315 | +68% | — |
 
 Each completed automatic job counts once, including arrows. The forge can turn out a full Tier V suit at level 12 once it has completed 16 jobs. Recovered V suits require level 12 to wear. Your first Imperial suits go into the vault, one per local captain, before the smith begins fitting troops. Mark a rider on the Roles tab or give an archer a bow to set their specialty. Weapons cap at IV. House damage applies to rival fighters. Animals and structures keep their usual durability.
 
@@ -180,6 +192,10 @@ A full draw takes about a second. Move in any direction while holding aim. Relea
 
 **Forcing an entry.** The outer gate has 800 HP. Break it or go over the walls. A second gate with 500 HP defends the standard hall at the top of the stairs. Aim **Attack point** at a door or use **Attack nearby** with a clear approach. Hammers, axes and greatswords excel at breaching. Leave room to swing.
 
+**Reading an assault.** A patrol can watch a road or lure your guards out. Once a raiding party gets two fighters up to the entrance with a clear view of the gate, they commit to the attack. A reserve can pick up the job if the first fighters fall. Survivors advance through the courtyard to attack the inner door. A stolen standard or an urgent threat at their own keep can still pull them away. Moving your own standard inside the keep won’t make them abandon the gate.
+
+**Spotting a hauler.** A filled leather pouch moves with the carrier’s belt. It can mean food, timber, iron, stolen goods or a soldier’s spare equipment. Intercept the carrier before the goods reach their keep.
+
 **Reading an open door.** Defenders can pass through either friendly gate. A glowing crest across an opening means the gate still blocks you. Strike the field to damage the gate. When your outer gate falls, available sentries can fall back behind the hall doors. Try **Retreat** to bring your party back inside. All starting standards are now in the hall or its upper galleries.
 
 **Raiding inside.** Reach an enemy store on foot and interact with **E**, **X** or **Num 3**. Stand your ground for three seconds to take up to nine food or one available piece of gear. Disrupt the forge in four seconds to take up to two spare timber or iron and stop production for up to 45 seconds. A smith can clear sabotage early with three strikes. Get your prize home. If you fall, either side can recover the bag. Eligible plunder scores House Power once per rival every three minutes. Armory raids supply the item alone.
@@ -197,7 +213,7 @@ Stand beside the saddle. Tap **E**, gamepad **X** or **Num 3** for keyboard play
 
 Hold **S** or pull back on the left stick to back up. Steer with a diagonal. The horse slows before changing direction. Walking gives shorter steps. Dismount inside your own castle and leave the horse still for 15 seconds. It will trot to a free stall on the east lawn and back into the bay. Taking the saddle interrupts the return. A new scare restarts the wait. The horse icon marks your stable on the local compass. The map lists how many of the 20 bays are occupied.
 
-**Water.** The horse snorts, rears once and steps back at the bank. Let go of forward, turn away, or reverse. You can ride across bridges. Dismount on dry ground to swim.
+**Water.** Horses can wade through water up to 70 cm deep. At deeper channels, the horse snorts, rears once and steps back. Turn, reverse, or take a bridge. Dismount on dry ground to swim.
 
 **Field riders.** Watch the roads out of the gate. Scouts, patrols, collectors and raiders can take a free horse on a longer run. Automatic assignments keep the original near-gate horse free for your captain. Collectors dismount to pack a stack or search a fallen enemy and can retrieve the horse for the trip home. Mark wood, iron or a bag and order **Forage** or **Gather**, even with a rider selected. To take a castle, mark an enemy door or aim inside the walls and choose **Field → Attack point**. Even soldiers you ordered to mount will step down for the assault. Runners take a clear breach straight ahead. Flankers can still go over the wall. **Dismount** takes priority over automatic remounting.
 
@@ -232,9 +248,9 @@ Open Orders again and point at **Hunt** to check progress. **Inbound** shows foo
 
 Both orders repeat after delivery. Hunters who run out of local deer wait at home for another trail while they have ammunition. Gatherers stop when there is no patch left within reach. Food above 50 stays in reserve. A house of 21 consumes about 4.3 food per minute. Select the party and use **Retreat to castle** to recall them.
 
-Look below your three bars for food, timber and iron, in that order. The wheat icon turns orange when food runs low. Every two food add 1 maximum HP across the map, up to +25 at 50 food. The red bar shows your share of current maximum health. See **Map → Power** for the separate bonuses from food and House level. At full stock a level 1 fighter can recover to **125 HP**, a level 6 fighter to **150**, a level 12 fighter to **214** and a level 15 fighter to **260**. Both captains and the entire House benefit.
+Look below your three bars for food, timber and iron, in that order. The wheat icon turns orange when food runs low. Every two food add 1 maximum HP across the map, up to +25 at 50 food. The red bar shows your share of current maximum health. See **Map → Power** for the separate bonuses from food and House level. At full stock a level 1 fighter can recover to **125 HP**, a level 6 fighter to **150**, a level 12 fighter to **214**, a level 15 fighter to **260** and a level 18 fighter to **315**. Both captains and the entire House benefit.
 
-Below 10 food, your House health bonus scales with your supplies, rounded down. A level 15 House with 5 food has 100 base HP, 2 from food and 67 from level for **169 HP**. Deliveries raise the ceiling. Get clear of combat to recover. Losing supplies leaves earned Power intact.
+Below 10 food, your House health bonus scales with your supplies, rounded down. A level 18 House with 5 food has 100 base HP, 2 from food and 95 from level for **197 HP**. Deliveries raise the ceiling. Get clear of combat to recover. Losing supplies leaves earned Power intact.
 
 **When the pantry runs dry**, you have a minute to get food home. You then lose 1 current and maximum HP every six seconds, up to 15 HP. Hunger alone cannot kill you. Feeding the house restores one lost point of maximum health every three seconds. Deliver at least three food or keep the house fed for 30 seconds to reset the grace period.
 
@@ -307,7 +323,7 @@ A gold signal follows your stolen standard. The distance and screen-edge arrow l
 
 Tap **middle mouse**, **N**, **R3** or player two’s **O** to lock on. Aim toward another visible enemy and tap again to switch. A second tap with no other target releases the lock. Hold for 0.36 seconds to release at any time. While locked, move sideways to circle your opponent and use the mouse or right stick to adjust aim. Walls, hiding in cover and distance can break the lock. Attacks still need contact.
 
-**Pace your swings.** A light cut costs 6 stamina, a running stroke 8 and a heavy 15 at House level 1. The cost falls each level to 4, about 5.3 and 10 at level 15. Holding to turn a cut into a heavy spends only the difference. Leave some stamina for the dodge after a missed lunge.
+**Pace your swings.** A light cut costs 6 stamina, a running stroke 8 and a heavy 15 at House level 1. The cost falls each level to about 3.6, 4.8 and 8.9 at level 18. Holding to turn a cut into a heavy spends only the difference. Leave some stamina for the dodge after a missed lunge.
 
 **Tap to cut.** The first movement starts on the press. Hold for about a quarter-second to commit to a heavy strike. A guard or dodge in the first instant can cancel a cut for stamina. During recovery the game remembers a legal next action for up to 120 ms. A well-timed sidestep moves you out of the blade’s path. Combat dodges have no automatic immunity.
 

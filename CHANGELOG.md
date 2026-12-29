@@ -1,6 +1,21 @@
-# The Institute 0.5.0 · Steel & Standards
+# The Institute 0.6.0 · Steel & Standards
 
-**Windows x64 playtest** · Changes from 0.4.10
+## Battle lines
+
+- On Veteran and Imperial, scouts travel alone. The main force gathers at the road fork. Full Houses commit a larger column, keep reserves at home and exploit weakened rivals. Bodyguards screen the stolen standard as it leaves.
+- The garrison can brace at the outer gate, reform at the hall steps and defend the last approach to the standard. Watch for archers on the wall and reserves on the flanks.
+- House Power climbs more slowly across 18 levels. The last promotion takes 2,320 Power. A fully fed House can reach 315 HP and +68% damage against fighters. Your crest tracks progress to the next level.
+- Higher-grade shipments grant more Power. Win a contested seal for another 10 Power and 40 proficiency for the opening captain. Captains can recover high-grade enemy gear for another 10 proficiency per casualty.
+
+## Through the gates
+
+- A raid that reaches a clear entrance attacks. Fallen gate crews get replacements, and surviving raiders can push up the stairs and break the second door. Each blow still takes time, stamina and a clear path to the gate.
+- Feints and supply ambushes still happen. After a failed diversion, look out for a direct assault. Moving your own standard inside the keep won’t stop an attack.
+- Each House conquest gets a dedicated announcement on both screens. You can see it while waiting to respawn. The results screen records who took each fallen House.
+- Ride through shallow water up to 70 cm deep. Your horse rears and checks its stride at the edge of deeper water. Mounted troops use the same limit.
+- The provisions pouch now follows your hip as you run, crouch and ride, with a little swing and weight as you stop.
+
+## From 0.4.10 to 0.5.0
 
 ### Field orders
 
@@ -19,7 +34,7 @@
 
 ## Combat and rewards
 
-- Light, running and heavy swings now cost 6, 8 and 15 stamina. At House level 15 they cost 4, about 5.3 and 10. Promoting a light attack pays only the difference.
+- Light, running and heavy swings now cost 6, 8 and 15 stamina. At House level 18 they cost about 3.6, 4.8 and 8.9. Promoting a light attack pays only the difference.
 - A cut begins on press. Early steering and a braking step help you connect at close range. A sprint gives a longer lunge. The weapon's moving edge checks for contact throughout the active part of the strike. Passing close, missing an evading target and striking cover have distinct outcomes.
 - Your damaging hits now throw bright red droplets and display the amount beside the wound. Gold sparks mark blocks, blue-white sparks mark parries and orange marks a guard break. Each player gets their own confirmation in split screen. Fixed the washed-out or missing effects on the OpenGL renderer.
 - A yellow shield signals a block opportunity. A green star marks the tighter parry. A counter can step after a recoiling opponent. A well-timed dodge still needs to take the body out of danger.
@@ -38,8 +53,8 @@
 - Crossing into home territory banks loose equipment. Your current weapons, worn kit, boots and quiver stay with you. Idle fighters at home choose upgrades from the goods your team has actually earned.
 - Equip Primary and Equip Secondary bind real weapons. Tap R or Y to swap, hold Y for inventory. Higher grades have distinct finishes. The smith cycles through arrows, a weapon and armor. Bowmen and captains refill from a common rack. A captain can work the arrow bench alongside the smith.
 - A full pack accepts higher-grade replacements in the same weapon slot. Better gear can also replace a lower loose spare. Chests show the best pieces from stock and the vault. Unissued spares remain available.
-- Food can add **25 HP** to the whole House. Levels add up to **135 HP** with 10+ food, for a maximum of **260 HP** at level 15. Health bonuses taper as the pantry empties. A minute after running out, hunger starts costing health up to 15 HP. Feed the House to recover. Collect your own deer for a temporary mobility, bow or recovery benefit.
-- House Power now has **15 levels**. Each level beyond the first gives 4% more damage against fighters. Posts give a slow income. To promote past level 4 win supplies, take enemy land, defeat a rival on their own ground, breach a gate, raid a store or capture a standard. Your crest shows Power at the top and level progress on the left.
+- Food can add **25 HP** to the whole House. Levels add up to **190 HP** with 10+ food, for a maximum of **315 HP** at level 18. Health bonuses taper as the pantry empties. A minute after running out, hunger starts costing health up to 15 HP. Feed the House to recover. Collect your own deer for a temporary mobility, bow or recovery benefit.
+- House Power now has **18 levels**. Each level beyond the first gives 4% more damage against fighters. Posts give a slow income. To promote past level 4 win supplies, take enemy land, defeat a rival on their own ground, breach a gate, raid a store or capture a standard. Your crest shows Power at the top and level progress on the left.
 - The smith unlocks grade III at level 3 after 3 jobs and IV at level 6 after 8. Level 12 allows Imperial armor V. After 16 jobs the smith makes these suits for captains and troops.
 - A turquoise marker on the minimap always points home.
 
@@ -57,7 +72,7 @@
 
 - A road horse joins the original meadow horse outside each gate. Scouts ride out to observe the enemy. Haulers can fetch a horse, ride out, dismount for a stack or enemy drop and bring the load home. You can issue a marked collection order to a mounted soldier.
 - Soldiers you ordered to mount can ride up to a gate, dismount and break it. Send them through a clear breach for the standard. Flankers can still take the wall.
-- A ridden horse checks the ground ahead, rears once and steps away from water. Steer away, reverse or take a bridge. A safe dismount places you on land.
+- A ridden horse checks the ground ahead, rears once and steps away from deep water. Steer away, reverse or take a bridge. A safe dismount places you on land.
 
 ## Performance and fixes
 
