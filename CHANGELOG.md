@@ -1,0 +1,75 @@
+# The Institute 0.5.0 · Steel & Standards
+
+**Windows x64 playtest** · Changes from 0.4.10
+
+### Field orders
+
+**Squad → Attack point** stays in the same spot on the wheel. Press **6** or **LB + A** to send selected troops straight ahead. Fighters can spot an enemy line or a gate up to 112 m away, advance into contact and fight along the route. **F** or **LB + X** still deals with local threats. **Field** and the map retain precise flanking, breaching and raiding. Unassigned sentries can return from the hall once the alarm has passed, freeing a guard to collect repair timber.
+
+## The first five minutes
+
+1. Get a field party. Hold **C / LB** and open **G / RB** while the call is expanding. You can now pick a group without pulling everyone off duty. A normal release still rallies the group.
+2. In a mixed selection, press **F / X** on the first Orders ring to pick just the archers, spears, infantry or riders. Leave a few guards at home. The smith and collectors work in the background. Try **Field → Gather** for extra help. A press on **F / X** over the order changes its priority.
+3. Fight for a pennant. Stay for the capture and the next 15 uncontested seconds. This can earn personal XP and extra House Power. Watch the supply beams for your next objective.
+4. Try a moving sword cut. Keep the opponent in view, tap guard as the green star appears and answer at once. Use **Q** and a direction to step clear of a committed strike.
+5. Spend your first point at **F7** for P1, **F5** for P2, or hold **View**. For a fast tour of the new strategy pages, tap **M / View** then **F / X** to move from Map to Power to Forge.
+
+- A split ring around your crest tracks House progress on the gold left half and Proficiency on the blue right half. The supply row always shows food, timber and iron. A gold dot below it counts unspent Proficiency points. The lit shortcut follows your current keyboard binding or shows Hold View with the overlapping-rectangles symbol on a controller.
+- Solid red diamonds on the small map show nearby enemies in sight. Hollow amber diamonds briefly show where a scout saw a group. Close contacts sit outside the player arrow.
+
+## Combat and rewards
+
+- Light, running and heavy swings now cost 6, 8 and 15 stamina. At House level 15 they cost 4, about 5.3 and 10. Promoting a light attack pays only the difference.
+- A cut begins on press. Early steering and a braking step help you connect at close range. A sprint gives a longer lunge. The weapon's moving edge checks for contact throughout the active part of the strike. Passing close, missing an evading target and striking cover have distinct outcomes.
+- Your damaging hits now throw bright red droplets and display the amount beside the wound. Gold sparks mark blocks, blue-white sparks mark parries and orange marks a guard break. Each player gets their own confirmation in split screen. Fixed the washed-out or missing effects on the OpenGL renderer.
+- A yellow shield signals a block opportunity. A green star marks the tighter parry. A counter can step after a recoiling opponent. A well-timed dodge still needs to take the body out of danger.
+- A spear threatens an opponent outside sword range. A readied point costs turning and lateral mobility. Try to get inside the point after a miss.
+- In Gate drill use **F8**, **F11** for P2 or **LB + Y** to practise against opponents of different experience. Recruits react late and make more mistakes. Champions anticipate repeats, but can misread a cut, let a counter window pass or fail to slip a spear. A tired guard costs them reactions.
+- After two matching parries, a Veteran or Champion may step in slowly and try a heavier stroke. Their new approach leaves an opening. Gate drill gives brief advice and counts parries and successful counters each round.
+- The camera retracts if a bridge post gets between the lens and a nearby duel. A real obstruction between the fighters still breaks lock. The guard cue anticipates a falling blade.
+- Kills and qualifying assists announce the result and award 100 or 40 proficiency XP. Objective participation can earn 25 XP. Choose up to four perks across Arms, Footwork, Hunt and Command with the mouse, keyboard, stick or D-pad.
+- A human captain returns after **30 seconds** in the campaign. Skills last for this match, including a death or change of house. Lost equipment can be looted.
+
+## Food, equipment and the field
+
+- Foragers check both sides of paths for timber, iron, meat and fallen equipment, including enemy packs. They can stop on the way back to the castle. Other collectors can take over abandoned claims. Capacity, safety and reachability still matter.
+- A free defender walks to the anvil. A broad Defend castle order lets one courtyard reserve cover a shift while four remain ready. The gate, stairs, archers and flag stay guarded. Three visible slots include the current job. Eight hammer blows finish it. The smith can leave to fight, and another defender can finish the piece. Automatic jobs respect the gate repair reserve. Choose Castle → Forge to call an available smith. Check the repeating queue and deliveries on the Forge page.
+- Campaign chests, the vault and the arrow rack start empty. The east armory and field chest share one stock. Select a weapon, then use **A** for primary, **Y** for secondary or **X** to give it to a soldier. **B** backs out. The keyboard equivalents are **E**, **R** and **F**.
+- Crossing into home territory banks loose equipment. Your current weapons, worn kit, boots and quiver stay with you. Idle fighters at home choose upgrades from the goods your team has actually earned.
+- Equip Primary and Equip Secondary bind real weapons. Tap R or Y to swap, hold Y for inventory. Higher grades have distinct finishes. The smith cycles through arrows, a weapon and armor. Bowmen and captains refill from a common rack. A captain can work the arrow bench alongside the smith.
+- A full pack accepts higher-grade replacements in the same weapon slot. Better gear can also replace a lower loose spare. Chests show the best pieces from stock and the vault. Unissued spares remain available.
+- Food can add **25 HP** to the whole House. Levels add up to **135 HP** with 10+ food, for a maximum of **260 HP** at level 15. Health bonuses taper as the pantry empties. A minute after running out, hunger starts costing health up to 15 HP. Feed the House to recover. Collect your own deer for a temporary mobility, bow or recovery benefit.
+- House Power now has **15 levels**. Each level beyond the first gives 4% more damage against fighters. Posts give a slow income. To promote past level 4 win supplies, take enemy land, defeat a rival on their own ground, breach a gate, raid a store or capture a standard. Your crest shows Power at the top and level progress on the left.
+- The smith unlocks grade III at level 3 after 3 jobs and IV at level 6 after 8. Level 12 allows Imperial armor V. After 16 jobs the smith makes these suits for captains and troops.
+- A turquoise marker on the minimap always points home.
+
+## Siege and defense
+
+- Siege is now a two-stage fight. Break the 800 HP outer gate, then the 500 HP hall door. Defenders can fall back behind it. Use a hammer and a repair party to rebuild for eight or five timber. The two breaches are worth 30 and 20 Power respectively.
+- When allies pass through either gate, enemies see a luminous barrier and the defending crest. A hit sends a ripple through it. Split-screen players see the correct side independently.
+- **Attack nearby** now also targets visible hostile gates within reach. Fighters push through once the gate falls.
+- **Defend castle** posts available archers at actual elevated firing positions. Archers need a clear shot and ammunition. Guards still cover the interior.
+- **Defend standard** follows the standard wherever you plant it. On theft, guards chase the named carrier, cut off escape routes, update on a handoff and escort a recovered standard home.
+- Face a line of spears down a road. Send a second party to block supplies, secure a route, raid a store or attack the gate. An interrupted siege can still pay if you get the stolen supplies home.
+- Rivals scout, shift their reserves, intercept deliveries, threaten both roads, try the gate and walls, withdraw and come back for a second strike. Difficulty affects planning as well as individual combat.
+
+## Horses
+
+- A road horse joins the original meadow horse outside each gate. Scouts ride out to observe the enemy. Haulers can fetch a horse, ride out, dismount for a stack or enemy drop and bring the load home. You can issue a marked collection order to a mounted soldier.
+- Soldiers you ordered to mount can ride up to a gate, dismount and break it. Send them through a clear breach for the standard. Flankers can still take the wall.
+- A ridden horse checks the ground ahead, rears once and steps away from water. Steer away, reverse or take a bridge. A safe dismount places you on land.
+
+## Performance and fixes
+
+- Castle routes reuse the fixed positions of the five keeps. Distant trees and waterfalls use simpler geometry. In crowded fights Speed and a busy Adaptive view draw fewer details on the back ranks while protecting both locks and the nearby duel.
+- Wildlife uses lighter meshes at a distance. Distant fighter outlines use fewer passes. Close attacks, nearby hoof placement and target highlights retain their detail.
+
+- A fresh profile starts in Adaptive. Existing graphics choices carry over. **F9** cycles presets. **Tab → VSync** restores synchronized presentation if you notice tearing. Sustained very slow frames trigger a single resolution change after your stroke ends. One unusually slow frame leaves the picture alone. Simulation steps stay at 1/60 s. After several very slow frames, a new strike, dodge or block can display sooner. This limits catch-up for a single frame, shared across both seats.
+- More of the expensive first-use work happens during loading. Outfit changes are spread over frames. Shared soldier meshes, cached animation and repeated impact effects reduce the cost of a crowd. Both captains keep full-rate contact checks. Straight blade sweeps and individual limbs now skip expensive contact tests only when their bounds cannot meet.
+- Windows can draw a soldier’s armor, hands and weapon together at medium range. Loading also prepares the next likely outfit detail for up to 32 nearby soldiers. The weapon and shield still follow the same joints.
+- Visibility checks account for both players. Repeated HUD artwork is reused at display resolution. Dynamic combat indicators remain live.
+- Rematching releases the previous terrain, pathfinding graph and strategy data. The result screen keeps the selected houses, equipment, player count and difficulty.
+- Wolves recover a real supporting surface after contact with a moving fighter. Standard recovery checks height on bridges and ledges. Grand melee restores its survivor results and rematch flow.
+
+See [PLAY.md](PLAY.md) for the full controls, resource costs, perk effects, timings and victory rules. Progress is local to the current match. Exiting to the gallery ends that match.
+

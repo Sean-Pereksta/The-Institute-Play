@@ -1,0 +1,34 @@
+# The Institute
+
+![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
+
+**Steel & Standards · 0.5.0** is a third-person siege game for one player or two people sharing a screen. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+
+[Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.5.0/The-Institute-0.5.0-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+
+Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## First orders
+
+Choose a House, then enter the campaign. Hold **C / LB** to call troops. Open **G / RB** during the call to select a group without recalling the whole force. On the first ring, use **F / X** to split the group by role.
+
+| Action | Keyboard and mouse | Xbox controller |
+| --- | --- | --- |
+| Strike or shoot | Left mouse | RT |
+| Guard or parry | Right mouse | LT |
+| Dodge | Q | B |
+| Lock on | Middle mouse or N | Right stick click |
+| Swap weapons | R | Tap Y |
+| Attack nearby | F | LB + X |
+| Attack point ahead | 6 | LB + A |
+| Map | M | Tap View |
+| Proficiency | F7 | Hold View |
+
+Use **Squad → Attack point** to preview a target, or **Field** to mark a precise flank. Leave archers on the walls and a reserve at home. A breach opens a path to the inner gate. You still need to get the enemy standard through both doors and home.
+
+## Credits
+
+This unofficial fan project is inspired by the world of *Red Rising* by Pierce Brown. It is unaffiliated with the author and publisher. The cover is an illustration based on gameplay.
+
+[Credits](CREDITS.md) · [Godot and included components](Notices/Godot.txt) · [Barlow](Notices/Barlow-LICENSE.txt) · [Cinzel](Notices/Cinzel-LICENSE.txt)
+
