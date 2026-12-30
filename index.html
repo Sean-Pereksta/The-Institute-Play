@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1621">
+<title>The Institute • Steel &amp; Standards</title>
+<meta name="description" content="Lead a House of twenty soldiers in a five-way fight for the standards. A third-person siege game for one or two players. Play co-op or competitive online or on a split screen.">
+<meta property="og:title" content="The Institute • Steel &amp; Standards">
+<meta property="og:description" content="Call your soldiers. Break two gates. Bring the standard home.">
+<meta property="og:image" content="https://sean-pereksta.github.io/The-Institute-Play/bridge.webp">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="eagle.svg">
+<link rel="preload" href="faces/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="entry.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6"/></symbol>
+<symbol id="two" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3.4"/><path d="M1 21v-2a7 6 0 0 1 14 0v2M15 4a3.3 3.3 0 0 1 0 6.6M17 13q6 1 6 8"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</defs>
+</svg>
+<div id="landing">
+<main>
+ <div class="hero">
+  <img class="vista" src="bridge.webp" alt="Two mounted soldiers charge a spear line on the bridge to a mountaintop keep." fetchpriority="high">
+  <header>
+   <a class="home" href="https://catnmice.com/" target="_top"><svg><use href="#back"/></svg>Cat’N Mice</a>
+   <button class="help" data-controls><svg><use href="#book"/></svg>Controls</button>
+  </header>
+  <div class="lead">
+   <div class="ribbon"><span></span><img width="65" height="65" src="eagle.svg" alt=""><span></span></div>
+   <h1>The Institute</h1>
+   <div class="sub">Steel &amp; Standards</div>
+   <p class="premise">Lead twenty soldiers through two gates. Deliver one banner to bring down a rival. Be the last House standing.</p>
+   <div class="actions">
+    <button id="launch" class="main"><svg><use href="#go"/></svg>Play in browser</button>
+    <a id="online" class="button alternate" href="lobbies/"><svg><use href="#two"/></svg>Online lobbies</a>
+    <a class="button alternate" data-windows href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.0/The-Institute-0.7.0-Windows.zip"><svg><use href="#download"/></svg>Windows <small>420 MB</small></a>
+   </div>
+   <p class="details">Solo, co-op or competitive <b>◆</b> Keyboard or controller <b>◆</b> <span id="transfer">Desktop WebGL 2</span></p>
+   <noscript>Enable JavaScript to play here, or download the Windows game.</noscript>
+  </div>
+  <button id="watch" class="watch"><span><svg><use href="#go"/></svg></span>Watch gameplay</button>
+ </div>
+</main>
+<footer>
+ <div><strong>v0.7.0</strong> <span>Unofficial fan game inspired by Pierce Brown’s <i>Red Rising</i>.</span></div>
+ <nav><a href="https://github.com/Sean-Pereksta/The-Institute-Play/blob/main/PLAY.md" target="_blank" rel="noopener">Field manual</a><a href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/latest" target="_blank" rel="noopener">Release notes</a><a href="https://github.com/Sean-Pereksta/The-Institute-Play/blob/main/CREDITS.md" target="_blank" rel="noopener">Credits</a></nav>
+</footer>
+</div>
+<section id="stage" hidden aria-label="The Institute">
+ <div class="bar">
+  <button id="leave"><svg><use href="#back"/></svg>Leave</button>
+  <span><img src="eagle.svg" alt="">The Institute</span>
+  <button data-controls><svg><use href="#book"/></svg><span>Controls</span></button>
+  <a data-windows title="Download Windows x64" aria-label="Download Windows x64"><svg><use href="#download"/></svg></a>
+  <button id="fullscreen" aria-label="Full screen" title="Full screen"><svg><use href="#full"/></svg></button>
+ </div>
+ <div id="arena"></div>
+</section>
+<dialog id="help" aria-labelledby="guide-title">
+ <form method="dialog"><button aria-label="Close controls"><svg><use href="#close"/></svg></button></form>
+ <h2 id="guide-title">Field controls</h2>
+ <div id="tabs"><button aria-pressed="true" data-input="1">Keyboard &amp; mouse</button><button aria-pressed="false" data-input="2">Controller</button></div>
+ <dl id="keys"></dl>
+ <p id="hint"></p>
+ <a href="https://github.com/Sean-Pereksta/The-Institute-Play/blob/main/PLAY.md" target="_blank" rel="noopener">Full field manual ↗</a>
+</dialog>
+<dialog id="cinema" aria-labelledby="video-title">
+ <form method="dialog"><button aria-label="Close video"><svg><use href="#close"/></svg></button></form>
+ <h2 id="video-title">On the field</h2>
+ <video id="film" controls playsinline muted preload="none" aria-label="Silent gameplay reel from the Windows release"></video>
+ <p>In-game footage from Windows. The browser version uses lighter graphics.</p>
+</dialog>
+<dialog id="confirm" aria-labelledby="exit-title">
+ <h2 id="exit-title">Leave this match?</h2>
+ <p>The current battle will end for both local players.</p>
+ <form method="dialog" class="actions"><button class="main" value="keep">Stay</button><button class="alternate" value="exit">Leave game</button></form>
+</dialog>
+</body>
+</html>
+

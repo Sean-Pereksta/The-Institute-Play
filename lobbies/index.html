@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1522">
+<title>Online lobbies • The Institute</title>
+<link rel="icon" href="../eagle.svg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="rooms.css">
+<script defer src="rooms.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+ <symbol id="reload" viewBox="0 0 24 24"><path d="M21 10a9 9 0 1 0-2 8m2-14v6h-6"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="m3 3 4 1 12 15m-5-1 4-4m-8-2L4 7 3 3m18 0-4 1-4 5m-4 5-4 5m1-5 4 4m4-6 6-5 1-4M3 21l1-1m16 0 1 1"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5v6q0 6 9 11 9-5 9-11V5L12 2v20M4 9h16"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><path d="M9 8h12v13H9zM5 16H3V3h12v2"/></symbol>
+ <symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+</defs></svg>
+<main id="front">
+ <header>
+  <a class="home" href="../"><svg><use href="#back"/></svg>The Institute</a>
+  <a class="back-lobby" href="https://catnmice.com/" target="_top">Cat’N Mice</a>
+ </header>
+ <div id="intro"><img src="../eagle.svg" alt=""><div><p class="kicker">Steel &amp; Standards</p><h1>Online lobbies</h1></div></div>
+ <div id="notice" role="alert" hidden></div>
+ <section id="chooser">
+  <form id="create" class="folio">
+   <h2>Host a match</h2>
+   <fieldset class="switch" aria-label="Game mode">
+    <label><input name="mode" type="radio" value="coop" checked><span><svg><use href="#shield"/></svg>Co-op</span></label>
+    <label><input name="mode" type="radio" value="rival"><span><svg><use href="#cross"/></svg>Competitive</span></label>
+   </fieldset>
+   <p id="hint">Fight for one House. You command the army and your guest fights as a soldier.</p>
+   <div class="pair">
+    <label>Your House<select id="house" aria-label="Your House"></select></label>
+    <label>Your fighter<select id="face"></select></label>
+    <label>Enemy skill<select id="skill"></select></label>
+    <label>Visibility<select id="visibility"><option value="public">Public</option><option value="code">Code only</option></select></label>
+   </div>
+   <label>Room name<input id="name" maxlength="40" autocomplete="off" placeholder="Jupiter’s war room"></label>
+   <button id="host" class="main" type="submit">Create lobby</button>
+  </form>
+  <div class="folio find">
+   <form id="bycode">
+    <h2>Join by code</h2>
+    <div class="code-entry">
+     <input id="code" type="text" inputmode="numeric" autocomplete="off" placeholder="0000" maxlength="4" pattern="[0-9]{4}" required aria-label="Four-digit room code">
+     <button class="alternate" id="join" type="submit">Join</button>
+    </div>
+   </form>
+   <div class="topline"><h2>Public lobbies</h2><button id="refresh"><svg><use href="#reload"/></svg>Refresh</button></div>
+   <div id="rooms" aria-live="polite"></div>
+  </div>
+ </section>
+ <section id="room" class="folio" hidden>
+  <div class="roomhead">
+   <div><p class="kicker" id="rules"></p><h2 id="title"></h2></div>
+   <button id="invite" title="Copy invitation link"><span>Invite code</span><b id="number"></b><svg><use href="#copy"/></svg></button>
+  </div>
+  <div id="seats">
+   <div id="first" class="place">
+    <div class="standard"><img src="../eagle.svg" alt=""></div>
+    <div><p class="kicker">P1 &nbsp;•&nbsp; Commander</p><h3></h3><p class="detail"></p></div>
+   </div>
+   <div id="second" class="place">
+    <div class="standard"><img src="../eagle.svg" alt=""></div>
+    <div><p class="kicker" id="role"></p><h3></h3><p class="detail"></p></div>
+   </div>
+  </div>
+  <div class="pair" id="chooseGuest" hidden>
+   <label>Your House<select id="guestHouse"></select></label>
+   <label>Your fighter<select id="guestFace"></select></label>
+  </div>
+  <div class="brief"><p id="objective"></p><p id="message" role="status"></p></div>
+  <div id="roomActions"><button class="alternate" id="cancel">Leave lobby</button><button class="main" id="ready" disabled>Ready</button></div>
+ </section>
+  <p id="padTip" hidden>D-pad up/down to move · Left/right to choose · A to select</p>
+ <p id="network">The host runs the battle. Use a desktop browser and a fast connection. The two devices connect directly and can see each other’s network address. Choose Code only to invite friends.</p>
+ <noscript>Enable JavaScript to join a match.</noscript>
+</main>
+<section id="field" hidden>
+ <div id="tools">
+  <button id="leave"><svg><use href="#back"/></svg>Leave</button>
+  <span id="assignment"></span>
+  <button id="unmute" hidden>Enable sound</button>
+  <span id="ping" title="Round trip time"></span>
+  <button id="help">Controls</button>
+  <button id="fullScreen" aria-label="Toggle fullscreen"><svg><use href="#full"/></svg></button>
+ </div>
+ <div id="arena">
+  <div id="view">
+   <video id="video" playsinline autoplay tabindex="0" aria-label="Player 2. Click to control your soldier." hidden></video>
+   <div id="loading" hidden><img src="../eagle.svg" alt=""><h2 id="loadTitle">Entering the valley</h2><progress id="progress" max="100" value="1"></progress><p id="loadDetail"></p></div>
+  </div>
+  <span id="prompt" hidden>Click to look around or use your controller</span>
+  <div id="stalled" role="status" hidden><h2 id="pause">Reconnecting</h2><p id="reason"></p><button class="main" id="return" hidden>Return to lobbies</button></div>
+ </div>
+</section>
+<dialog id="manual">
+ <h2 id="heading">In the field</h2><p id="blurb"></p>
+ <dl>
+  <dt>Move &amp; look</dt><dd>WASD, mouse  /  sticks</dd>
+  <dt>Attack &amp; guard</dt><dd>Left, right click  /  RT, LT</dd>
+   <dt>Lock on</dt><dd>N or middle click &nbsp;/&nbsp; R3</dd>
+   <dt>Dodge · Jump</dt><dd>Q · Space &nbsp;/&nbsp; B · A</dd>
+   <dt>Use or mount</dt><dd>E &nbsp;/&nbsp; X</dd>
+   <dt>Switch · Pack</dt><dd>R · I &nbsp;/&nbsp; Tap · Hold Y</dd>
+   <dt>Map · Skills</dt><dd>M · F7 &nbsp;/&nbsp; Tap · Hold View</dd>
+   <dt class="order">Call &amp; command</dt><dd class="order">Hold C + G &nbsp;/&nbsp; LB + RB</dd>
+  <dt>Release mouse</dt><dd>Esc</dd>
+ </dl>
+ <div class="actions"><button class="alternate" id="end">Leave match</button><button class="main" id="resume">Resume</button></div>
+</dialog>
+</body>
+</html>
