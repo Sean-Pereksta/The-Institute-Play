@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.7.1
+Steel & Standards 0.7.2
 
 ## Quick start
 
@@ -78,9 +78,9 @@ For a quick bow comparison, cycle to **Longbow** in the gallery with **W** or **
 
 **The last House standing wins.** Take a rival standard and get it inside your own castle. That single delivery ends the rival House. You can deliver even while your own standard is in danger. The carrier cannot fight. Assign an escort and keep a reserve at home.
 
-**Watch the top of your screen.** The first enemy hit on a gate or a defensive structure near home sounds a horn. Both gates share one warning for the siege. The warning resets after the attackers leave and the area stays clear for 30 seconds. A theft sounds a separate signal immediately, even if nobody saw it. The red strip names the carrier and shows distance and direction. The marker stays until the carrier drops the standard or delivers it. Order **Castle → Defend standard** to send guards after the thief. Intercept them and return the loose banner before they finish the run.
+**Watch the top of your screen.** The first enemy hit on a gate or a defensive structure near home sounds a horn. Both gates share one warning for the siege. The warning resets after the attackers leave and the area stays clear for 30 seconds. A theft sounds a separate signal immediately, even if nobody saw it. The red strip names the carrier and shows distance and direction. The marker stays until the carrier drops the standard or delivers it. Every available soldier in that House turns to pursue the thief. Newly returned troops join them. Human captains and co-op players keep control.
 
-**Plan the escape before taking the banner.** Even after you break line of sight, a rival captain can send newly returned guards and mounted patrols down your escape route. They need a clear attack to hit you. Take an escort, watch the roads ahead and save some stamina to change direction as a rider commits.
+**Plan the escape before taking the banner.** Breaking line of sight buys time. It won’t end the chase. Some riders can get ahead of you on the road, and infantry can catch you with a running strike. Bring an escort, watch for riders and save stamina for a change of direction.
 
 Death leaves your gear on the ground and starts a 30-second return for either human player or a 120-second return for an AI soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
 
@@ -191,9 +191,13 @@ Each completed automatic job counts once, including arrows. The forge can turn o
 
 **Keep a party together.** Hold **C** or **LB** to call soldiers, then release to rally. Press **Y** on the keyboard or **D-pad up** on a controller for **Follow me**. The selected fighters use the ground you crossed, even when you turn the camera. They narrow at the stairs, on bridges and at the gates. In open ground, a rally forms a circle when you stop. A party on a ridge stays in file if there is no safe room for the circle.
 
+**Take the high ground.** Climb a rock face with **Space** or **A**. Followers can take the same route, even when you call from above. Give them a moment to find handholds and leave space at the lip. A tired soldier needs to recover first. On horseback, riders dismount to climb.
+
+**Flank along the river.** Between Jupiter and Venus, dirt paths climb both sides of the three waterfalls. Follow the trail behind the lake to switch banks on foot. Two branches lead back to the woodland routes. For a quicker crossing, use the shallow ford on the lower loop road.
+
 Follow keeps a short leash. The party can fight someone at your shoulder or defend itself on the road. Use **Defend me** for a protective screen or **Defend standard** to track the carrier. Give **Attack nearby** to commit the party to a fight. Infantry still need time to catch up if you gallop ahead. Stop on the far side of a crossing to let the rear rank through before you change orders.
 
-**Split a mixed group by role.** On the first Orders ring, tap **F**, **X** on a controller or **Num 6** to cycle Bows, Spears, Infantry, Riders and All. The prompt shows the next available group. Empty categories are skipped. Open Castle to post just the archers, or Field to face the spears down a road. Cancel to restore the prior selection. A successful order keeps the subgroup selected, ready to save. Outside the wheel, the Attack nearby shortcut remains available.
+**Split a mixed group by role.** On the first Orders ring, tap **F**, **X** on a controller or **Num 6** to cycle Bows, Spears, Infantry, Riders and All. The prompt shows the next available group. Empty categories are skipped. Open Castle to post just the archers, or Field to face the spears down a road. Cancel to restore the prior selection. Squad and Field orders usually keep your subgroup selected. Castle jobs release the workers they send. Outside the wheel, the Attack nearby shortcut remains available.
 
 Aim before opening the wheel. Tap **G** and click a category, then click an order. On a controller, tap **RB** and flick the right stick. Let it spring back to choose. Repeat for the second ring. Right click or **B** goes back. For the second keyboard seat, tap **Num 8**, then use **I J K L** and release to choose. A map order starts on Field.
 
@@ -201,7 +205,9 @@ Aim before opening the wheel. Tap **G** and click a category, then click an orde
 - **Attack point** sends the selected group along your facing. Turn toward the enemy and press **6** (P2 **comma**) or **LB + A**. For a preview, open **Squad → Attack point** and check the distance before confirming. A visible enemy or enemy gate up to 112 m away can set the destination. With a clear road and no target, the squad pushes 84 m. Fighters engage enemies along the way and cover the mark. They do not track a fleeing rival through walls. For a flank, use **Field** or the map to set the exact point. Aim at a gate for **Breach gate** or inside enemy walls for **Raid keep**.
 - **Squad** gives follow, mount, both attack orders, defend me, fall back, hold position and dismount. Only selected fighters matched to free horses in sight within 30 metres leave their posts. Eques riders get first pick, then the nearest available allies. Dismount also cancels an unfinished mount order.
 - **Field** offers Scout ahead, Attack point, Hold line, Patrol, Fire from here, Hide in brush, Take drop and Gather. Aim near thick bushes. Followers take individual positions and crouch. Extra members keep their orders if space runs out.
-- **Castle** includes Defend castle, Defend standard and Guard vault. It also opens Hunt, Forage and Forge. **Retreat to castle** sends the selected group straight to the courtyard. Once inside they defend it.
+- **Castle** includes Defend castle, Defend standard, Guard vault, Hunt, Forage, Forge, Retreat to castle and **Return to duties**. Choose Retreat to castle to fall back and defend the courtyard together.
+- **Return to duties** releases your selected fighters to fill gaps at home. With nobody selected it releases your current followers and escorts. A bowman takes hunting duty, one soldier staffs an empty forge, up to three forage, and the others guard the castle. Existing workers keep their jobs. Your selection clears. Saved groups still work.
+- **Castle staffing** starts with idle, unselected troops. Next come other troops at the castle, then members of your party. Hunt needs a working bow and arrows, so a ready archer takes priority. These orders release only the workers dispatched. For a precise order to a specific group, choose **Field → Gather**.
 - **Build** picks a plan. Position the preview and confirm. You can also use **B** or D-pad left directly.
 
 Tap **C**, **LB**, or player two’s **Num 7** to clear your selection. This keeps orders and stored groups. Hold for 0.22 seconds to start a growing circle, then release to rally everyone marked inside it. For a selection without a rally, press **G**, **RB** or **Num 8** while the circle is growing, before you release the call. That freezes the highlighted names and opens Orders. Backing out restores your earlier selection. After 2.54 seconds the circle gives way to **Call full squad**. Release to call your whole force. Standard bearers keep their task. Use **Ctrl+1** to save the selected force or hold **LB** and a direction on the D-pad. Briefly tap that direction while holding **LB** to recall the group without calling a rally.
@@ -222,7 +228,9 @@ In a campaign, look for a **Longbow case** among rank II and higher bow drops. T
 
 **Holding a castle.** Choose **Castle → Defend castle**. Available archers climb the ramparts to cover the road, with up to three posts on the gatehouse and flanking walls. They need access to the stairs, a clear shot and arrows. An empty quiver means a trip to the armory or vault. If both routes close or the arrows run out, expect defenders to fight at the entrance. Leave soldiers to defend the stairs and keep a reserve near the hall.
 
-**Protecting the standard.** Give **Castle → Defend standard** to a group you can spare. The detail guards the flag wherever you planted it. If a thief gets away, the closest guards pursue the actual carrier and others try to cut off the escape. They switch targets on a handoff, recover a dropped standard and escort it home. The signal shows the carrier’s name, house and distance. Your best move can be to cut off the road ahead of the thief.
+**Protecting the standard.** Use **Castle → Defend standard** for a permanent guard wherever you plant your flag. A theft calls the whole House to the carrier, even across the map. Troops in the field join in. A soldier already carrying another standard finishes that delivery or drops it first. The nearest pursuer closes in while others approach from the sides. If the standard falls, one soldier goes for the pickup and the others cover the recovery. They escort the keeper home.
+
+**You can still command.** During the alarm, select a squad and give it a new order to break it away. A dropped standard, a handoff or a fading sight report won’t recall that squad. Choose **Defend standard** to send it back. After a safe return, surviving troops resume interrupted orders unless you’ve reassigned them. A new theft starts another full response.
 
 **Cutting the supply roads.** Mark an enemy keep with at least four fighters selected. Highlight **Field → Patrol** and press **F**, gamepad **X** or **Num 6** for **Blockade**. Hold both approaches with at least two fighters on each, uncontested, for 15 seconds. The blockade puts actual collectors and reinforcements in danger. Watch for a counterattack. To lift a blockade at home, mark your keep and use **Secure road**. Breaking either side breaks the siege.
 
@@ -277,10 +285,10 @@ The boot gauge below your food turns red when fuel runs low. A full charge gives
 
 ### Keeping the house fed
 
-To send a hunting party, tap **C** or **LB** to clear your selection, then open **Orders** with **G** or **RB** and choose **Castle → Hunt**. To send specific archers, select them before opening Orders.
+Open **Orders** with **G** or **RB** and choose **Castle**. Aim before opening the wheel to favor that area. You can keep your party selected.
 
-- **Hunt** sends selected archers with ammunition after separate deer. Without an eligible archer selected, up to two free archers at home take the order. An empty archer at home can take a hunting order and visit the rack before leaving. Hunters can also refill from the armory and vault. Watch for the named food receipt when they cross the gate. A stag supplies 16 food and a hind supplies 11. The satchel can be stolen before your hunters collect it.
-- **Forage** sends foot soldiers to separate woodland patches. Each patch yields 3 or 4 food and grows back after 145 seconds. You can gather mushrooms yourself with **E** or **X**.
+- **Hunt** calls one hunter. A spent archer can take real arrows from the rack, armory or vault. If nobody has a bow, a replacement can wait at home for a spare. A stag supplies 16 food and a hind supplies 11. Intercept the satchel before a rival does.
+- **Forage** sends three gatherers when possible. A smaller crew can leave if hands are scarce. Aim at a stack of timber, iron or a useful enemy pack to send one collector straight to it. The others look for separate food sources. Press **F** or **X** over the order to choose **Food only**. A patch yields 3 or 4 food and grows back after 145 seconds. Gather mushrooms yourself with **E** or **X**.
 
 Open Orders again and point at **Hunt** to check progress. **Inbound** shows food your hunters and gatherers are carrying. Those packs can still be lost. On the map, point at an ally to see their current task. Hunters can take a detour if the way home is blocked. Your house keeps eating while they travel.
 
@@ -306,7 +314,7 @@ A collector can stop for accessible stacks of wood and iron, venison and dropped
 
 **Leave the forge running.** Each house starts with 12 timber, no iron and 22 food. Up to two free collectors can bring back missing supplies while you’re away. They keep four free defenders plus the sentries at home. If nobody is gathering and supplies run out, a single relief run may leave three free defenders. A shortage of food takes priority when less than two minutes remain. You can send extra workers yourself.
 
-The hammer marks near the anvil show progress on the current job. Open the map and switch through Power to **Forge** to see the smith, the queue, the last deliveries, your timber and iron and the arrow rack. An idle defender will work without an order. Use **Castle → Forge** to call a smith if nobody is there. The order prefers available fighters outside your selection and leaves hunters at work. A second press won't hire another smith. The queue cycles through these three jobs and repeats as resources arrive. Automatic orders save eight timber for the gate.
+The hammer marks near the anvil show progress on the current job. Open the map and switch through Power to **Forge** to see the smith, the queue, the last deliveries, your timber and iron and the arrow rack. An idle defender will work without an order. Use **Castle → Forge** to call one smith from the roster. A field worker walks back to the castle and stays on call during shortages. A second press checks the same smith. The queue cycles through these three jobs and repeats as resources arrive. Automatic orders save eight timber for the gate.
 
 | Order | Cost | Result |
 |---|---|---|
@@ -365,7 +373,9 @@ Tap **middle mouse**, **N**, **R3** or player two’s **O** to lock on. Aim towa
 
 **Tap to cut.** The first movement starts on the press. Hold for about a quarter-second to commit to a heavy strike. A guard or dodge in the first instant can cancel a cut for stamina. During recovery the game remembers a legal next action for up to 120 ms. A well-timed sidestep moves you out of the blade’s path. Combat dodges have no automatic immunity.
 
-**Step into reach.** Move forward and cut for a short advancing step. Sprint into the attack for a longer lunge. When locked on at arm’s length, a shorter draw cut keeps the sword in front of you. With a shorter blade, a centered stationary lock can add a small step on firm ground. A strafe or retreat overrides it. The lock helps line up your first movement and brakes the lunge before you run past your mark. Once committed, the blade follows its own path. You can still be blocked, miss a sidestep or catch the wall.
+**Run down a rival.** Hold sprint and move forward before you tap attack. Keep pressing forward through the swing. On foot, the first lunge adds a short burst over sprint speed. A lock lets the stopping point move down the line of the strike as your target retreats. The edge still has to cross the opponent. Turn to parry, dodge sideways or use cover to make a pursuer miss.
+
+**Step into reach.** Moving forward without sprinting takes a short advancing step. At arm’s length, a shorter draw cut keeps the sword in front of you. A centered stationary lock with a short blade can add a small step on firm ground. Strafing or retreating overrides it.
 
 **Fight at spear distance.** A planted thrust can reach a standing opponent around three metres away. Keep the point down the road and use the extra reach before a sword fighter closes. Turning, side steps and backpedalling slow down with the spear readied. A missed thrust leaves an opening.
 

@@ -2,17 +2,29 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.7.1** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.7.2** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.1/The-Institute-0.7.1-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.2/The-Institute-0.7.2-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## All hands to the standard
+
+When a rival steals your banner, every available soldier gives chase. Reinforcements join as they return to life. You can send a squad elsewhere with a new order. If the standard changes hands, the rest follow its new carrier. Bring it safely home and your formation and work crews can pick up where they left off.
+
+Hold **Shift** or use **L3** and sprint forward. Tap **left click** or **RT** to close the gap on a fleeing opponent. A defender can turn and parry or step clear of the committed cut.
+
+Open **Orders** with **G** or **RB** and choose **Castle → Return to duties**. The selected troops fill hunting, forging and foraging jobs, then guard the castle. With nobody selected, the order releases your active party. You keep your saved groups.
+
+Choose **Forage** for three gatherers if available, **Hunt** for one hunter or **Forge** for one smith. The House calls idle, unselected troops first, then other free hands at the castle, then party members. A ready bowman gets first pick of the hunt. Mark a pile of timber or iron before ordering Forage to give it priority.
+
+Call **Follow me** with **Y** on the keyboard or **D-pad up**. Your soldiers can climb after you, or catch up when you call from above. Between Jupiter and Venus, four dirt paths give the company a way through the cliffs without climbing. Follow the water around the head of the lake to cross on dry ground.
 
 ## From the saddle
 
 Aim with the camera. Press **left click / RT** for a passing cut on either flank or face ahead to lean over the reins. Start just before drawing level with the target. Aim across the horse for the next cut to switch sides.
 
-Carrying a standard? The rival House can send newly returned guards and available riders after you. Bring an escort and keep some stamina to dodge a charge.
+When you take a rival standard, its defenders can ride ahead and cut you off. Bring an escort and leave yourself enough stamina to dodge a charge.
 
 On Windows, try **Speed** at 1280 × 720. Press **F9** to change the graphics mode. Speed and Adaptive can switch from VSync to a monitor-based cap if presentation repeatedly stalls. You can override this in the field manual.
 

@@ -1,3 +1,24 @@
+# The Institute 0.7.2 · Steel & Standards
+
+## All hands to the standard
+
+- Theft puts every available soldier of the defending House in pursuit. Respawning troops join in. Whoever takes the banner next becomes the target. A recovery party covers the pickup and escorts the keeper home.
+- Give fresh orders to pull a squad off the chase. The rest keep going until the standard is safe or the House falls. Earlier assignments resume on a safe return. A new theft calls everyone again.
+- The first forward attack at a sprint gains a short burst. A locked running cut keeps moving when the target retreats. The sword crosses lower so it can catch a close runner. Attack direction still commits, and a timed parry or sidestep can save you.
+- Open **Orders → Castle → Return to duties** to release your group. Troops fill open hunting, smithing and gathering jobs, then guard the castle. Your saved groups stay intact.
+- **Forage** calls three gatherers if available, **Hunt** calls one hunter and **Forge** assigns a single smith. Idle troops outside your selection get the first call, then troops at home, then your party. A short crew can leave with fewer foragers.
+- A smith called in from the field walks home and stays on duty when the forge needs supplies. Hunters short of arrows can wait for a real refill.
+- Distant pursuers spread their first route searches across several frames. Nearby fighters react immediately.
+- Near a castle, Windows skips scenery hidden behind solid masonry. Each split-screen camera handles its own view. Open terrain stays on the usual rendering path.
+- Soldiers on the same road can share route searches while checking their own footing. Idle soldiers and sheathed weapons cost less to update.
+
+## Through the high country
+
+- Followers can climb after you or find handholds when you call from above. They get off their horses, take turns on a narrow face and move clear of the lip. They need stamina and somewhere safe to land.
+- Four dirt paths between Jupiter and Venus link the woodland trails to both sides of the falls. Walk around the head of the lake to reach the other bank. The route map includes all four paths.
+- Fixed sheets of river water ending in midair on grassy slopes. The same terrain now stays dry for footsteps, swimming and mounts.
+- Splash droplets share reusable meshes and move on the graphics card. Ripples only affect nearby water. The depth limits for wading, swimming and rearing are unchanged.
+
 # The Institute 0.7.1 · Steel & Standards
 
 ## Fighting from horseback
