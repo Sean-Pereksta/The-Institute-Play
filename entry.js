@@ -24,6 +24,7 @@ let playing = false;
 let controls = 1;
 function bindings(index) {
   controls = index;
+  $('manual-link').href = index === 2 ? 'manual.html?controller=1' : 'manual.html';
   options.forEach(btn => btn.setAttribute('aria-pressed', String(+btn.dataset.input === index)));
   $('keys').replaceChildren(...shortcuts.flatMap(row => ['dt','dd'].map((tag,n) => {
     const el = document.createElement(tag);
