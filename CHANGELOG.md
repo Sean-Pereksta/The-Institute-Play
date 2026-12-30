@@ -1,4 +1,18 @@
-# The Institute 0.6.3 · Steel & Standards
+# The Institute 0.7.0 · Steel & Standards
+
+## Play together
+
+- Host or join a two-player campaign through Cat’N Mice. Create a public room or share a four-digit code. Guests have a separate view. A short interruption holds the battle for the guest to reconnect.
+- In co-op, P1 commands the House and P2 is a soldier with their own equipment, skills and respawn. P2 can forge, ride and deliver a standard. Their HUD tracks P1 and keeps army controls out of the way.
+- In competitive play each captain commands a rival House. These roles work online and in local split screen. Gate drill and Grand melee retain their practice rules.
+- Press **O** or hold **View** in the Windows gallery for browser lobbies.
+
+## Frame pacing and route finding
+
+- A local index narrows the waypoint search without changing reach, sight or floor-height tests.
+- Distant castle carvings use fewer triangles. The game keeps the original doors, cover, collision and nearby details.
+- Reuse unchanged HUD artwork for health bars and the compass. Keep the aim point, contact cues, moving markers and status changes live.
+- The Windows title screen drops to 5 FPS in the background so a browser match can use the machine.
 
 ## Longbow
 

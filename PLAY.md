@@ -1,10 +1,26 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.6.3
+Steel & Standards 0.7.0
 
 ## Quick start
 
 If you have the ZIP, extract the entire folder first. Open **The-Institute.exe** with **The-Institute.pck** and the **bin** folder beside it. Try **Gate drill** first, or start **One player** for the full campaign.
+
+### Play together
+
+**Online**  Open [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) on each computer, or press **O** in the gallery. On a controller, hold **View** (the two overlapping rectangles) for half a second and release. The Windows shortcut opens the browser. The host runs the game and streams the second player's own view and game audio. Each person can use a controller or a mouse and keyboard.
+
+1. Choose **Co-op** or **Competitive**, then pick your House, fighter and enemy skill. Create a public lobby to appear in the list, or select **Code only** and share the four digits. Click the code to copy the invitation.
+2. The guest picks a fighter and presses **Ready**. In Competitive the guest also chooses a rival House. The host starts the match. Allow time for the host's first download and castle setup.
+3. Click inside the game to look around. Both online seats use the first keyboard layout, including **F7** for skills. **Tab** opens the online controls. The battle continues while they are open. Use **Leave** to end the match.
+
+Use a desktop browser with hardware acceleration. Host on the faster computer and keep its tab active. Direct connections can expose your network address to the other player and some networks block them. A brief disconnect pauses the match. A guest can try refreshing the same tab to reconnect. Closing the host tab ends the battle.
+
+**Split screen**  Press **2** or D-pad up. Change seats with **T** or D-pad down, and change Houses with **Q** or the shoulder buttons. Match Houses for co-op, choose different Houses for competitive play. **Enter** or **A** starts the campaign.
+
+**Co-op**  P1 leads the army. P2 fights as a soldier and can ride, hunt, forge, loot, equip gear, deliver standards and spend their own proficiency points. Look at the lower left to see your distance to P1. Only the commander can call troops, form groups, issue orders, assign staff or outfit other soldiers. The same roles apply if the House falls.
+
+**Competitive**  Both players command their own Houses. Capturing a rival's standard takes a successful trip home. The last House standing wins.
 
 ### For smoother play
 
@@ -26,7 +42,7 @@ For a rehearsal, pick **Gate drill** in the gallery. Use **F8** in the drill, **
 
 ## Start a match
 
-Wait for the five castles to finish loading. Use **A / D** for fighters and **Q** for houses. Pick **One player** or **Split screen**. In split screen **T** changes whose house and face you are choosing. Pick the same house for allies or different houses for rivals. Press **Enter** to begin.
+Wait for the five castles to finish loading. Use **A / D** for fighters and **Q** for houses. Pick **One player** or **Split screen**. In split screen **T** changes whose house and face you are choosing. Pick the same house for co-op or different houses for rivals. Press **Enter** to begin.
 
 In a campaign, each leader starts with a training sword and a house tunic. Look for burgundy on Jupiter, emerald on Diana, rose on Venus, vermilion on Mars and blue on Mercury. The gallery shows equipment you can earn. The field chest by the stairs and the east armory share inventory. The vault holds the team's returned gear. Use **Tab** for the in-game manual. The central island has the best odds of a supply drop. Look for beams of light.
 
@@ -62,13 +78,13 @@ For a quick bow comparison, cycle to **Longbow** in the gallery with **W** or **
 
 **Watch the top of your screen.** The first enemy hit on a gate or a defensive structure near home sounds a horn. Both gates share one warning for the siege. The warning resets after the attackers leave and the area stays clear for 30 seconds. A theft sounds a separate signal immediately, even if nobody saw it. The red strip names the carrier and shows distance and direction. The marker stays until the carrier drops the standard or delivers it. Order **Castle → Defend standard** to send guards after the thief. Intercept them and return the loose banner before they finish the run.
 
-Death leaves your gear on the ground and starts a 30-second return for a captain or a 120-second return for a soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
+Death leaves your gear on the ground and starts a 30-second return for either human player or a 120-second return for an AI soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
 
 ### When a house falls
 
 When a rival delivers your standard, you and five soldiers enter its service. The rest of the defeated army leaves the campaign permanently. Both gates stand open and the defeated standard stays out of play. If you were carrying another House’s banner, it drops where you stood.
 
-Both players see the names and crests of the Houses involved, even during a respawn. Use **Group 1** to direct your five soldiers and look for your new colors on the map. Native captains still command the whole House. Living captains keep their position, wounds and equipment. If you died before the capture, your 30-second timer continues and you return at the new keep.
+Both players see the names and crests of the Houses involved, even during a respawn. Look for your new colors on the map. A commander in service can use **Group 1** to direct the five transferred soldiers. Native captains still command the whole House. Living captains keep their position, wounds and equipment. If you died before the capture, your 30-second timer continues and you return at the new keep.
 
 When only one House remains, the ArchGovernor crowns the winning House's native captain with the most personal returns. A tied score favors the earlier seat. An AI fighter can receive the crown for a House without a native captain. Press **Space** or controller **A** to skip the procession.
 
@@ -92,7 +108,7 @@ The crowned leader receives 1,000 points. Other native winners earn 750 each. A 
 | Swap Primary and Secondary | R, P2 Num * | Tap Y |
 | Equip Primary / Equip Secondary in a chest or pack | E / R | A / Y |
 | Give a weapon to someone | F | X |
-| Proficiency | F7, P2 F5 | Hold View for 0.45 s |
+| Proficiency | F7, local P2 F5 | Hold View for 0.45 s |
 | Map, Power, Forge | M then F, P2 Num / then Num 6 | View then X |
 | Select during call | C + G, P2 Num 7 + 8 | LB + RB |
 | Tap to clear selection, hold to call | C | LB |
@@ -106,7 +122,7 @@ The crowned leader receives 1,000 points. Other native winners earn 750 each. A 
 | Build, drop standard | B, R | D-pad left |
 | Pause and field manual | Escape or Tab | Start |
 
-Split screen works with a gamepad for player two or arrow keys for movement and IJKL to look. Use the keypad for actions. See **Two seats** in the manual. Num 0 attacks, Num . guards, Num 1 jumps, Num 2 dodges or cancels, Num 3 interacts or confirms. Use Num 4 to sprint, Num 5 to crouch, Num 6 to fight, Num 7 to call, Num 8 for orders and Num 9 for inventory. **O** locks on. Num + and Num − give quick follow and defend orders. Num * drops the standard. **F4** changes the split. **F2** toggles the HUD and **F3** toggles sound. **F9** or **R3 in the field manual** cycles Detail, Balanced, Speed and Adaptive. A fresh setup starts on Adaptive.
+Split screen works with a gamepad for player two or arrow keys for movement and IJKL to look. Use the keypad for actions. Order shortcuts work only for commanders. See **Two seats** in the manual. Num 0 attacks, Num . guards, Num 1 jumps, Num 2 dodges or cancels, Num 3 interacts or confirms. Use Num 4 to sprint, Num 5 to crouch, Num 6 to fight, Num 7 to call, Num 8 for orders and Num 9 for inventory. **O** locks on. Num + and Num − give quick follow and defend orders. Num * drops the standard. **F4** changes the split. **F2** toggles the HUD and **F3** toggles sound. **F9** or **R3 in the field manual** cycles Detail, Balanced, Speed and Adaptive. A fresh setup starts on Adaptive.
 
 ## Proficiency, House Power and equipment
 
