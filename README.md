@@ -2,11 +2,15 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.6.0** is a third-person siege game for one player or two people sharing a screen. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.6.1** is a third-person siege game for one player or two people sharing a screen. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.6.0/The-Institute-0.6.0-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+[Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.6.1/The-Institute-0.6.1-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## Take a party
+
+Hold **C** or **LB** to call soldiers. **Y** on the keyboard or **D-pad up** on a controller sends them in behind you. The group follows your route through the gates, takes stairs in pairs and regroups on the other side. In open space a rally forms a circle. A galloping captain can still outrun infantry.
 
 ## Battle lines
 

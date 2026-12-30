@@ -1,1 +1,1 @@
-a5bd59cfb77da20d602fe234a195c738e4b4ba2b497cc4f2d42e1c78c05cca74  The-Institute-0.6.0-Windows.zip
+d51565661d424cce3393f10dc2188ec9815f55fdd51fa1bac494a59bb53d6b86  The-Institute-0.6.1-Windows.zip

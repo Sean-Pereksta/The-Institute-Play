@@ -1,4 +1,14 @@
-# The Institute 0.6.0 · Steel & Standards
+# The Institute 0.6.1 · Steel & Standards
+
+## Follow me
+
+- Soldiers follow the captain’s route through both gates, over a bridge or up the stairs. Riders line up on the nearest side. Camera turns no longer send the party sideways.
+- Soldiers check the footing under shortcuts between elevated walks. A rally stays in file on a ridge and reforms a circle in open ground.
+- Followers defend against immediate contact, then rejoin the captain. A distant enemy or a bag off the road can no longer draw the group away.
+- An assault gives the main column time to arrive when a lone scout reaches the assembly point first. A stalled attack still has a limit.
+- Offscreen horses can skip some leg animation between encounters. Reins, movement, sounds and collision keep running. A nearby threat, an incoming arrow or either player's view brings back the full pose.
+
+## Version 0.6.0
 
 ## Battle lines
 

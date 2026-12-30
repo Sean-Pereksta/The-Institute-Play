@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.6.0
+Steel & Standards 0.6.1
 
 ## Quick start
 
@@ -160,6 +160,10 @@ Search fallen enemies. A captain who recovers a grade III or better weapon or su
 Each completed automatic job counts once, including arrows. The forge can turn out a full Tier V suit at level 12 once it has completed 16 jobs. Recovered V suits require level 12 to wear. Your first Imperial suits go into the vault, one per local captain, before the smith begins fitting troops. Mark a rider on the Roles tab or give an archer a bow to set their specialty. Weapons cap at IV. House damage applies to rival fighters. Animals and structures keep their usual durability.
 
 ### Orders
+
+**Keep a party together.** Hold **C** or **LB** to call soldiers, then release to rally. Press **Y** on the keyboard or **D-pad up** on a controller for **Follow me**. The selected fighters use the ground you crossed, even when you turn the camera. They narrow at the stairs, on bridges and at the gates. In open ground, a rally forms a circle when you stop. A party on a ridge stays in file if there is no safe room for the circle.
+
+Follow keeps a short leash. The party can fight someone at your shoulder or defend itself on the road. Use **Defend me** for a protective screen or **Defend standard** to track the carrier. Give **Attack nearby** to commit the party to a fight. Infantry still need time to catch up if you gallop ahead. Stop on the far side of a crossing to let the rear rank through before you change orders.
 
 **Split a mixed group by role.** On the first Orders ring, tap **F**, **X** on a controller or **Num 6** to cycle Bows, Spears, Infantry, Riders and All. The prompt shows the next available group. Empty categories are skipped. Open Castle to post just the archers, or Field to face the spears down a road. Cancel to restore the prior selection. A successful order keeps the subgroup selected, ready to save. Outside the wheel, the Attack nearby shortcut remains available.
 
