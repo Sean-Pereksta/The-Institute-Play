@@ -1,4 +1,14 @@
-# The Institute 0.6.2 · Steel & Standards
+# The Institute 0.6.3 · Steel & Standards
+
+## Longbow
+
+- A longbow fires arrows 30% faster and extends aim and archer range by 30%. It takes about 0.46 seconds longer to prepare the next shot. A full draw still fires on release.
+- Both bows use the same quiver. Queue another draw during recovery, watch the ring at the sight or switch to a sidearm.
+- Each House issues a longbow to one of its three archers. Find more in higher-rank bow cases or from the forge. The smith alternates longbows and recurves on bow jobs.
+- Wall guards can spot and engage targets beyond the old 49-metre search distance. They still need a clear firing lane. When a crenellation blocks the captain’s aiming camera beside a clear gap, the view rises over the stone.
+- Select Longbow in the gallery for a quick test in Gate drill or Grand melee.
+
+## Version 0.6.2
 
 ## Last House standing
 

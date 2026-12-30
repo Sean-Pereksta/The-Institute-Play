@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.6.2
+Steel & Standards 0.6.3
 
 ## Quick start
 
@@ -53,6 +53,8 @@ Hold one of the five roadside pennants within 10.5 meters and in sight. One pers
 ### Gate drill
 
 Choose **Gate drill** or press **F6** in the gallery. Press **B**, then **E**, and let the guards help. Walk through the gate, draw the bow and fire at three targets. On a controller, press **L3** in the gallery, then **D-pad left** and **A**. The drill tracks each player's shots and points. **F6** resets it. Use the pause menu to return to the gallery.
+
+For a quick bow comparison, cycle to **Longbow** in the gallery with **W** or **Y** before starting Gate drill. The other bow is in your practice pack. Choose it as your secondary to compare shots with **R** or a tap of **Y**.
 
 ### Win for your house
 
@@ -192,6 +194,10 @@ Face incoming steel. Tap guard on yellow to stop one blow, or on green to deflec
 
 A full draw takes about a second. Move in any direction while holding aim. Release for an immediate shot at full draw. After five seconds at anchor the archer starts to shake. The sight wanders and its amber arc shrinks. The string slips at eight seconds. Dodge to cancel. Aim above distant targets to allow for arrow drop.
 
+**Recurve or longbow?** The recurve is quicker to reload. Pick it when several riders are closing the gap. The longbow shoots 30% faster arrows and lets you aim 30% farther. It compensates for more drop, which helps when defending a bridge or shooting from a wall. Both use the same arrows and deal the same damage at matching grades. The longbow adds about 0.46 seconds between shots. A gold ring at the sight fills as you recover. A diamond means the next draw is queued.
+
+In a campaign, look for a **Longbow case** among rank II and higher bow drops. The smith alternates longbows and recurves whenever a bow comes up in the weapon rotation. Each House starts with one longbow and two recurves issued to archers. The chests still start empty.
+
 ### Siege and field construction
 
 **Holding a castle.** Choose **Castle → Defend castle**. Available archers climb the ramparts to cover the road, with up to three posts on the gatehouse and flanking walls. They need access to the stairs, a clear shot and arrows. An empty quiver means a trip to the armory or vault. If both routes close or the arrows run out, expect defenders to fight at the entrance. Leave soldiers to defend the stairs and keep a reserve near the hall.
@@ -283,7 +289,7 @@ The hammer marks near the anvil show progress on the current job. Open the map a
 | Order | Cost | Result |
 |---|---|---|
 | Arrows | 2 timber, 1 iron | Eight arrows in the rack beside the field chest. |
-| Weapon | 3 timber, 2 iron | A sword, spear, bow or weapon upgrade. |
+| Weapon | 3 timber, 2 iron | A sword, spear, longbow, recurve or weapon upgrade. |
 | Armor | 2 timber, 3 iron | Improve a suit, make a spare or finish a full Imperial suit at the final unlock. |
 
 **Need arrows?** Use **E** or **X** on your rack by the hall stairs to take up to eight at a time. Archers can take them too. There are also arrows in the armory, vault, trail stashes and some drops. To fill your own quiver, use the bench beside the anvil in the East Armory and stay put for eight blows, roughly seven seconds. Your own batch costs 2 timber and 1 iron. You can hammer while the smith is working. Interrupted work returns your materials. If iron is tied up in future orders, the bench offers to use the last queued job's materials. It will rejoin the queue when there are supplies.
