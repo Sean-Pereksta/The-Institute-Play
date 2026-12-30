@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.6.1
+Steel & Standards 0.6.2
 
 ## Quick start
 
@@ -56,13 +56,19 @@ Choose **Gate drill** or press **F6** in the gallery. Press **B**, then **E**, a
 
 ### Win for your house
 
-Your house wins when it brings four enemy standards back to its keep. They can come from different rivals. You cannot fight while carrying one. Order an escort to protect you. Witnesses can raise an alarm. Each return transfers up to five of that rival's followers. Death leaves your gear on the ground and starts a 30-second return for a captain or a 120-second return for a soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
+**The last House standing wins.** Take a rival standard and get it inside your own castle. That single delivery ends the rival House. You can deliver even while your own standard is in danger. The carrier cannot fight. Assign an escort and keep a reserve at home.
+
+**Watch the top of your screen.** The first enemy hit on a gate or a defensive structure near home sounds a horn. Both gates share one warning for the siege. The warning resets after the attackers leave and the area stays clear for 30 seconds. A theft sounds a separate signal immediately, even if nobody saw it. The red strip names the carrier and shows distance and direction. The marker stays until the carrier drops the standard or delivers it. Order **Castle → Defend standard** to send guards after the thief. Intercept them and return the loose banner before they finish the run.
+
+Death leaves your gear on the ground and starts a 30-second return for a captain or a 120-second return for a soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
 
 ### When a house falls
 
-A House falls when a capture takes its last five followers. Both players see the two crests and the name of the conqueror, even while waiting to respawn. The announcement waits for you to close any open panel. If your own House falls, you and the last five followers enter the conqueror’s service. Use **Group 1** to direct that company and look for your new colors on the map. Native captains still command the whole House. Living captains keep their gear and position. If you died before the capture, your 30-second timer continues and you return at the new keep.
+When a rival delivers your standard, you and five soldiers enter its service. The rest of the defeated army leaves the campaign permanently. Both gates stand open and the defeated standard stays out of play. If you were carrying another House’s banner, it drops where you stood.
 
-After the fourth return, the ArchGovernor crowns the winning House's native captain with the most personal returns. A tied score favors the earlier seat. An AI fighter can receive the crown for a House without a native captain. Press **Space** or controller **A** to skip the procession.
+Both players see the names and crests of the Houses involved, even during a respawn. Use **Group 1** to direct your five soldiers and look for your new colors on the map. Native captains still command the whole House. Living captains keep their position, wounds and equipment. If you died before the capture, your 30-second timer continues and you return at the new keep.
+
+When only one House remains, the ArchGovernor crowns the winning House's native captain with the most personal returns. A tied score favors the earlier seat. An AI fighter can receive the crown for a House without a native captain. Press **Space** or controller **A** to skip the procession.
 
 The crowned leader receives 1,000 points. Other native winners earn 750 each. A winner serving after defeat earns 300, even after several changes of allegiance. Other Houses earn zero. These are single-match scores. **Enter** or **A** lets you explore after scoring. **F10** or **Y** starts a new match.
 
@@ -130,7 +136,7 @@ Take ground early and keep pressing once the roads are secure. A held post adds 
 | Win on enemy ground | 5 | Defeat a fighter within 125 m of their keep or 32 m of their post. The same victim pays your House once per 100 seconds. |
 | Breach a rival castle | 30 outer / 20 hall | Break each gate. Each has a separate three-minute reward cooldown. |
 | Return plunder | 15 | Bring stolen goods back through your gate. The same rival pays once per three minutes. |
-| Capture an enemy standard | 40 | Get it home. Four captures win the game. |
+| Capture an enemy standard | 40 | Deliver it inside your castle. The rival House falls. |
 
 A captain who helps secure a post or drop adds 5 Power to the House award. That bonus applies once even if both help. Each qualifying captain gets 25 proficiency. **A captain who opens a contested shipment gets 40 proficiency instead.** Open it yourself or cover the opener within 12 m for the final three seconds. A House at least two levels behind may earn another 5 Power on an offensive objective once per two minutes. Trading the same post over and over has a cooldown.
 

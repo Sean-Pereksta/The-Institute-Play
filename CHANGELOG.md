@@ -1,4 +1,14 @@
-# The Institute 0.6.1 · Steel & Standards
+# The Institute 0.6.2 · Steel & Standards
+
+## Last House standing
+
+- The campaign ends when only one House remains. The number of standards a single House delivered no longer decides the winner.
+- Delivering an enemy standard eliminates its House immediately. Its human captains continue in service with five transferred soldiers. Other troops leave permanently. Fallen standards stay out of play.
+- If your House falls while you are carrying another standard, that banner drops at your position. Another runner can recover it.
+- The first damaging hit to a gate or nearby fortification triggers a warning at the top of the defenders’ screens. Further hits in the same battle stay quiet. A separate signal announces a stolen standard immediately and tracks the carrier.
+- The final procession names the last conquest and displays all four defeated banners, including Houses that fell to another rival.
+
+## Version 0.6.1
 
 ## Follow me
 

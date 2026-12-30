@@ -2,11 +2,17 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.6.1** is a third-person siege game for one player or two people sharing a screen. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.6.2** is a third-person siege game for one player or two people sharing a screen. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.6.1/The-Institute-0.6.1-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+[Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.6.2/The-Institute-0.6.2-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## Last House standing
+
+Deliver a rival standard inside your castle to bring down its House. The defeated captains continue in service with **five** soldiers in Group 1. Their other soldiers leave the battle permanently. If your own standard is stolen you can still intercept the runner. Only the last House standing wins.
+
+The first damaging hit to your gates or nearby fortifications triggers one warning per siege. A stolen banner immediately sounds a separate signal and shows its carrier, distance and bearing. You can still use **Castle → Defend standard** to send soldiers after the thief.
 
 ## Take a party
 
