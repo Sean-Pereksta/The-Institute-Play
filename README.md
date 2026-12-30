@@ -2,11 +2,19 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.7.0** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.7.1** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.0/The-Institute-0.7.0-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.1/The-Institute-0.7.1-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## From the saddle
+
+Aim with the camera. Press **left click / RT** for a passing cut on either flank or face ahead to lean over the reins. Start just before drawing level with the target. Aim across the horse for the next cut to switch sides.
+
+Carrying a standard? The rival House can send newly returned guards and available riders after you. Bring an escort and keep some stamina to dodge a charge.
+
+On Windows, try **Speed** at 1280 × 720. Press **F9** to change the graphics mode. Speed and Adaptive can switch from VSync to a monitor-based cap if presentation repeatedly stalls. You can override this in the field manual.
 
 ## Play together
 

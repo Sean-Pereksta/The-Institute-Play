@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.7.0
+Steel & Standards 0.7.1
 
 ## Quick start
 
@@ -24,11 +24,13 @@ Use a desktop browser with hardware acceleration. Host on the faster computer an
 
 ### For smoother play
 
-Start at 1280 × 720. Press **F9** in play or use **R3** in the field manual to select **Adaptive** or **Speed**. Adaptive adjusts 3D resolution without scaling the text. Speed uses a fixed resolution scale. Existing graphics choices still apply.
+Start at 1280 × 720. Press **F9** in play or use **R3** in the field manual to select **Speed** or **Adaptive**. On Windows, Speed sets a steady 3D resolution for your window. In a larger solo window, distant scenery may look a little softer. The HUD keeps its full resolution. Adaptive adjusts the 3D picture as the fighting gets busier.
 
-If several frames in a row take over 79 ms, the game gives a fresh attack, block or dodge an earlier frame. This can trade some catch-up time for a quicker view of the action. Normal timing resumes on the next frame. Both players keep the same combat timing.
+During repeated severe stalls, Windows solo play in Speed or Adaptive briefly limits how many simulation steps run before showing a new picture. The match can slow slightly during overload. Attacks, blocks and dodges still use the same timing in the simulation. If several frames in a row take over 79 ms, a fresh attack, block or dodge also gets priority on the next frame.
 
-**VSync** starts off. A display limit follows the monitor refresh rate between 60 and 120 FPS. The simulation runs at 60 Hz. If you see horizontal tearing, open the field manual with **Tab** and click **VSync**, press **V**, or use **D-pad up**. On a slower display this can add delay. Press the same control in the manual to switch back. In the field, **V** and **D-pad up** keep their command functions.
+**VSync** starts off. Windows normally caps rendering at the monitor rate, between 60 and 120 FPS, and runs combat at 60 Hz. If VSync repeatedly delays frames in **Speed** or **Adaptive**, the game can switch to that cap for the current session. Look for **Auto** beside the frame limit in the field manual. Your saved preference stays the same.
+
+If you notice horizontal tearing, open the field manual with **Tab** and click **VSync**, press **V**, or use **D-pad up**. The game saves your choice and keeps it for the rest of the session. In the field, **V** and **D-pad up** keep their command functions.
 
 ## Your first sortie
 
@@ -77,6 +79,8 @@ For a quick bow comparison, cycle to **Longbow** in the gallery with **W** or **
 **The last House standing wins.** Take a rival standard and get it inside your own castle. That single delivery ends the rival House. You can deliver even while your own standard is in danger. The carrier cannot fight. Assign an escort and keep a reserve at home.
 
 **Watch the top of your screen.** The first enemy hit on a gate or a defensive structure near home sounds a horn. Both gates share one warning for the siege. The warning resets after the attackers leave and the area stays clear for 30 seconds. A theft sounds a separate signal immediately, even if nobody saw it. The red strip names the carrier and shows distance and direction. The marker stays until the carrier drops the standard or delivers it. Order **Castle → Defend standard** to send guards after the thief. Intercept them and return the loose banner before they finish the run.
+
+**Plan the escape before taking the banner.** Even after you break line of sight, a rival captain can send newly returned guards and mounted patrols down your escape route. They need a clear attack to hit you. Take an escort, watch the roads ahead and save some stamina to change direction as a rider commits.
 
 Death leaves your gear on the ground and starts a 30-second return for either human player or a 120-second return for an AI soldier. Anyone following, rallying around or protecting you falls back to defend your castle. Other groups keep their existing orders. While you wait, watch a living ally. Cycle with **A / D**, the **mouse wheel**, **LB / RB** or the D-pad. The second keyboard player uses **Left / Right**. Look around with the mouse, the right stick, or **I J K L** on the second keyboard seat. Your view switches automatically if the person you are following falls. Hunt and resupply your house to increase defenders' maximum health.
 
@@ -245,6 +249,8 @@ Stand beside the saddle. Tap **E**, gamepad **X** or **Num 3** for keyboard play
 
 Hold **S** or pull back on the left stick to back up. Steer with a diagonal. The horse slows before changing direction. Walking gives shorter steps. Dismount inside your own castle and leave the horse still for 15 seconds. It will trot to a free stall on the east lawn and back into the bay. Taking the saddle interrupts the return. A new scare restarts the wait. The horse icon marks your stable on the local compass. The map lists how many of the 20 bays are occupied.
 
+**Strike from the saddle.** Turn the mouse or right stick toward the target, then swing with **left click / RT**. Face straight down the road to lean over the horse. For a target alongside you, look over that flank and angle down toward their shoulder. Your sword hand rises over the reins for a left cut. Begin the swing just before you draw level. Once the stroke commits, looking around leaves the cut on its original side. Aim the next strike at the other flank to change sides in a combination. When an opponent comes close, the view rises over your shoulder to show the soldier beyond the horse.
+
 **Water.** Horses can wade through water up to 70 cm deep. At deeper channels, the horse snorts, rears once and steps back. Turn, reverse, or take a bridge. Dismount on dry ground to swim.
 
 **Field riders.** Watch the roads out of the gate. Scouts, patrols, collectors and raiders can take a free horse on a longer run. Automatic assignments keep the original near-gate horse free for your captain. Collectors dismount to pack a stack or search a fallen enemy and can retrieve the horse for the trip home. Mark wood, iron or a bag and order **Forage** or **Gather**, even with a rider selected. To take a castle, mark an enemy door or aim inside the walls and choose **Field → Attack point**. Even soldiers you ordered to mount will step down for the assault. Runners take a clear breach straight ahead. Flankers can still go over the wall. **Dismount** takes priority over automatic remounting.
@@ -363,7 +369,7 @@ Tap **middle mouse**, **N**, **R3** or player two’s **O** to lock on. Aim towa
 
 **Fight at spear distance.** A planted thrust can reach a standing opponent around three metres away. Keep the point down the road and use the extra reach before a sword fighter closes. Turning, side steps and backpedalling slow down with the spear readied. A missed thrust leaves an opening.
 
-Steer with the mouse or right stick as the weapon winds up. Look down for a low cut or up for a higher line. Once the stroke commits, the edge follows through. Moving past the sharpened part of the weapon can dodge a hit. From horseback, look down the right flank for a close spear or trident thrust. Level the view for a forward thrust. Paired blades strike on both sides of the saddle.
+Steer with the mouse or right stick as the weapon winds up. Look down for a low cut or up for a higher line. Once the stroke commits, the edge follows through. Moving past the sharpened part of the weapon can dodge a hit. From horseback, aim a spear or trident ahead or over either flank. Leave room for the point. With paired blades, the side you face strikes first, then the other blade follows.
 
 Face an incoming cut. The **yellow shield** means a timed guard can catch the blow. The **green star** is your chance for a perfect parry. Tap right click or LT to bat the blade away, then attack for a quick counter. Hold the button to stay behind your guard. A recent attempt, low guard energy, poor facing or an uninterruptible action can prevent the perfect cue. The marker changes shape as well as color.
 

@@ -1,3 +1,25 @@
+# The Institute 0.7.1 · Steel & Standards
+
+## Fighting from horseback
+
+- Aim with the camera and swing with left click or RT. Face forward to lean over the saddle. Look to either side for a passing cut. The rider turns at the waist and lifts the sword over the reins for the far side.
+- The camera rises over the saddle near an opponent so the horse leaves the target in view. Bows and the cavalry lance keep their own sights.
+- The moving blade determines contact. A defender on the threatened side can time a parry. Turn away too early and a cut can land behind the guard.
+- Switch sides between strikes. Spears and tridents can thrust out to either flank. Paired blades lead with the selected hand.
+- Starting a mounted swing no longer pushes the horse away from an opponent just as a shorter blade reaches them.
+
+## A stolen standard
+
+- Computer captains keep sending help after the original sighting expires. Returning guards join the pursuit. Harder opponents can commit more soldiers and up to three riders while keeping a reserve.
+- Guards can cut ahead or take a free horse when riding will save time. They still need to catch you and make contact. A committed charge can miss.
+- If you drop the standard, defenders switch to the pickup and escort their keeper home. A human commander’s chosen orders still take priority.
+
+## Windows performance
+
+- Speed and Adaptive detect repeated VSync stalls and can use a monitor-based frame cap for the session. The field manual shows the change. You can override it there.
+- In a solo window, Speed scales the 3D picture and uses a smaller shadow map. Text and markers stay sharp. During sustained stalls, solo play can slow briefly to show the next frame sooner.
+- Distant troops stagger routine decisions. Nearby duels and new orders get immediate attention. Supply chests share geometry and arriving supplies spread route requests across several steps.
+
 # The Institute 0.7.0 · Steel & Standards
 
 ## Play together
