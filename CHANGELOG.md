@@ -1,4 +1,13 @@
-# The Institute 0.7.2 · Steel & Standards
+# The Institute 0.7.3 · Steel & Standards
+
+## Responding to a late frame
+
+- In Windows solo play, Speed and Adaptive now check the frame in progress when you attack, guard or dodge. If drawing has already taken about 38 ms, a fresh action can take priority for one frame. The game runs at most two simulation steps before drawing the motion, then restores its usual limit. Repeated hitches can still slow the match slightly.
+- Combat keeps the same 60 Hz Windows simulation, reach, stamina costs and timing windows. Split screen and online games keep their existing input timing.
+- Castles reuse identical pieces of stonework. Each House keeps its own doors, flags, color, collision and damage state. This saves graphics memory with the original textures.
+- Distant trees use tighter outlines where the screen resolution allows it. All eight species retain their original foliage textures and viewing angles.
+
+## 0.7.2 · Steel & Standards
 
 ## All hands to the standard
 

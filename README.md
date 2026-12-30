@@ -2,11 +2,15 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.7.2** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.7.3** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.2/The-Institute-0.7.2-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.3/The-Institute-0.7.3-Windows.zip) · [Read the field manual](PLAY.md) · [Release notes](CHANGELOG.md)
 
-Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 420 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 421 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+
+## What changed in 0.7.3
+
+In Windows solo play, **Speed** and **Adaptive** give a fresh attack, guard or dodge priority when a frame runs long. The timing for parries, stamina and blade contact stays the same. Repeated stalls can still slow a crowded fight. Castles now share identical stonework in memory, and distant trees draw fewer empty pixels.
 
 ## All hands to the standard
 

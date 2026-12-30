@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.7.2
+Steel & Standards 0.7.3
 
 ## Quick start
 
@@ -26,7 +26,7 @@ Use a desktop browser with hardware acceleration. Host on the faster computer an
 
 Start at 1280 × 720. Press **F9** in play or use **R3** in the field manual to select **Speed** or **Adaptive**. On Windows, Speed sets a steady 3D resolution for your window. In a larger solo window, distant scenery may look a little softer. The HUD keeps its full resolution. Adaptive adjusts the 3D picture as the fighting gets busier.
 
-During repeated severe stalls, Windows solo play in Speed or Adaptive briefly limits how many simulation steps run before showing a new picture. The match can slow slightly during overload. Attacks, blocks and dodges still use the same timing in the simulation. If several frames in a row take over 79 ms, a fresh attack, block or dodge also gets priority on the next frame.
+**During a hitch.** In Windows solo play, Speed and Adaptive can show the start of an attack, guard or dodge sooner when a frame is already late. The game runs at most two simulation steps before drawing that move, then restores the usual limit. A second press in quick succession shares that opportunity. If delays keep happening, the match can run a little slower than real time. Sword contact, parry and dodge windows still use the same in-game timing.
 
 **VSync** starts off. Windows normally caps rendering at the monitor rate, between 60 and 120 FPS, and runs combat at 60 Hz. If VSync repeatedly delays frames in **Speed** or **Adaptive**, the game can switch to that cap for the current session. Look for **Auto** beside the frame limit in the field manual. Your saved preference stays the same.
 
