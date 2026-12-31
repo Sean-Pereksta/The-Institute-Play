@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.7.3
+Steel & Standards 0.7.4
 
 ## Quick start
 
@@ -134,7 +134,7 @@ Split screen works with a gamepad for player two or arrow keys for movement and 
 
 The **Arms** branch improves your fighting skills. Your captain keeps those skills when you swap weapons. The Roman numeral on a weapon is its equipment grade. It changes with the item you draw.
 
-**Proficiency belongs to your captain for this match.** A kill earns 100 XP. A guard break or damage totaling 15% of the enemy’s maximum health in the eight seconds before an ally’s kill earns one 40 XP assist. Helping secure a post or major drop earns 25 XP. You get one point at each of 100, 300, 600 and 1,000 XP. Skills survive a death and a change of allegiance. A choice made while spectating activates on respawn.
+**Proficiency belongs to your captain for this match.** A kill earns 100 XP. A guard break or damage totaling 15% of the enemy’s maximum health in the eight seconds before an ally’s kill earns one 40 XP assist. Helping secure a post or major drop earns 25 XP. Earn one point per rank up to **rank 10**. The milestones are 100, 300, 600, 1,000, 1,500, 2,100, 2,800, 3,600, 4,500 and 5,500 XP. Skills survive a death and a change of allegiance. A choice made while spectating activates on respawn.
 
 | Branch | First perk | Then choose one |
 |---|---|---|
@@ -142,6 +142,12 @@ The **Arms** branch improves your fighting skills. Your captain keeps those skil
 | Footwork | Breath increases safe stamina recovery by 10% | Light Step saves 2 stamina on a combat dodge. Sure Foot reduces ordinary melee pushback by 10%. |
 | Hunt | Tracker marks a fresh trail within 25 m | Fieldcraft extends boons by 30 s. Fletcher recovers a spent arrow when you retrieve your own bow kill. |
 | Command | Rally adds 10% to a partial call’s radius | Engineer shortens your own repair work by 10%. Pathfinder marks a reachable interception and estimates travel time. |
+
+**Mastery** opens when you learn the first perk in any branch and one of its two specializations. Each mastery costs one point. At rank 10 you can take all three masteries, the four starting perks and three specializations. Alternatively, specialize in all four branches and take two masteries. Select a specialization and move down again to reach the row. Use left and right to compare, or click a mastery.
+
+- **Long Guard** raises guard from 100 to 125 and extends a tap from 325 to 425 milliseconds. You still need to time the parry.
+- **Quick Cut** speeds up light strikes and recovery on foot by 12% after the windup. Heavy attacks, lunges, counters and mounted cuts keep their own timing.
+- **Endurance** raises stamina from 100 to 125. A white tick marks the original 100 on either expanded bar. Learning or refunding a perk keeps the same percentage of energy.
 
 Click a perk and **Learn**. Or move with the left stick or D-pad, then press **A**. **B** backs out. P1 can also use WASD and Enter. P2 uses arrows, Num 3 and Num 2. To rebind the shortcut, use **R** or P2 **Num 0** in the tree. Reset once per match beside a safe friendly equipment chest with **X** twice, P2 **Num 6** twice, or the Reset and Confirm buttons. Stay clear of combat for five seconds first.
 
@@ -162,7 +168,7 @@ Take ground early and keep pressing once the roads are secure. A held post adds 
 
 A captain who helps secure a post or drop adds 5 Power to the House award. That bonus applies once even if both help. Each qualifying captain gets 25 proficiency. **A captain who opens a contested shipment gets 40 proficiency instead.** Open it yourself or cover the opener within 12 m for the final three seconds. A House at least two levels behind may earn another 5 Power on an offensive objective once per two minutes. Trading the same post over and over has a cooldown.
 
-Search fallen enemies. A captain who recovers a grade III or better weapon or suit from an enemy killed by a rival earns **10 proficiency**. One trophy award per casualty. Swapping spare gear into the bag cannot earn it again.
+Search fallen enemies. A captain who recovers a grade III or better weapon or suit from an enemy killed by a rival earns **10 proficiency**. One trophy award per casualty. Recovering the same bundle of surplus gear brings no extra trophy award.
 
 | Level | Power | House HP bonus with 10+ food | Max HP with 50 food | Damage against fighters | Forge milestone |
 | ---: | ---: | ---: | ---: | ---: | --- |
@@ -216,7 +222,9 @@ Tap **C**, **LB**, or player two’s **Num 7** to clear your selection. This kee
 
 ### Guard and archery
 
-Face incoming steel. Tap guard on yellow to stop one blow, or on green to deflect the weapon and earn a counter. You have 175 milliseconds before contact for a perfect parry. A quick tap protects you for up to 325 milliseconds. Holding guard keeps the defense up and each blow costs endurance. Press **Q** with a direction to dodge. While choosing a building, **Q** cycles the plans instead.
+Turn toward the attacker. Tap right click or **LT** on the **green star** to parry, then attack to counter. Within about 30° of center, you have the full 175 milliseconds before contact. The window narrows as you turn, down to 105 milliseconds at 48°. Further around your shoulder you can still block within reach of your guard, especially with a shield. You cannot parry a cut from behind.
+
+A tap on the **yellow shield** protects you from one blow for up to 325 milliseconds, or 425 with Long Guard. Hold to keep blocking. Face a cut squarely to save energy. A normal sword block costs 22 guard and a heavy block costs 42. A shield reduces those costs to 15 and 35. Three heavy hits can break a standard full guard. Time a parry or dodge to save it. Press **Q** with a direction to dodge. While choosing a building, **Q** cycles the plans instead.
 
 A full draw takes about a second. Move in any direction while holding aim. Release for an immediate shot at full draw. After five seconds at anchor the archer starts to shake. The sight wanders and its amber arc shrinks. The string slips at eight seconds. Dodge to cancel. Aim above distant targets to allow for arrow drop.
 
@@ -403,9 +411,13 @@ A human captain returns after **30 seconds** in the campaign. On death, troops f
 
 In your pack or at a friendly chest, select a weapon and click **Equip Primary** or **Equip Secondary**. Choose the slot with **E / R** or **A / Y**. **F / X** gives a chest item to a teammate. Confirm the recipient with **E / A** or back out with **right click / B**. To change hands in the field, tap **R** or **Y**. Hold **Y** or press **U** to open your pack. When carrying a standard, **R** drops it. Grade II has a brushed steel hilt, grade III has warm bronze fittings, and grade IV has a gold-mounted guard with darkened steel and a bright cutting edge. The second weapon is a real item in your pack. Sharing or dropping it removes the binding.
 
-**Better gear fits a full pack.** An upgrade to your held weapon stays in hand. A stronger version of the weapon in the second slot goes into that slot. When all seven cells are occupied, a stronger item can also replace the weakest loose spare. Boots and your chosen weapon slots are protected. The old gear stays in the fallen fighter's bag or goes to another fighter or the vault when issued from a chest. Hold on to the starting sword and you can still draw it with a full pack. At home, **Best of** shows the strongest matching piece. Issue it to reveal the next one. Archer, rider and plate sets stay separate.
+**A full pack still takes loot.** A better version of your primary or secondary replaces it in the same slot. A stronger item can replace your weakest loose spare. Displaced gear, duplicates and pieces that do not fit travel with you as **For vault** cargo. Check the count in your pack. You can carry this cargo home, but you cannot equip it in the field. Your starting sword remains available even with seven occupied slots.
 
-**When you come home**, loose equipment moves to the team vault. You keep your equipped primary and secondary weapons, worn suit, equipped boots and personal arrows. A short delay lets you check a delivery before idle house members at home choose useful upgrades. The chest waits while you pick a recipient. Fighters respect their roles, issued gear and armor requirements.
+**On returning home**, you deposit the bundle and loose equipment in your House vault. You keep both equipped weapons, your worn armor and boots, and your arrows. Surplus recovered inside the keep goes into the vault immediately. Your House waits six seconds after your delivery before issuing upgrades. Opening the chest pauses issue while you choose a recipient.
+
+**Troops bring back spares.** Foragers can collect weaker or duplicate equipment even with both hands full. A suitable nearby ally may take an upgrade immediately. A follower stays with you until ordered elsewhere. Free patrols return after danger passes. If a carrier falls, the bundle drops with them. After nine seconds a friendly collector can recover the freight and leave the fallen fighter’s own kit in place.
+
+**At the vault**, idle troops at home choose upgrades that fit their roles, assigned gear and House level. Gear nobody needs stays in reserve. **Best of** shows the strongest matching piece. Issue it to reveal the next one. Archer, rider and plate sets stay separate.
 
 The **Worn** tab swaps suits and weapons between fighters. The quiver follows a bow. **Vault** draws on the home reserve. Both the field chest and east armory draw on the same stock of newly made equipment. Equipping a bow doesn't create arrows. Take some from the rack, forge them or find them on the road.
 

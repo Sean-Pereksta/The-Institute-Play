@@ -2,15 +2,23 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.7.3** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.7.4** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.3/The-Institute-0.7.3-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.4/The-Institute-0.7.4-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 421 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
 
-## What changed in 0.7.3
+## What changed in 0.7.4
 
-In Windows solo play, **Speed** and **Adaptive** give a fresh attack, guard or dodge priority when a frame runs long. The timing for parries, stamina and blade contact stays the same. Repeated stalls can still slow a crowded fight. Castles now share identical stonework in memory, and distant trees draw fewer empty pixels.
+Turn into the attack and tap **right click** or **LT** on the green star. Facing your attacker gives you the most time to parry. Heavy blows drain a held guard quickly. Dodge sideways once a running swing commits.
+
+Earn one point per proficiency rank, up to rank 10 at 5,500 XP. Learn a branch’s first perk and either specialization, then move down to Mastery. **Long Guard** adds 25 guard and 100 ms to a tap. **Quick Cut** speeds up light strikes and recovery on foot by 12% after the windup. **Endurance** adds 25 stamina. You can earn all three. Press **F7** for P1 or **F5** for P2, or hold **View** on a controller.
+
+A full pack can still collect gear. **For vault** shows how much extra equipment you are bringing back. Your two equipped weapons stay with you. Troops carry spare gear home, take useful upgrades and leave the rest in the vault. The rope anchors on the high bridge now sit in the ground, and the approaches are clear.
+
+## Windows performance
+
+In Windows solo play, **Speed** and **Adaptive** give a fresh attack, guard or dodge priority when a frame runs long. Repeated stalls can still slow a crowded fight. Castles now share identical stonework in memory, and distant trees draw fewer empty pixels.
 
 ## All hands to the standard
 

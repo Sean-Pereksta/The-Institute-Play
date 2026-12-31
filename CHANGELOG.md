@@ -1,4 +1,27 @@
-# The Institute 0.7.3 · Steel & Standards
+# The Institute 0.7.4 · Steel & Standards
+
+## Ten ranks of proficiency
+
+- Complete either path in any branch to unlock Mastery. Each choice costs one point. You can earn all three during the same campaign. Ranks five through ten arrive at 1,500, 2,100, 2,800, 3,600, 4,500 and 5,500 XP. House Power still goes to level 18.
+- **Long Guard** adds 25 guard and 100 ms of tap coverage. **Quick Cut** speeds up light strikes and recovery on foot by 12% after the windup. **Endurance** adds 25 stamina.
+- Open the tree with **F7** for P1, **F5** for P2, or hold **View**. Move down through a specialization to reach Mastery.
+
+## Guard and counter
+
+- Look toward the attacker for the widest parry window. A glancing angle gives you less time and costs more guard energy. A single tap can deflect one strike. The green star follows the same timing and facing rules.
+- Ordinary cuts show 50 ms more windup and heavy attacks show 83 ms more. Running and jumping attacks add 33 ms and mounted cuts add 17 ms. Counterattacks stay quick. Quick Cut leaves the windup intact.
+- Heavy blows and charged thrusts cost 42 guard to block head-on with a sword or 35 with a shield. A well-timed parry saves most of that energy.
+
+## Bring the gear home
+
+- Full packs and troop bundles accept surplus equipment. Replaced gear travels with its collector. You can see how many extra pieces you carry in the pack.
+- Deliveries go to your own vault. Both equipped weapons, worn gear and arrows stay with you. Troops use suitable upgrades and keep everything else in reserve.
+- Free patrols return with spare gear when safe. Followers keep their orders. If a carrier falls, allies can recover the freight after a short delay.
+- The quartermaster checks new deliveries between turns through older stock. A useful upgrade can reach a soldier quickly even with hundreds of spares.
+- Houses leave soldiers carrying loot on their way home. A full House needs at least four available soldiers to contest a major cache.
+- The four rope posts at the high gorge bridge now reach into the slopes and the landing is clear of rocks.
+
+## 0.7.3 · Steel & Standards
 
 ## Responding to a late frame
 
