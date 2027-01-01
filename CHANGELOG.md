@@ -1,6 +1,67 @@
-# The Institute 0.7.4 · Steel & Standards
+# The Institute 0.8.1 · Steel & Standards
 
-## Ten ranks of proficiency
+## 0.8.1
+
+- Listen for the difference between a shaft pushing someone away and a trident catching them. Paired blades give a second rush of air as the return cut begins. A kick into a guard has an extra shield impact.
+- Arrows have separate nock, draw and release sounds. A hit on wood, a deflection and a hit on a fighter each have their own sound.
+- Orders, gear and parries use shorter, lower sounds. There are several takes of common footsteps, hoofbeats and impacts. Forest ambience has a softer bed of moving leaves.
+- Battle horns and nearby strikes have reserved audio channels. Distant ranks grow quieter in a crowd. On Windows, a single screen follows the camera in stereo. Shared split-screen sound stays centered.
+- In browsers the title streams during loading and gameplay music decodes in short sections in the background. Windows skips repeated mixer changes while a track plays at a steady level.
+- Five original orchestral themes follow the action. The gallery, peaceful stretches, fighting, a stolen home standard and the run back with a captured flag each sound different. The music makes room for a warning horn.
+- Press **[** or **]** to adjust music independently. The gallery and help screen also have a Music button. From help, D-pad down cycles music levels and X toggles all sound.
+
+## 0.8.0
+
+- Hold a mountain keep in **Last Stand**. Fight five waves solo or with a second defender on split screen or through the matching Online package. Watch the approaches, fend off mounted attackers and repair the outer gate and hall door between assaults.
+- Choose Campaign, 1v1 Duel or Last Stand in the gallery. Press **F6 / L3** to try all 12 weapons, both bows and mounted attacks against a moving target in the Practice Range.
+- Tap attack with a crowded weapon for a close strike. Spears shove harder and hold a line. A heavy trident thrust checks sideways movement. Sprint attacks reach retreating targets more reliably. Look down beside a horse to make a short mounted stab.
+- Press attack and guard together for a front kick. The knee lifts first, the heel drives forward and the leg retracts before landing. A kick breaks cover and can send an enemy down the steps.
+- Aim through the windup, steer blade cuts with movement and press the attack after a well-faced parry. Paired blades chain faster. Runners collide, and cavalry can part an infantry line.
+- Read directional hit reactions, impact marks, damage numbers and distinct arrow sounds. Arrows can stick to a moving shield or fighter. A perfect shield parry deflects a shot.
+- Build and mend through traffic. A passing soldier cannot erase progress. Direct damage can still interrupt work.
+
+## 0.7.11
+
+- Select **Conqueror** as the fifth difficulty. Every enemy soldier fights at Champion skill. Enemy commanders launch earlier full-army invasions, regroup sooner and recall their forces to defend the walls, gate and hall.
+- Each player-led House starts five soldiers short on Conqueror. Campaign gives you 15 and each AI House 20. Duel gives you 35 against 40. Co-op shares one army and competitive applies the reduction to both player Houses.
+- The difficulty selector and online lobby show the starting strengths before you play.
+
+## 0.7.10
+
+- The forge and granary now open directly onto the courtyard, 12 meters closer to the main gate. Look for the anvil and wheat signs above the arches.
+- Troops use the new entrances to reach the supplies and upstairs vaults.
+
+## 0.7.9
+
+- Choose Archers to the Walls to send every selected bow carrier to a separate firing position. Clear the selection first to call all available archers in your House.
+- Posted archers come down to repel a gate attack or an intruder and return to their posts when the keep is clear.
+
+## 0.7.8
+
+- Fighters favor visible opponents targeting them. Lock onto a nearby soldier to draw their attention.
+- Soldiers spread out among available rivals. They can still gang up when they have the numbers or need to recover a stolen standard.
+
+## 0.7.7
+
+- Fixed grass flickering through the stone paving in both Duel castles.
+- Select 1v1 Duel for a two-castle alpine battlefield. Each side has 40 soldiers. Capture and return the rival standard to win.
+- Play solo, share command and soldier roles in co-op, or lead rival armies in competitive split screen or online.
+- Look for a new supply drop at the arched bridge every minute and loot along both approaches.
+- Faster horses send deer farther before they recover.
+
+## 0.7.6
+
+- Both mounts rear on a high-speed collision.
+- Deer flee mounted players. A running horse knocks them back, with a nonlethal fall and a staged recovery.
+
+## 0.7.5
+
+- Split screen has a Mode button. Press M or D-pad up to switch between shared and rival Houses.
+- Melee drops rotate war hammers, tridents and greatswords more frequently at six and ten minutes.
+
+## 0.7.4
+
+### Ten ranks of proficiency
 
 - Complete either path in any branch to unlock Mastery. Each choice costs one point. You can earn all three during the same campaign. Ranks five through ten arrive at 1,500, 2,100, 2,800, 3,600, 4,500 and 5,500 XP. House Power still goes to level 18.
 - **Long Guard** adds 25 guard and 100 ms of tap coverage. **Quick Cut** speeds up light strikes and recovery on foot by 12% after the windup. **Endurance** adds 25 stamina.

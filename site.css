@@ -112,3 +112,9 @@ dt{color:#e5edf3}dd{text-align:right;color:var(--honey);font-weight:600}
  .bar button,.bar a{min-height:30px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#cinema .takes{display:flex;gap:8px;margin:11px 0 0}
+#cinema .takes button{padding:.49em .94em;border:1px solid #88744c;border-radius:5px;font-size:15px}
+#cinema .takes button[aria-pressed=true]{background:#f6d18e;color:#091a2a;font-weight:600}
+#cinema .takes button:hover{border-color:#ffc762}
+#cinema video{margin-top:13px;max-height:max(38svh,calc(87svh - 191px))}

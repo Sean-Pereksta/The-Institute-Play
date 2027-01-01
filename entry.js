@@ -1,11 +1,14 @@
 'use strict';
 const $ = (name) => document.getElementById(name);
 const shortcuts = [
+  ["Gallery · battlefield", "F3", "Tap R3"],
+  ["Gallery · practice", "F6", "Tap L3"],
   ["Move / look", "WASD / Mouse", "Left / right stick"],
   ["Sprint / jump", "Shift / Space", "L3 / A"],
   ["Lock on / release", "Tap or hold N", "Tap or hold R3"],
   ["Strike / heavy", "Tap or hold left click", "Tap or hold RT"],
   ["Parry / guard", "Tap or hold right click", "Tap or hold LT"],
+  ["Front kick", "Both mouse buttons", "LT + RT"],
   ["Dodge", "Q", "B"],
   ["Interact / mount", "E", "X"],
   ["Switch / inventory", "R / U", "Tap or hold Y"],
@@ -13,10 +16,11 @@ const shortcuts = [
   ["Follow me", "Y", "D-pad up"],
   ["Attack nearby / ahead", "F / 6", "LB + X / LB + A"],
   ["Map / proficiency", "M / F7", "Tap or hold View"],
+  ["Music volume", "[ or ]", "D-pad down in help"],
   ["Pause / manual", "Tab", "Start"]
 ];
 const params = new URLSearchParams(location.search);
-const windowsURL = document.querySelector('[data-windows]').href;
+
 const options = Array.from(document.querySelectorAll('[data-input]'));
 const help = $('help');
 let frame;
@@ -36,7 +40,7 @@ function bindings(index) {
     : "Hold C and press G to give orders to the soldiers in your circle. Click inside the game to capture the mouse.";
 }
 options.forEach(btn => btn.onclick = () => bindings(+btn.dataset.input));
-document.querySelectorAll('[data-windows]').forEach(a => a.href = windowsURL);
+
 document.querySelectorAll('[data-controls]').forEach(b => b.onclick = () => {
   let pad = false;
   try { pad = navigator.getGamepads && Array.from(navigator.getGamepads()).some(p => p?.connected); } catch {}
@@ -57,7 +61,7 @@ function launch() {
   frame = document.createElement('iframe');
   frame.title = 'The Institute game';
   frame.allow = 'autoplay; fullscreen; gamepad';
-  frame.src = 'battle/index.html' + (params.has('meter') ? '?meter' : '');
+  frame.src = 'battle/index.html?v=081' + (params.has('meter') ? '&meter' : '');
   $('arena').append(frame);
   frame.focus();
 }
@@ -88,7 +92,13 @@ window.addEventListener('message', event => {
     focusGame();
   }
   if (event.data?.kind === 'battle-exit') finish();
-  if (event.data?.kind === 'open-rooms') location.assign('lobbies/');
+  if (['open-duel','open-rooms','open-stand'].includes(event.data?.kind)) {
+    const url=new URL('lobbies/',location.href);
+    if(event.data.kind==='open-stand') url.searchParams.set('stand','1');
+    if(event.data.kind==='open-duel') url.searchParams.set('duel','1');
+    if(event.data.conqueror===true) url.searchParams.set('conqueror','1');
+    location.assign(url);
+  }
 });
 const view = $('arena');
 if (!document.fullscreenEnabled) $('fullscreen').hidden = true;
@@ -100,9 +110,15 @@ $('fullscreen').onclick = async () => {
 document.addEventListener('fullscreenchange', focusGame);
 $('watch').onclick = () => {
   $('cinema').showModal();
-  if (!$('film').src) $('film').src = 'siege.mp4';
+  if (!$('film').src) $('film').src = 'highlights.mp4';
   $('film').play().catch(()=>{});
 };
+document.querySelectorAll('[data-movie]').forEach(button=>button.onclick=()=>{
+  const film=$('film');
+  if(film.getAttribute('src')!==button.dataset.movie) film.src=button.dataset.movie;
+  document.querySelectorAll('[data-movie]').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  film.play().catch(()=>{});
+});
 $('cinema').onclose = () => $('film').pause();
 document.querySelectorAll('dialog').forEach(dialog => {
   dialog.addEventListener('click', event => {

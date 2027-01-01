@@ -8,5 +8,17 @@ Cinzel and Barlow are distributed under the SIL Open Font License. Copies of bot
 
 Material textures from Poly Haven are public domain under CC0. Artwork includes custom meshes, generated texture data and hand-authored shaders.
 
-Audio includes original Sound foley and ambience, with additional effects produced by synthesis in Godot.
+Audio combines original Sound foley and ambience with edited game recordings and synthesized layers. The 0.8.1 sound pass includes eleven new Sound recordings, cut and mixed into short action cues and an outdoor loop.
+
+## Music
+
+The original score was created with Sound for The Institute. The game uses edited stereo loops. They share a live mix with the sounds of combat and the landscape.
+
+| Theme | Where it plays |
+| --- | --- |
+| The Laurel Oath | Gallery and ceremony |
+| The Olive Court | Peace, preparation and practice |
+| Bronze Horizon | Combat, sieges and Last Stand waves |
+| They Have Our Standard | An enemy has your standard or it is loose in the field |
+| Run for the Gates | A player brings back enemy colors or your House recovers its own stolen flag |
 

@@ -10,13 +10,22 @@ const meter = new URLSearchParams(location.search).has('meter');
 let failed = false;
 let ready = false;
 let app;
+const stand=new URLSearchParams(location.search).has("stand");
+const duel=new URLSearchParams(location.search).has("duel");
 const online=new URLSearchParams(location.search).has("online");
 const signal = kind => {
   if (window.parent !== window) window.parent.postMessage({kind}, location.origin);
 };
-window.openInstituteRooms = () => {
-  if (window.parent !== window) signal("open-rooms");
-  else location.assign('../lobbies/');
+window.openInstituteRooms = (duel=false,conqueror=false,stand=false) => {
+  if (window.parent !== window) {
+    window.parent.postMessage({kind:stand?"open-stand":duel?"open-duel":"open-rooms",conqueror}, location.origin);
+    return;
+  }
+  const url=new URL('../lobbies/',location.href);
+  if(stand) url.searchParams.set("stand","1");
+  if(duel) url.searchParams.set("duel","1");
+  if(conqueror) url.searchParams.set("conqueror","1");
+  location.assign(url);
 };
 const MB = value => (value / 1000000).toFixed(1);
 const show = (progress,caption,detail) => {
@@ -168,11 +177,13 @@ async function boot() {
   const mount=readPack(index).then(buffer=>engine.preloadFile(buffer,'game.pck'));
   await Promise.all([setup,mount]);
   if (failed) return;
-  show(52,'Opening the valley','Preparing the five Houses');
+  show(52,'Opening the valley',stand?'Preparing the mountain keep':duel?'Preparing the two castles':'Preparing the five Houses');
   await new Promise(r=>requestAnimationFrame(r));
   const args=['--main-pack','game.pck','--','--play','--meter'];
   if (online) args.push('--online');
-  if (meter) args.push('--web-report','--adaptive-log');
+  if (stand) args.push('--stand');
+  else if (duel) args.push('--duel');
+  if (meter) args.push('--web-report','--adaptive-log','--trace-music');
   await engine.start({args});
 }
 boot().catch(error=>{

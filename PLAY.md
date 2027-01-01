@@ -1,14 +1,28 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.7.4
+Steel & Standards 0.8.1
 
 ## Quick start
 
-If you have the ZIP, extract the entire folder first. Open **The-Institute.exe** with **The-Institute.pck** and the **bin** folder beside it. Try **Gate drill** first, or start **One player** for the full campaign.
+Extract the whole Windows ZIP and open **The-Institute.exe**. Keep **The-Institute.pck** and **bin** beside it. Press **F3** or tap **R3** to cycle Campaign, 1v1 Duel and Last Stand. Start with **F6** or **L3** to practise any weapon. Press both attack and guard together for a front kick.
+
+**Music**  Press **[** to lower music or **]** to raise it. You can also click Music in the gallery or in help. On a controller, open help and press D-pad down. Choose Off, Soft, Normal or Full. F3 or X in help toggles all sound. In a browser, click the game to unlock audio.
+
+**Follow the standard**  A falling brass call means your flag is in enemy hands or still loose in the field. The music lifts when you recover it or carry a rival flag home. If both happen together, the run home takes priority and the theft horn still sounds. Split-screen and online partners hear one shared mix.
+
+War hammers, tridents and greatswords rotate through melee supply drops. Look for them more often after six minutes and again after ten.
+
+### 1v1 Duel
+
+Choose **1v1 Duel** under **Battlefield**, press **F3**, or tap the right stick (**R3**) in the gallery. Hold R3 to inspect your fighter. The two gates are 250 metres apart. Each House fields 40 soldiers in addition to its human captains, or 35 for a player-led House on Conqueror. Take the other House’s standard and return it to your castle to win.
+
+Choose **Solo** to challenge the AI. Choose **Split screen** and use **Mode**, **M**, or D-pad up to switch between Co-op and Competitive. In Co-op you share a House and face the computer together. In Competitive you lead opposing armies. Use T or D-pad down to switch seats.
+
+Look for two equipment caches, deer, ore, wood and three horses on your side of the river. A running horse now sends deer farther when it strikes them. A supply chest falls on the bridge after 28 seconds and every minute thereafter. An unclaimed chest is replaced by the next shipment.
 
 ### Play together
 
-**Online**  Open [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) on each computer, or press **O** in the gallery. On a controller, hold **View** (the two overlapping rectangles) for half a second and release. The Windows shortcut opens the browser. The host runs the game and streams the second player's own view and game audio. Each person can use a controller or a mouse and keyboard.
+**Online**  Use matching 0.8.1 Online folders on both Windows PCs. Extract each copy, open **Start-Online.exe** and leave it running. Keep the two extracted folders beside one another to open that lobby from the Windows gallery with **O** or by holding **View** and releasing. Pick Last Stand for co-op defense. Campaign and Duel also support competitive play. The host runs the simulation and streams the guest’s view and game audio.
 
 1. Choose **Co-op** or **Competitive**, then pick your House, fighter and enemy skill. Create a public lobby to appear in the list, or select **Code only** and share the four digits. Click the code to copy the invitation.
 2. The guest picks a fighter and presses **Ready**. In Competitive the guest also chooses a rival House. The host starts the match. Allow time for the host's first download and castle setup.
@@ -16,7 +30,7 @@ If you have the ZIP, extract the entire folder first. Open **The-Institute.exe**
 
 Use a desktop browser with hardware acceleration. Host on the faster computer and keep its tab active. Direct connections can expose your network address to the other player and some networks block them. A brief disconnect pauses the match. A guest can try refreshing the same tab to reconnect. Closing the host tab ends the battle.
 
-**Split screen**  Press **2** or D-pad up. Change seats with **T** or D-pad down, and change Houses with **Q** or the shoulder buttons. Match Houses for co-op, choose different Houses for competitive play. **Enter** or **A** starts the campaign.
+**Split screen**  Press **2** or D-pad up. Change seats with **T** or D-pad down, and change Houses with **Q** or the shoulder buttons. Click **Mode** or press **M** or **D-pad up** again to switch between Co-op and Competitive. Co-op shares one House. Competitive gives each player a House. Selecting the other player’s crest swaps sides. **Enter** or **A** starts the selected battle. Last Stand keeps both players on the same side.
 
 **Co-op**  P1 leads the army. P2 fights as a soldier and can ride, hunt, forge, loot, equip gear, deliver standards and spend their own proficiency points. Look at the lower left to see your distance to P1. Only the commander can call troops, form groups, issue orders, assign staff or outfit other soldiers. The same roles apply if the House falls.
 
@@ -40,23 +54,45 @@ If you notice horizontal tearing, open the field manual with **Tab** and click *
 4. Lock on, take a step and tap attack. Watch the opposing blade, tap guard as it arrives, then counter. Open **F7** for P1, **F5** for P2 or **hold View** to spend a skill point. Solo play pauses in the tree. In split screen, find cover first.
 5. Open **M** or tap **View**. **F** or **X** cycles **Map → Power → Forge**. See the next worthwhile objective, follow a stolen standard, or check progress at the anvil. Bring stolen supplies back through your gate.
 
-For a rehearsal, pick **Gate drill** in the gallery. Use **F8** in the drill, **F11** for P2, or **LB + Y** to start a duel. Repeat to face different skill levels. For a crowded 90-second battle with no campaign logistics, choose **Grand melee** in the gallery.
+For a rehearsal, press **F6** from the gallery. Chase the runner around the yard with a spear, change to a bow, or mount the courser and try a cavalry pass. Press **F10** to return.
 
 ## Start a match
 
-Wait for the five castles to finish loading. Use **A / D** for fighters and **Q** for houses. Pick **One player** or **Split screen**. In split screen **T** changes whose house and face you are choosing. Pick the same house for co-op or different houses for rivals. Press **Enter** to begin.
+Wait for the five castles to finish loading. Use **A / D** for fighters and **Q** for houses. Pick **Solo** or **Split screen**. In split screen **T** changes whose house and face you are choosing. Use **M** or **D-pad up** to switch between co-op and competitive play. Press **Enter** to begin.
 
 In a campaign, each leader starts with a training sword and a house tunic. Look for burgundy on Jupiter, emerald on Diana, rose on Venus, vermilion on Mars and blue on Mercury. The gallery shows equipment you can earn. The field chest by the stairs and the east armory share inventory. The vault holds the team's returned gear. Use **Tab** for the in-game manual. The central island has the best odds of a supply drop. Look for beams of light.
 
-### Grand melee
+### Last Stand
 
-Press **F8** in the gallery or hold **L3** for just over half a second and release. Tap L3 for Gate drill. Pick your house and seat as usual. Cycle weapons with **W** or **Y** for each player to bring that weapon into the melee. The default kit is a gladius and shield. Leaders enter in top-tier house plate or archery mail, alongside 100 AI fighters.
+Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall through five waves. The invaders win if they hold the standard uncontested for eight seconds. Step inside the gold ring around the standard to halt their progress. The ring turns red when the enemy controls it and blue when contested. Clear the ring to reverse their progress.
 
-Each crest shows the number still standing, including human captains. You have 90 seconds. Last house standing wins. At time, the most survivors win, with remaining health as the tiebreaker. If you fall, watch from above. **Enter** or **A** after the results starts a rematch. You can also rematch from the manual with **F8** or **L3**. These short bouts leave the campaign rules alone.
+1. **Prepare.** You have 22 seconds. P1 commands and starts with a spear. P2 is a soldier with a gladius and scutum. Both carry a House blade, a recurve bow and a trident. Check the courtyard chest for armor, more weapons and arrows. Your archers take the walls.
+2. **Watch the roads.** Red markers indicate the next approach. The vanguard comes down the center, then the east and west wings attack in turn. Two mounted soldiers lead the fourth wave. The final push brings cavalry down all three roads. The last three enemies appear on your compass. Wave three arrives in two groups. The last two waves can bring three groups down the roads. Watch for reinforcements before you leave the gate.
+3. **Repair in the break.** Clear a wave to receive 12 timber, 4 ore, 20 food and up to 42 HP of healing. Captains get at least 24 arrows. Fallen allies rally within four seconds. Repair delays lift for both gates. Check the courtyard chest after waves two and four for upgraded armor, weapons and bows. The garrison also receives better equipment as the siege progresses. Use **B**, then **E**, or D-pad left and **A**. Join a teammate on the same job to speed it up.
+4. **Win.** Defeat the fifth wave. Losing a gate alone never ends the battle. A fallen player returns after 14 seconds during an assault. Your House keeps fighting while you recover.
+
+| Difficulty | Allies | Incoming solo waves | Repair break |
+|---|---|---|---|
+| Recruit | 20 | 6 / 10 / 14 / 20 / 27 | 36 s |
+| Standard | 20 | 9 / 13 / 17 / 23 / 30 | 29 s |
+| Veteran | 20 | 11 / 15 / 19 / 25 / 32 | 25 s |
+| Imperial | 20 | 14 / 18 / 22 / 28 / 35 | 22 s |
+| Conqueror | 15 | 16 / 20 / 24 / 30 / 37 | 19 s |
+
+Co-op adds three raiders per wave. Allies in the table are soldiers, in addition to the players. Start with Standard if you want time to ride out and regroup between attacks.
 
 ### Rival houses
 
 In the gallery, click the arrows, press **F** or **Shift + F**, or use the triggers to change difficulty. **Recruit** sends smaller raids with longer breaks. **Standard** keeps reserves and competes for supplies.
+
+**Conqueror** is the fifth difficulty. Every enemy soldier has Champion combat skill. AI commanders attack sooner and send all available fighters together. If you threaten their keep, the army can abandon a siege to come home. Archers take the walls and infantry form up at the gate or fall back to the hall.
+
+Each player-led House starts with five fewer soldiers. Captains are extra. Co-op players share the same House. In competitive matches both commanders face Champion troops, including those under the other player's command.
+
+| Battlefield | Solo or co-op | Competitive | AI House |
+| --- | --- | --- | --- |
+| Campaign | 15 | 15 each | 20 |
+| 1v1 Duel | 35 | 35 each | 40 in solo or co-op |
 
 **Veteran** and **Imperial** send single scouts to watch the roads. Catch one away from its column for a duel. When a House has a full roster, expect seven or more attackers on Veteran and eight or more on Imperial. The main body forms up near a road fork. Break up the march before the gate crew, shields and climbers can attack together. A depleted House may send fewer.
 
@@ -68,11 +104,23 @@ Difficulty changes the mix of trained fighters and how the house responds to int
 
 Hold one of the five roadside pennants within 10.5 meters and in sight. One person needs seven uncontested seconds. Two helpers bring that down to about five seconds. Crouching in cover keeps your presence secret and pauses your contribution. At a friendly watchpost, guards can see six meters farther, up to 48 meters, with a clear line of sight. You still need the actual standard from the castle to score a capture.
 
-### Gate drill
+### Practice Range
 
-Choose **Gate drill** or press **F6** in the gallery. Press **B**, then **E**, and let the guards help. Walk through the gate, draw the bow and fire at three targets. On a controller, press **L3** in the gallery, then **D-pad left** and **A**. The drill tracks each player's shots and points. **F6** resets it. Use the pause menu to return to the gallery.
+Choose **Practice Range**, press **F6** or tap **L3** from the gallery. A runner keeps circling the gold markings. It never attacks or blocks. It reacts to real contact and returns to its route after knockback. The counter shows hits, damage and distance at contact. A trident reports a side catch separately. Two turquoise hooks close when an opponent loses sideways speed. Health and arrows refill, and there is no score limit or progression.
 
-For a quick bow comparison, cycle to **Longbow** in the gallery with **W** or **Y** before starting Gate drill. The other bow is in your practice pack. Choose it as your secondary to compare shots with **R** or a tap of **Y**.
+| Action | Keyboard | Controller |
+|---|---|---|
+| Show or hide all 12 weapons | R or Num * for P2 | Y |
+| Change weapon | F8 or F11 for P2, Shift reverses | D-pad left or right |
+| Select immediately | 1–9, 0, minus, equals | Cycle with D-pad |
+| Walk, run, sprint | F5 | D-pad up |
+| Reverse direction | F7 | D-pad down |
+| Show or hide results | H | View |
+| Mount or dismount | E or Num 3 for P2 | X |
+| Reset the yard | F6 | Pause, then L3 |
+| Return to gallery | F10 | Pause, then Y |
+
+The rack follows the numbered keys in order. Choose House blade, spear, paired blades, gladius and scutum, war hammer, crescent axe, trident, training sword, greatsword, recurve bow, cavalry lance or longbow. Switch at any time. Split-screen teammates share a target and keep separate hit counts. Different Houses have their own courts.
 
 ### Win for your house
 
@@ -106,6 +154,7 @@ The crowned leader receives 1,000 points. Other native winners earn 750 each. A 
 | Dodge | Q or Alt | B |
 | Strike, heavy | Tap or hold left click | Tap or hold RT |
 | Parry, guard | Tap or hold right click | Tap or hold LT |
+| Front kick | Both mouse buttons together, P2 Num 0 and Num . | RT and LT together |
 | Nock and shoot | Hold and release left click | Hold and release RT |
 | Interact, mount, dismount, plant | E | X |
 | Inventory, map | U, M | Hold Y, tap View |
@@ -222,17 +271,25 @@ Tap **C**, **LB**, or player two’s **Num 7** to clear your selection. This kee
 
 ### Guard and archery
 
-Turn toward the attacker. Tap right click or **LT** on the **green star** to parry, then attack to counter. Within about 30° of center, you have the full 175 milliseconds before contact. The window narrows as you turn, down to 105 milliseconds at 48°. Further around your shoulder you can still block within reach of your guard, especially with a shield. You cannot parry a cut from behind.
+Turn toward the attacker. Tap right click or **LT** on the **green star** to parry, then attack to counter. Within 28° of center, you have the full 188 milliseconds before contact. At 44° that drops to roughly 113 milliseconds. Beyond that angle, a perfect parry is out of reach. A quick counter gets a short step toward the opponent you just parried if you keep them lined up. Further around your shoulder you can still block within reach of your guard, especially with a shield. You cannot parry a cut from behind.
 
 A tap on the **yellow shield** protects you from one blow for up to 325 milliseconds, or 425 with Long Guard. Hold to keep blocking. Face a cut squarely to save energy. A normal sword block costs 22 guard and a heavy block costs 42. A shield reduces those costs to 15 and 35. Three heavy hits can break a standard full guard. Time a parry or dodge to save it. Press **Q** with a direction to dodge. While choosing a building, **Q** cycles the plans instead.
 
 A full draw takes about a second. Move in any direction while holding aim. Release for an immediate shot at full draw. After five seconds at anchor the archer starts to shake. The sight wanders and its amber arc shrinks. The string slips at eight seconds. Dodge to cancel. Aim above distant targets to allow for arrow drop.
+
+**Read the arrow.** A solid hit leaves the arrow trembling on its target. A shield catches it with a separate thump. A perfectly timed shield parry sends it back into the field. Watch for the headshot marker, especially against riders.
 
 **Recurve or longbow?** The recurve is quicker to reload. Pick it when several riders are closing the gap. The longbow shoots 30% faster arrows and lets you aim 30% farther. It compensates for more drop, which helps when defending a bridge or shooting from a wall. Both use the same arrows and deal the same damage at matching grades. The longbow adds about 0.46 seconds between shots. A gold ring at the sight fills as you recover. A diamond means the next draw is queued.
 
 In a campaign, look for a **Longbow case** among rank II and higher bow drops. The smith alternates longbows and recurves whenever a bow comes up in the weapon rotation. Each House starts with one longbow and two recurves issued to archers. The chests still start empty.
 
 ### Siege and field construction
+
+**Archers to the Walls.** Open Orders with **G** or **RB**, choose **Castle**, then **Wall archers**. A mixed selection sends every soldier carrying a recurve or longbow, including archers using a sidearm. The other soldiers keep their orders. With nobody selected, the order calls every available bow carrier under your command. A selection with no bows calls nobody.
+
+Archers take separate firing positions and shoot at enemies approaching the keep. When enemies attack the gate or enter the castle, the archers come down to fight with sidearms. They return to their posts once the danger passes unless you give them a new order.
+
+From the map, highlight **Fire from here** and tap **F**, **X** on a controller or **Num 6** for player two. Confirm **Wall archers** to send them home.
 
 **Holding a castle.** Choose **Castle → Defend castle**. Available archers climb the ramparts to cover the road, with up to three posts on the gatehouse and flanking walls. They need access to the stairs, a clear shot and arrows. An empty quiver means a trip to the armory or vault. If both routes close or the arrows run out, expect defenders to fight at the entrance. Leave soldiers to defend the stairs and keep a reserve near the hall.
 
@@ -252,7 +309,7 @@ In a campaign, look for a **Longbow case** among rank II and higher bow drops. T
 
 **Raiding inside.** Reach an enemy store on foot and interact with **E**, **X** or **Num 3**. Stand your ground for three seconds to take up to nine food or one available piece of gear. Disrupt the forge in four seconds to take up to two spare timber or iron and stop production for up to 45 seconds. A smith can clear sabotage early with three strikes. Get your prize home. If you fall, either side can recover the bag. Eligible plunder scores House Power once per rival every three minutes. Armory raids supply the item alone.
 
-Use **B** near your own damaged gate. Press **E** or click to confirm. Repair costs one timber for each started 100 HP lost. Wait eight seconds after the last hit, or 45 seconds after destruction. Clear the opening and drive away nearby enemies first. Guards can help. A second local ally can choose **Join repairs**. Press **B** or move to stop working. If you leave a gate crew, the others can continue. An outer rebuild costs eight timber. The hall costs five. Each gate has its own damage, crew and repair bill.
+Use **B** near your own damaged gate. Press **E** or click to confirm. Repair costs one timber for each started 100 HP lost. Wait eight seconds after the last hit, or 45 seconds after destruction. People crossing the doorway never erase your work. During a rebuild the unfinished panels slide aside for traffic while each carpenter stays at a work stand. Enemies attacking the gate can delay a start, and taking a hit can interrupt a builder. Guards can help. A second local ally can choose **Join repairs**. Press **B** or move to stop working. If you leave a gate crew, the others can continue. An outer rebuild costs eight timber. The hall costs five. Each gate has its own damage, crew and repair bill.
 
 Use **B** on open ground for a mantlet, palisade, archer's stand or field fort. Turn the camera to position it. Cycle with Q and F or the D-pad. When the outline turns turquoise, press **E** to build or **B** to cancel. On a controller use **A** to build and **B** to cancel. Player two on the keyboard uses **Num 3** or **Num 2**. Let the builder reach the post and land the hammer blows. Abandoning an undamaged frame refunds its timber.
 
@@ -266,6 +323,12 @@ Stand beside the saddle. Tap **E**, gamepad **X** or **Num 3** for keyboard play
 Hold **S** or pull back on the left stick to back up. Steer with a diagonal. The horse slows before changing direction. Walking gives shorter steps. Dismount inside your own castle and leave the horse still for 15 seconds. It will trot to a free stall on the east lawn and back into the bay. Taking the saddle interrupts the return. A new scare restarts the wait. The horse icon marks your stable on the local compass. The map lists how many of the 20 bays are occupied.
 
 **Strike from the saddle.** Turn the mouse or right stick toward the target, then swing with **left click / RT**. Face straight down the road to lean over the horse. For a target alongside you, look over that flank and angle down toward their shoulder. Your sword hand rises over the reins for a left cut. Begin the swing just before you draw level. Once the stroke commits, looking around leaves the cut on its original side. Aim the next strike at the other flank to change sides in a combination. When an opponent comes close, the view rises over your shoulder to show the soldier beyond the horse.
+
+**Break a line.** Ride squarely at an exposed soldier. At speed the main impact can throw them down and part the soldiers beside them. Bracing helps hold formation. A slow or glancing pass leaves the line intact. On foot, a sprint can bump an opponent. Two head-on sprinters both recoil.
+
+**Horse collisions.** When two mounted riders charge into each other at speed, both horses rear and briefly stop. You stay in the saddle. Slow approaches and passing alongside are safe.
+
+**Deer.** Stags and hinds flee nearby riders. A running horse can knock a deer forward and onto its side. Faster impacts push it farther. It braces, stands and flees again. The collision does no hunting damage.
 
 **Water.** Horses can wade through water up to 70 cm deep. At deeper channels, the horse snorts, rears once and steps back. Turn, reverse, or take a bridge. Dismount on dry ground to swim.
 
@@ -377,24 +440,34 @@ A gold signal follows your stolen standard. The distance and screen-edge arrow l
 
 Tap **middle mouse**, **N**, **R3** or player two’s **O** to lock on. Aim toward another visible enemy and tap again to switch. A second tap with no other target releases the lock. Hold for 0.36 seconds to release at any time. While locked, move sideways to circle your opponent and use the mouse or right stick to adjust aim. Walls, hiding in cover and distance can break the lock. Attacks still need contact.
 
+**Draw a rival's attention.** A nearby fighter who can see you is more likely to face you when you lock on. Soldiers also favor opponents targeting them and give nearby allies room to fight. Extra fighters can still pile in, especially when one side is outnumbered or a standard is at risk.
+
 **Pace your swings.** A light cut costs 6 stamina, a running stroke 8 and a heavy 15 at House level 1. The cost falls each level to about 3.6, 4.8 and 8.9 at level 18. Holding to turn a cut into a heavy spends only the difference. Leave some stamina for the dodge after a missed lunge.
 
 **Tap to cut.** The first movement starts on the press. Hold for about a quarter-second to commit to a heavy strike. A guard or dodge in the first instant can cancel a cut for stamina. During recovery the game remembers a legal next action for up to 120 ms. A well-timed sidestep moves you out of the blade’s path. Combat dodges have no automatic immunity.
 
-**Run down a rival.** Hold sprint and move forward before you tap attack. Keep pressing forward through the swing. On foot, the first lunge adds a short burst over sprint speed. A lock lets the stopping point move down the line of the strike as your target retreats. The edge still has to cross the opponent. Turn to parry, dodge sideways or use cover to make a pursuer miss.
+**Front kick.** From the ground, press both mouse buttons or both triggers together. Local keyboard P2 presses Num 0 and Num . together. Watch for the rising knee. After a visible windup the heel drives through a guard, costs 18 stamina and leaves a covered opponent open for about 0.8 seconds. Step sideways during the windup. A kick at the top of the stairs can send a fighter tumbling.
+
+**Make space.** Tap attack when a foe crowds the point of a spear or trident. A short two-handed shove creates room. The haft deals no damage and a tip graze deals one quarter of a thrust. A well-timed parry can stop it. Other weapons use compact strikes at close range, including a shield bump, pommel jab and bow push.
+
+**Choose a polearm.** The spear has the strongest shove and 25% more knockback on ordinary grounded hits. Hold attack for a straight heavy trident thrust to catch a sidestep. The middle tine deals full damage. An outside tine deals 70% and holds slightly longer. The brief catch slows sideways movement by 35%. You can still guard, retreat or dodge. After release the target resists another catch for 1.5 seconds.
+
+**Shape a cut.** Strafe left or right to choose the opening side with a blade. Back up with a House blade, gladius or training sword for a short thrust. Paired blades alternate two faster contacts, and linking the next pair speeds up the flurry.
+
+**Run down a rival.** Hold sprint and move forward before you tap attack. Keep pressing forward through the swing. On foot, the first lunge adds a short burst over sprint speed. Aimed pursuit adds up to 45 cm when your target runs straight away. This works with free aim and lock-on. A lock can adjust your stopping point along the existing attack line. The edge still has to cross the opponent. Turn to parry, dodge sideways or use cover to make a pursuer miss.
 
 **Step into reach.** Moving forward without sprinting takes a short advancing step. At arm’s length, a shorter draw cut keeps the sword in front of you. A centered stationary lock with a short blade can add a small step on firm ground. Strafing or retreating overrides it.
 
 **Fight at spear distance.** A planted thrust can reach a standing opponent around three metres away. Keep the point down the road and use the extra reach before a sword fighter closes. Turning, side steps and backpedalling slow down with the spear readied. A missed thrust leaves an opening.
 
-Steer with the mouse or right stick as the weapon winds up. Look down for a low cut or up for a higher line. Once the stroke commits, the edge follows through. Moving past the sharpened part of the weapon can dodge a hit. From horseback, aim a spear or trident ahead or over either flank. Leave room for the point. With paired blades, the side you face strikes first, then the other blade follows.
+Steer with the mouse or right stick as the weapon winds up. Look down for a low cut or up for a higher line. Once the stroke commits, the edge follows through. Moving past the sharpened part of the weapon can dodge a hit. From horseback, aim a spear or trident ahead or over either flank. Leave room for the point. With paired blades, moving left or right during a light attack changes which blade leads. The other blade follows quickly. Link another light attack to speed up the flurry.
 
 Face an incoming cut. The **yellow shield** means a timed guard can catch the blow. The **green star** is your chance for a perfect parry. Tap right click or LT to bat the blade away, then attack for a quick counter. Hold the button to stay behind your guard. A recent attempt, low guard energy, poor facing or an uninterruptible action can prevent the perfect cue. The marker changes shape as well as color.
 
-**Read the next cut.** In Gate drill, practise these three decisions with the same controls.
+**Read the next cut.** Try these decisions against a rival in battle.
 
 1. Hold guard to learn the rhythm. Watch how much guard energy one heavy hit costs.
-2. Release, face the blade, tap as the green star appears and attack right away. The drill counts parries and counters that actually landed. After you parry two identical strokes, a Veteran or Champion may check their step and try a slower attack. Watch for the wind-up before you tap again.
+2. Release, face the blade, tap as the green star appears and attack right away. After you parry two identical strokes, a Veteran or Champion may check their step and try a slower attack. Watch for the wind-up before you tap again.
 3. Step to the side with **Q** or **B** and a direction. You keep your lock. The other camera can turn to follow you, but a committed cut stays on its path. A late step or a step into the arc can still get hit. A forward step cannot pass through a standing fighter.
 
 A jump over an opponent needs enough height, for instance a boosted jump. A cut from directly behind can beat a fresh guard, even with a shield. Turn to face it before impact. Lock-on can help you turn. You still need to guard in time.
@@ -408,6 +481,8 @@ A full-speed, head-on horse charge can knock down an enemy and cost the horse sp
 A human captain returns after **30 seconds** in the campaign. On death, troops following, rallying to or guarding the captain return to defend the courtyard. Troops on independent assignments keep their orders.
 
 ## Field chest and armory
+
+From the courtyard, face the main hall. Look for the **anvil** over the forge entrance on your right and the **wheat** over the granary entrance on your left. Both arches are in front of the round towers.
 
 In your pack or at a friendly chest, select a weapon and click **Equip Primary** or **Equip Secondary**. Choose the slot with **E / R** or **A / Y**. **F / X** gives a chest item to a teammate. Confirm the recipient with **E / A** or back out with **right click / B**. To change hands in the field, tap **R** or **Y**. Hold **Y** or press **U** to open your pack. When carrying a standard, **R** drops it. Grade II has a brushed steel hilt, grade III has warm bronze fittings, and grade IV has a gold-mounted guard with darkened steel and a bright cutting edge. The second weapon is a real item in your pack. Sharing or dropping it removes the binding.
 

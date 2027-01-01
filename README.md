@@ -2,19 +2,21 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.7.4** is a third-person siege game for solo play, local split screen or two players online. Five Houses each field twenty soldiers. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.8.1** is a third-person siege game for solo play, local split screen or two players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.4/The-Institute-0.7.4-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
 
-Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 421 MB and expands to 1.14 GB. The release includes a SHA-256 checksum.
+Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 438 MB and expands to 1.15 GB. The release includes a SHA-256 checksum.
 
-## What changed in 0.7.4
+## What changed in 0.8.1
 
-Turn into the attack and tap **right click** or **LT** on the green star. Facing your attacker gives you the most time to parry. Heavy blows drain a held guard quickly. Dodge sideways once a running swing commits.
+Music follows the fight. The lyre and flute give way to low brass when an enemy takes your standard. A faster string line follows the run home with a flag. Choose **Music** in the gallery or press **[** and **]** to set its level. The master sound toggle stays in the field manual. Listen for different sounds on shield hits, deflections and close shoves.
 
-Earn one point per proficiency rank, up to rank 10 at 5,500 XP. Learn a branch’s first perk and either specialization, then move down to Mastery. **Long Guard** adds 25 guard and 100 ms to a tap. **Quick Cut** speeds up light strikes and recovery on foot by 12% after the windup. **Endurance** adds 25 stamina. You can earn all three. Press **F7** for P1 or **F5** for P2, or hold **View** on a controller.
+**Campaign**, **1v1 Duel** and **Last Stand** are the three battlefields. In Last Stand, hold a mountain keep against five waves. Play solo, share a screen or take the walls with a friend [online](https://sean-pereksta.github.io/The-Institute-Play/lobbies/?stand=1). Enemies can win by occupying the hall alone for eight seconds.
 
-A full pack can still collect gear. **For vault** shows how much extra equipment you are bringing back. Your two equipped weapons stay with you. Troops carry spare gear home, take useful upgrades and leave the rest in the vault. The rope anchors on the high bridge now sit in the ground, and the approaches are clear.
+Press **F6 / L3** to enter the **Practice Range**. Pick a weapon at the rack, chase the moving target or practice from horseback. At close range a spear creates space and a heavy trident thrust can check a sidestep. Press attack and guard together to kick. Face the incoming blow to parry and strike back.
+
+A passing soldier no longer resets a gate repair. Cavalry can open a gap in a line of defenders. A sprinting thrust can reach a retreating opponent.
 
 ## Windows performance
 
@@ -52,7 +54,7 @@ The game downloads about 224 MB on the first browser launch. Use the faster comp
 
 ## Longbow
 
-Cycle to **Longbow** in the gallery with **W** or **Y**, then start **Gate drill**. The recurve is in your practice pack. Equip it as your secondary and press **R** or tap **Y** to compare them.
+Open the **Practice Range** with F6 or L3. Use the rack to compare both bows on the circling target. Listen for the difference between a hit and a deflection.
 
 The longbow has 30% more aiming range. It takes about 0.46 seconds longer to reload. The ring around the sight shows recovery and a diamond marks a queued draw. Both bows draw from one quiver.
 

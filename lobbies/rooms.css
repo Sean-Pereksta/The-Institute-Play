@@ -32,6 +32,14 @@ label{font-size:15px;color:var(--muted)}
 .switch input:checked+span{background:#f5c37321;color:var(--honey);border-color:#e7bf75}
 #hint,#network,.detail,.brief,#rooms p,#blurb{font-size:16px;color:var(--muted);text-wrap:pretty}
 #hint{min-height:2.85em}
+#army{font-size:16px;line-height:1.35;color:var(--honey);margin:0 0 14px;text-wrap:pretty}
+#army:empty{margin:0}
+.switch.battlefield{grid-template-columns:repeat(3,minmax(0,1fr))}
+.switch input:disabled+span{color:#79838c;background:#111c2c;cursor:default;opacity:.66}
+.battlefield span{height:56px;gap:2px;flex-direction:column}
+.battlefield input:checked+span{box-shadow:inset 0 -3px 0 #e7bf75}
+.battlefield small{font-size:13px;font-weight:500;letter-spacing:.035em}
+.battlefield+.switch{margin-top:10px}
 .pair{gap:12px 16px;margin:14px 0}
 #host{width:100%;margin-top:20px}
 #bycode{border-bottom:1px solid var(--faint);padding-bottom:25px;margin-bottom:23px}

@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0c1621">
 <title>The Institute • Steel &amp; Standards</title>
-<meta name="description" content="Lead a House of twenty soldiers in a five-way fight for the standards. A third-person siege game for one or two players. Play co-op or competitive online or on a split screen.">
+<meta name="description" content="Fight a five-House campaign, cross the pass in a Duel or defend a mountain keep in Last Stand. A third-person siege game for one or two players. Play co-op or competitive online or on a split screen.">
 <meta property="og:title" content="The Institute • Steel &amp; Standards">
 <meta property="og:description" content="Call your soldiers. Break two gates. Bring the standard home.">
 <meta property="og:image" content="https://sean-pereksta.github.io/The-Institute-Play/bridge.webp">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="eagle.svg">
 <link rel="preload" href="faces/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css">
-<script src="entry.js?v=guide73" defer></script>
+<link rel="stylesheet" href="site.css?v=081">
+<script src="entry.js?v=081" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
@@ -39,11 +39,11 @@
    <div class="ribbon"><span></span><img width="65" height="65" src="eagle.svg" alt=""><span></span></div>
    <h1>The Institute</h1>
    <div class="sub">Steel &amp; Standards</div>
-   <p class="premise">Lead twenty soldiers through two gates. Deliver one banner to bring down a rival. Be the last House standing.</p>
+   <p class="premise">Capture rival standards in Campaign and 1v1 Duel, or defend a mountain keep through five waves in Last Stand.</p>
    <div class="actions">
     <button id="launch" class="main"><svg><use href="#go"/></svg>Play in browser</button>
     <a id="online" class="button alternate" href="lobbies/"><svg><use href="#two"/></svg>Online lobbies</a>
-    <a class="button alternate" data-windows href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.7.4/The-Institute-0.7.4-Windows.zip"><svg><use href="#download"/></svg>Windows <small>421 MB</small></a>
+    <a class="button alternate" href="lobbies/?stand=1"><svg><use href="#go"/></svg>Host Last Stand</a>
    </div>
    <p class="details">Solo, co-op or competitive <b>◆</b> Keyboard or controller <b>◆</b> <span id="transfer">Desktop WebGL 2</span></p>
    <noscript>Enable JavaScript to play here, or download the Windows game.</noscript>
@@ -52,8 +52,8 @@
  </div>
 </main>
 <footer>
- <div><strong>v0.7.4</strong> <span>Unofficial fan game inspired by Pierce Brown’s <i>Red Rising</i>.</span></div>
- <nav><a href="manual.html" target="_blank" rel="noopener">Field manual</a><a href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/latest" target="_blank" rel="noopener">Release notes</a><a href="https://github.com/Sean-Pereksta/The-Institute-Play/blob/main/CREDITS.md" target="_blank" rel="noopener">Credits</a></nav>
+ <div><strong>v0.8.1</strong> <span>Unofficial fan game inspired by Pierce Brown’s <i>Red Rising</i>.</span></div>
+ <nav><a data-windows href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip">Windows x64</a><a href="manual.html" target="_blank" rel="noopener">Field manual</a><a href="CHANGELOG.md" target="_blank" rel="noopener">Release notes</a><a href="CREDITS.md" target="_blank" rel="noopener">Credits</a></nav>
 </footer>
 </div>
 <section id="stage" hidden aria-label="The Institute">
@@ -61,7 +61,8 @@
   <button id="leave"><svg><use href="#back"/></svg>Leave</button>
   <span><img src="eagle.svg" alt="">The Institute</span>
   <button data-controls><svg><use href="#book"/></svg><span>Controls</span></button>
-  <a data-windows title="Download Windows x64" aria-label="Download Windows x64"><svg><use href="#download"/></svg></a>
+
+  <a data-windows title="Download Windows x64" aria-label="Download Windows x64" href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip"><svg><use href="#download"/></svg></a>
   <button id="fullscreen" aria-label="Full screen" title="Full screen"><svg><use href="#full"/></svg></button>
  </div>
  <div id="arena"></div>
@@ -77,7 +78,11 @@
 <dialog id="cinema" aria-labelledby="video-title">
  <form method="dialog"><button aria-label="Close video"><svg><use href="#close"/></svg></button></form>
  <h2 id="video-title">On the field</h2>
- <video id="film" controls playsinline muted preload="none" aria-label="Silent gameplay reel from the Windows release"></video>
+ <div class="takes" role="group" aria-label="Gameplay reels">
+  <button data-movie="highlights.mp4" aria-pressed="true">Last Stand &amp; combat</button>
+  <button data-movie="siege.mp4" aria-pressed="false">Campaign</button>
+ </div>
+ <video id="film" controls playsinline preload="none" aria-label="Gameplay from The Institute for Windows"></video>
  <p>In-game footage from Windows. The browser version uses lighter graphics.</p>
 </dialog>
 <dialog id="confirm" aria-labelledby="exit-title">
