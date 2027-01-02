@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.8.1
+Steel & Standards 0.8.2
 
 ## Quick start
 
@@ -22,7 +22,7 @@ Look for two equipment caches, deer, ore, wood and three horses on your side of 
 
 ### Play together
 
-**Online**  Use matching 0.8.1 Online folders on both Windows PCs. Extract each copy, open **Start-Online.exe** and leave it running. Keep the two extracted folders beside one another to open that lobby from the Windows gallery with **O** or by holding **View** and releasing. Pick Last Stand for co-op defense. Campaign and Duel also support competitive play. The host runs the simulation and streams the guest’s view and game audio.
+**Online**  Use matching 0.8.2 Online folders on both Windows PCs. Extract each copy, open **Start-Online.exe** and leave it running. Keep the two extracted folders beside one another to open that lobby from the Windows gallery with **O** or by holding **View** and releasing. Pick Last Stand for co-op defense. Campaign and Duel also support competitive play. The host runs the simulation and streams the guest’s view and game audio.
 
 1. Choose **Co-op** or **Competitive**, then pick your House, fighter and enemy skill. Create a public lobby to appear in the list, or select **Code only** and share the four digits. Click the code to copy the invitation.
 2. The guest picks a fighter and presses **Ready**. In Competitive the guest also chooses a rival House. The host starts the match. Allow time for the host's first download and castle setup.
@@ -32,7 +32,7 @@ Use a desktop browser with hardware acceleration. Host on the faster computer an
 
 **Split screen**  Press **2** or D-pad up. Change seats with **T** or D-pad down, and change Houses with **Q** or the shoulder buttons. Click **Mode** or press **M** or **D-pad up** again to switch between Co-op and Competitive. Co-op shares one House. Competitive gives each player a House. Selecting the other player’s crest swaps sides. **Enter** or **A** starts the selected battle. Last Stand keeps both players on the same side.
 
-**Co-op**  P1 leads the army. P2 fights as a soldier and can ride, hunt, forge, loot, equip gear, deliver standards and spend their own proficiency points. Look at the lower left to see your distance to P1. Only the commander can call troops, form groups, issue orders, assign staff or outfit other soldiers. The same roles apply if the House falls.
+**Co-op**  P1 leads the army. P2 fights as a soldier and can build, repair, ride, hunt, forge, loot, equip gear, deliver standards and spend their own proficiency points. Look at the lower left to see your distance to P1. Only the commander can call troops, form groups, issue orders, assign staff or outfit other soldiers. The same roles apply if the House falls.
 
 **Competitive**  Both players command their own Houses. Capturing a rival's standard takes a successful trip home. The last House standing wins.
 
@@ -64,12 +64,16 @@ In a campaign, each leader starts with a training sword and a house tunic. Look 
 
 ### Last Stand
 
-Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall through five waves. The invaders win if they hold the standard uncontested for eight seconds. Step inside the gold ring around the standard to halt their progress. The ring turns red when the enemy controls it and blue when contested. Clear the ring to reverse their progress.
+Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall for as many waves as you can. The invaders win if they hold the standard uncontested for eight seconds. Step inside the gold ring around the standard to halt their progress. The ring turns red when the enemy controls it and blue when contested. Clear the ring to reverse their progress.
 
 1. **Prepare.** You have 22 seconds. P1 commands and starts with a spear. P2 is a soldier with a gladius and scutum. Both carry a House blade, a recurve bow and a trident. Check the courtyard chest for armor, more weapons and arrows. Your archers take the walls.
-2. **Watch the roads.** Red markers indicate the next approach. The vanguard comes down the center, then the east and west wings attack in turn. Two mounted soldiers lead the fourth wave. The final push brings cavalry down all three roads. The last three enemies appear on your compass. Wave three arrives in two groups. The last two waves can bring three groups down the roads. Watch for reinforcements before you leave the gate.
+2. **Watch the roads.** Red markers indicate the next approach. The vanguard comes down the center, then the east and west wings attack in turn. Two mounted soldiers lead the fourth wave. Wave five brings cavalry down all three roads. After that, the approaches rotate and the breaks shorten. Up to 40 raiders attack at once. The last three enemies appear on your compass. Wave three arrives in two groups. Later waves can bring three groups down the roads. Watch for reinforcements before you leave the gate.
 3. **Repair in the break.** Clear a wave to receive 12 timber, 4 ore, 20 food and up to 42 HP of healing. Captains get at least 24 arrows. Fallen allies rally within four seconds. Repair delays lift for both gates. Check the courtyard chest after waves two and four for upgraded armor, weapons and bows. The garrison also receives better equipment as the siege progresses. Use **B**, then **E**, or D-pad left and **A**. Join a teammate on the same job to speed it up.
-4. **Win.** Defeat the fifth wave. Losing a gate alone never ends the battle. A fallen player returns after 14 seconds during an assault. Your House keeps fighting while you recover.
+4. **Hold the hall.** Each clear adds one wave to your score. If the invaders take the hall, kills from that last wave still count. Losing a gate alone never ends the battle. A fallen player returns after 14 seconds during an assault. Your House keeps fighting while you recover.
+
+**Records.** Sign in to [Cat’N Mice](https://catnmice.com/lobby/lobby.html) before launching The Institute. A new best saves after each wave and when the hall falls. Open **Records** above the game or **Rankings → All game standings** in the lobby. The board counts completed waves first and raiders defeated second. Each difficulty has its own Solo and Co-op boards. Ties share a place.
+
+Online partners each use their own signed-in profile, including when joining by invitation. A shared screen saves one co-op result to the launching profile. Guest runs stay unranked. If you change accounts, reopen the game before starting another scored run. The Windows build keeps personal bests locally. Use the Cat’N Mice lobby for online records.
 
 | Difficulty | Allies | Incoming solo waves | Repair break |
 |---|---|---|---|
@@ -258,7 +262,7 @@ Aim before opening the wheel. Tap **G** and click a category, then click an orde
 
 - **Attack nearby** sends selected fighters into the local fight. At an enemy castle they also look for a clear approach to a gate within 27 m. Front ranks spread out and break it while archers give cover. Once inside, fighters continue engaging nearby enemies. Use **Field → Attack point** to pick a precise destination.
 - **Attack point** sends the selected group along your facing. Turn toward the enemy and press **6** (P2 **comma**) or **LB + A**. For a preview, open **Squad → Attack point** and check the distance before confirming. A visible enemy or enemy gate up to 112 m away can set the destination. With a clear road and no target, the squad pushes 84 m. Fighters engage enemies along the way and cover the mark. They do not track a fleeing rival through walls. For a flank, use **Field** or the map to set the exact point. Aim at a gate for **Breach gate** or inside enemy walls for **Raid keep**.
-- **Squad** gives follow, mount, both attack orders, defend me, fall back, hold position and dismount. Only selected fighters matched to free horses in sight within 30 metres leave their posts. Eques riders get first pick, then the nearest available allies. Dismount also cancels an unfinished mount order.
+- **Squad** gives follow, mount, both attack orders, defend me, fall back, defend position and dismount. Only selected fighters matched to free horses in sight within 30 metres leave their posts. Eques riders get first pick, then the nearest available allies. Dismount also cancels an unfinished mount order.
 - **Field** offers Scout ahead, Attack point, Hold line, Patrol, Fire from here, Hide in brush, Take drop and Gather. Aim near thick bushes. Followers take individual positions and crouch. Extra members keep their orders if space runs out.
 - **Castle** includes Defend castle, Defend standard, Guard vault, Hunt, Forage, Forge, Retreat to castle and **Return to duties**. Choose Retreat to castle to fall back and defend the courtyard together.
 - **Return to duties** releases your selected fighters to fill gaps at home. With nobody selected it releases your current followers and escorts. A bowman takes hunting duty, one soldier staffs an empty forge, up to three forage, and the others guard the castle. Existing workers keep their jobs. Your selection clears. Saved groups still work.
@@ -267,7 +271,7 @@ Aim before opening the wheel. Tap **G** and click a category, then click an orde
 
 Tap **C**, **LB**, or player two’s **Num 7** to clear your selection. This keeps orders and stored groups. Hold for 0.22 seconds to start a growing circle, then release to rally everyone marked inside it. For a selection without a rally, press **G**, **RB** or **Num 8** while the circle is growing, before you release the call. That freezes the highlighted names and opens Orders. Backing out restores your earlier selection. After 2.54 seconds the circle gives way to **Call full squad**. Release to call your whole force. Standard bearers keep their task. Use **Ctrl+1** to save the selected force or hold **LB** and a direction on the D-pad. Briefly tap that direction while holding **LB** to recall the group without calling a rally.
 
-**Form a line.** Choose Squad → Hold here to use your position or Field → Hold line at the marked ground. Tap for normal facing. Hold the confirm button for a quarter-second and steer with the mouse or right stick, then release. Face the spear points toward the road and station a separate group of archers behind them. **F**, **X** on a pad or **Num 6** toggles options over Gather, Forage and Patrol.
+**Form a line.** Choose Squad → Defend position to use your position or Field → Hold line at the marked ground. Tap for normal facing. Hold the confirm button for a quarter-second and steer with the mouse or right stick, then release. Face the spear points toward the road and station a separate group of archers behind them. **F**, **X** on a pad or **Num 6** toggles options over Gather, Forage and Patrol.
 
 ### Guard and archery
 
@@ -311,7 +315,22 @@ From the map, highlight **Fire from here** and tap **F**, **X** on a controller 
 
 Use **B** near your own damaged gate. Press **E** or click to confirm. Repair costs one timber for each started 100 HP lost. Wait eight seconds after the last hit, or 45 seconds after destruction. People crossing the doorway never erase your work. During a rebuild the unfinished panels slide aside for traffic while each carpenter stays at a work stand. Enemies attacking the gate can delay a start, and taking a hit can interrupt a builder. Guards can help. A second local ally can choose **Join repairs**. Press **B** or move to stop working. If you leave a gate crew, the others can continue. An outer rebuild costs eight timber. The hall costs five. Each gate has its own damage, crew and repair bill.
 
-Use **B** on open ground for a mantlet, palisade, archer's stand or field fort. Turn the camera to position it. Cycle with Q and F or the D-pad. When the outline turns turquoise, press **E** to build or **B** to cancel. On a controller use **A** to build and **B** to cancel. Player two on the keyboard uses **Num 3** or **Num 2**. Let the builder reach the post and land the hammer blows. Abandoning an undamaged frame refunds its timber.
+**Field construction.** Open **B** or press D-pad left. Cycle with Q and F or the D-pad, turn the camera, then press **E** or **A** when the outline turns turquoise. Player two on a shared keyboard opens with **Num Enter**, cycles with **Num 4 / 5**, confirms with **Num 3** and cancels with **Num 2**. Both captains can build and share timber. In co-op, **G**, **Num 8** or **RB** opens a construction wheel for player two. P1 alone issues troop orders.
+
+| Structure | Timber | HP | Use |
+| --- | --- | --- | --- |
+| Mantlet | 2 | 105 | Vaultable cover |
+| Palisade | 5 | 150 | Blocks paths and shots |
+| Archer tower | 10 | 300 | Two firing positions and a rear stair |
+| Watchtower | 15 | 360 | Higher deck with covered flanks |
+
+**Build → Fort.** Find an open, level clearing. Face the enemy so the stairs and entrance face you. Start with at least 35 timber. A crew builds two archer towers and seven palisades. Each wall costs 5. Each tower takes two 5-timber stages. The first 35 covers the front and both forward flanks. Spend 20 more to finish the sides and rear. Your House pays only when work starts on a stage.
+
+Nearby free soldiers can help. A second player can choose **Fort → Join** at the rear workbench. If one player leaves, the other can continue. An attack on the crew or one of the sections pauses the build. Finished sections remain usable and paid stages keep their progress. Bring more wood to the bench and choose **Fort → Resume**. The game waits for people to clear each section before making it solid. Each player has 30 construction slots. A fort reserves nine for its founder. Destroyed structures release their slots, and rebuilding a gate uses none.
+
+**Defend position.** Press **H** near your towers, or use Squad → Defend position. Up to two available archers walk up each completed tower within 20 metres. Extra troops form a line. Field → Hold line does the same at a distant mark. Empty quivers, new orders and broken towers free seats. Issue the order again to fill them. Friendly weapons and passing troops leave your defenses intact.
+
+Abandoning an undamaged standalone frame returns its timber. Fort work stays on the battlefield until the match ends.
 
 This is a development playtest. The match lives in memory. Returning to the gallery or closing the game ends the current session.
 

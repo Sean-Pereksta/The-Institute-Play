@@ -6,9 +6,10 @@
 <meta name="theme-color" content="#0b1522">
 <title>Online lobbies • The Institute</title>
 <link rel="icon" href="../eagle.svg">
-<link rel="stylesheet" href="../site.css?v=081">
-<link rel="stylesheet" href="rooms.css?v=081">
-<script defer src="rooms.js?v=081"></script>
+<link rel="stylesheet" href="../site.css?v=082">
+<link rel="stylesheet" href="rooms.css?v=082">
+<script defer src="../records.js?v=082"></script>
+<script defer src="rooms.js?v=082"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -22,6 +23,7 @@
 <main id="front">
  <header>
   <a class="home" href="../"><svg><use href="#back"/></svg>The Institute</a>
+  <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
   <a class="back-lobby" href="https://catnmice.com/" target="_top">Cat’N Mice</a>
  </header>
  <div id="intro"><img src="../eagle.svg" alt=""><div><p class="kicker">Steel &amp; Standards</p><h1>Online lobbies</h1></div></div>
@@ -32,7 +34,7 @@
    <fieldset class="switch battlefield" aria-label="Battlefield">
     <label><input name="battlefield" type="radio" value="campaign" checked><span>Campaign<small>Five Houses</small></span></label>
     <label><input name="battlefield" type="radio" value="duel"><span>1v1 Duel<small id="duelSize">40 per side</small></span></label>
-    <label><input name="battlefield" type="radio" value="stand"><span>Last Stand<small>Five waves</small></span></label>
+    <label><input name="battlefield" type="radio" value="stand"><span>Last Stand<small>Endless waves</small></span></label>
    </fieldset>
    <fieldset class="switch" aria-label="Team setup">
     <label><input name="mode" type="radio" value="coop" checked><span><svg><use href="#shield"/></svg>Co-op</span></label>
@@ -93,6 +95,7 @@
   <span id="assignment"></span>
   <button id="unmute" hidden>Enable sound</button>
   <span id="ping" title="Round trip time"></span>
+  <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
   <button id="help">Controls</button>
   <button id="fullScreen" aria-label="Toggle fullscreen"><svg><use href="#full"/></svg></button>
  </div>

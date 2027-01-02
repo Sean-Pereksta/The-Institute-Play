@@ -12,8 +12,9 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="eagle.svg">
 <link rel="preload" href="faces/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=081">
-<script src="entry.js?v=081" defer></script>
+<link rel="stylesheet" href="site.css?v=082">
+<script src="records.js?v=082" defer></script>
+<script src="entry.js?v=082" defer></script>
 </head>
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
@@ -33,13 +34,14 @@
   <img class="vista" src="bridge.webp" alt="Two mounted soldiers charge a spear line on the bridge to a mountaintop keep." fetchpriority="high">
   <header>
    <a class="home" href="https://catnmice.com/" target="_top"><svg><use href="#back"/></svg>Cat’N Mice</a>
+   <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
    <button class="help" data-controls><svg><use href="#book"/></svg>Controls</button>
   </header>
   <div class="lead">
    <div class="ribbon"><span></span><img width="65" height="65" src="eagle.svg" alt=""><span></span></div>
    <h1>The Institute</h1>
    <div class="sub">Steel &amp; Standards</div>
-   <p class="premise">Capture rival standards in Campaign and 1v1 Duel, or defend a mountain keep through five waves in Last Stand.</p>
+   <p class="premise">Capture rival standards in Campaign and 1v1 Duel, or defend a mountain keep through endless waves in Last Stand.</p>
    <div class="actions">
     <button id="launch" class="main"><svg><use href="#go"/></svg>Play in browser</button>
     <a id="online" class="button alternate" href="lobbies/"><svg><use href="#two"/></svg>Online lobbies</a>
@@ -52,17 +54,18 @@
  </div>
 </main>
 <footer>
- <div><strong>v0.8.1</strong> <span>Unofficial fan game inspired by Pierce Brown’s <i>Red Rising</i>.</span></div>
- <nav><a data-windows href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip">Windows x64</a><a href="manual.html" target="_blank" rel="noopener">Field manual</a><a href="CHANGELOG.md" target="_blank" rel="noopener">Release notes</a><a href="CREDITS.md" target="_blank" rel="noopener">Credits</a></nav>
+ <div><strong>v0.8.2</strong> <span>Unofficial fan game inspired by Pierce Brown’s <i>Red Rising</i>.</span></div>
+ <nav><a data-windows href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.2/The-Institute-0.8.2-Windows.zip">Windows x64</a><a href="manual.html" target="_blank" rel="noopener">Field manual</a><a href="CHANGELOG.md" target="_blank" rel="noopener">Release notes</a><a href="CREDITS.md" target="_blank" rel="noopener">Credits</a></nav>
 </footer>
 </div>
 <section id="stage" hidden aria-label="The Institute">
  <div class="bar">
   <button id="leave"><svg><use href="#back"/></svg>Leave</button>
   <span><img src="eagle.svg" alt="">The Institute</span>
+  <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
   <button data-controls><svg><use href="#book"/></svg><span>Controls</span></button>
 
-  <a data-windows title="Download Windows x64" aria-label="Download Windows x64" href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip"><svg><use href="#download"/></svg></a>
+  <a data-windows title="Download Windows x64" aria-label="Download Windows x64" href="https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.2/The-Institute-0.8.2-Windows.zip"><svg><use href="#download"/></svg></a>
   <button id="fullscreen" aria-label="Full screen" title="Full screen"><svg><use href="#full"/></svg></button>
  </div>
  <div id="arena"></div>

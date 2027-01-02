@@ -61,7 +61,7 @@ function launch() {
   frame = document.createElement('iframe');
   frame.title = 'The Institute game';
   frame.allow = 'autoplay; fullscreen; gamepad';
-  frame.src = 'battle/index.html?v=081' + (params.has('meter') ? '&meter' : '');
+  frame.src = 'battle/index.html?v=082' + (params.has('meter') ? '&meter' : '');
   $('arena').append(frame);
   frame.focus();
 }
@@ -94,6 +94,7 @@ window.addEventListener('message', event => {
   if (event.data?.kind === 'battle-exit') finish();
   if (['open-duel','open-rooms','open-stand'].includes(event.data?.kind)) {
     const url=new URL('lobbies/',location.href);
+    if(params.has('hub')) url.searchParams.set('hub','1');
     if(event.data.kind==='open-stand') url.searchParams.set('stand','1');
     if(event.data.kind==='open-duel') url.searchParams.set('duel','1');
     if(event.data.conqueror===true) url.searchParams.set('conqueror','1');

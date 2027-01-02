@@ -2,17 +2,26 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.8.1** is a third-person siege game for solo play, local split screen or two players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.8.2** is a third-person siege game for solo play, local split screen or two players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.1/The-Institute-0.8.1-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.2/The-Institute-0.8.2-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 438 MB and expands to 1.15 GB. The release includes a SHA-256 checksum.
 
-## What changed in 0.8.1
+## What changed in 0.8.2
+
+[Play from Cat’N Mice](https://catnmice.com/lobby/lobby.html) · [Last Stand records](https://catnmice.com/game/the-institute/?scores=1)
+
+- Last Stand continues until the hall falls. Attacks change direction, run in several ranks and reuse a bounded army. The score counts waves cleared, then raiders defeated.
+- Launch from Cat’N Mice to save personal records and compare the ten solo and co-op difficulty boards. Each online player uses their own profile. Windows keeps local records.
+- Choose Build → Fort with 35 timber. Seven palisades and two towers cost 55 in total. The crew works in 5-timber stages. Return to the rear bench after an attack to finish the job.
+- Both co-op players can build, join a crew and repair gates. Only player one can order troops. Each player has 30 slots.
+- Defend position sends up to two archers to each nearby tower. A palisade has 150 HP, an archer tower 300 and a watchtower 360. Friendly blades, arrows and blocked soldiers leave defenses intact.
+
 
 Music follows the fight. The lyre and flute give way to low brass when an enemy takes your standard. A faster string line follows the run home with a flag. Choose **Music** in the gallery or press **[** and **]** to set its level. The master sound toggle stays in the field manual. Listen for different sounds on shield hits, deflections and close shoves.
 
-**Campaign**, **1v1 Duel** and **Last Stand** are the three battlefields. In Last Stand, hold a mountain keep against five waves. Play solo, share a screen or take the walls with a friend [online](https://sean-pereksta.github.io/The-Institute-Play/lobbies/?stand=1). Enemies can win by occupying the hall alone for eight seconds.
+**Campaign**, **1v1 Duel** and **Last Stand** are the three battlefields. In Last Stand, hold a mountain keep against endless waves. Play solo, share a screen or take the walls with a friend [online](https://sean-pereksta.github.io/The-Institute-Play/lobbies/?stand=1). Enemies can win by occupying the hall alone for eight seconds.
 
 Press **F6 / L3** to enter the **Practice Range**. Pick a weapon at the rack, chase the moving target or practice from horseback. At close range a spear creates space and a heavy trident thrust can check a sidestep. Press attack and guard together to kick. Face the incoming blow to parry and strike back.
 

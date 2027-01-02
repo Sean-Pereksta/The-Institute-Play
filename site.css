@@ -118,3 +118,10 @@ dt{color:#e5edf3}dd{text-align:right;color:var(--honey);font-weight:600}
 #cinema .takes button[aria-pressed=true]{background:#f6d18e;color:#091a2a;font-weight:600}
 #cinema .takes button:hover{border-color:#ffc762}
 #cinema video{margin-top:13px;max-height:max(38svh,calc(87svh - 191px))}
+
+[data-records]{position:relative;gap:.42em;min-height:36px}
+[data-records] svg{width:20px;height:20px;flex-shrink:0;color:#f1cd8a}
+[data-records][data-state=saved] svg{color:#7eedc6}
+[data-records][data-state=retry] svg,[data-records][data-state=changed] svg{color:#fda88e}
+header [data-records]{margin-left:auto;margin-right:clamp(12px,2vw,32px)}
+@media(max-width:680px){[data-records] span{display:none}[data-records]{min-width:32px}header [data-records]{margin-right:9px}}

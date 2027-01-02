@@ -1,4 +1,13 @@
-# The Institute 0.8.1 · Steel & Standards
+# The Institute 0.8.2 · Steel & Standards
+
+## 0.8.2
+
+- Last Stand continues until the hall falls. Attacks change direction, run in several ranks and reuse a bounded army. The score counts waves cleared, then raiders defeated.
+- Launch from Cat’N Mice to save personal records and compare the ten solo and co-op difficulty boards. Each online player uses their own profile. Windows keeps local records.
+- Choose Build → Fort with 35 timber. Seven palisades and two towers cost 55 in total. The crew works in 5-timber stages. Return to the rear bench after an attack to finish the job.
+- Both co-op players can build, join a crew and repair gates. Only player one can order troops. Each player has 30 slots.
+- Defend position sends up to two archers to each nearby tower. A palisade has 150 HP, an archer tower 300 and a watchtower 360. Friendly blades, arrows and blocked soldiers leave defenses intact.
+
 
 ## 0.8.1
 
