@@ -8,7 +8,7 @@ Extract the whole Windows ZIP and open **The-Institute.exe**. Keep **The-Institu
 
 **Music**  Press **[** to lower music or **]** to raise it. You can also click Music in the gallery or in help. On a controller, open help and press D-pad down. Choose Off, Soft, Normal or Full. F3 or X in help toggles all sound. In a browser, click the game to unlock audio.
 
-**Follow the standard**  A falling brass call means your flag is in enemy hands or still loose in the field. The music lifts when you recover it or carry a rival flag home. If both happen together, the run home takes priority and the theft horn still sounds. Split-screen and online partners hear one shared mix.
+**Follow the standard**  A falling brass call means your flag is in enemy hands or still loose in the field. The music lifts when you recover it or carry a rival flag home. If both happen together, the run home takes priority and the theft horn still sounds. Local split screen shares one mix. Each online player hears sound from their own device.
 
 War hammers, tridents and greatswords rotate through melee supply drops. Look for them more often after six minutes and again after ten.
 
@@ -65,7 +65,7 @@ In a campaign, each leader starts with a training sword and a house tunic. Look 
 
 ### Last Stand
 
-Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall for as many waves as you can. The invaders win if they hold the standard uncontested for eight seconds. Step inside the gold ring around the standard to halt their progress. The ring turns red when the enemy controls it and blue when contested. Clear the ring to reverse their progress.
+Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall for as many waves as you can. A raider on foot can take your flag from the hall. Chase the carrier through the courtyard. You lose only if a raider gets outside the castle with the flag.
 
 1. **Prepare.** You have 22 seconds. P1 commands and starts with a spear. The other players serve as soldiers. Everyone carries a House blade, a recurve bow and a trident. Check the courtyard chest for armor, more weapons and arrows. Your archers take the walls.
 2. **Watch the roads.** Red markers indicate the next approach. The vanguard comes down the center, then the east and west wings attack in turn. Two mounted soldiers lead the fourth wave. Wave five brings cavalry down all three roads. After that, the approaches rotate and the breaks shorten. Up to 40 raiders attack at once. The last three enemies appear on your compass. Wave three arrives in two groups. Later waves can bring three groups down the roads. Watch for reinforcements before you leave the gate.
@@ -84,7 +84,7 @@ Online partners each use their own signed-in profile, including when joining by 
 | Imperial | 20 | 14 / 18 / 22 / 28 / 35 | 22 s |
 | Conqueror | 15 | 16 / 20 / 24 / 30 / 37 | 19 s |
 
-Co-op adds three raiders per wave. Allies in the table are soldiers, in addition to the players. Start with Standard if you want time to ride out and regroup between attacks.
+Each extra player adds three raiders per wave, up to 40 raiders in total. Allies in the table are soldiers, in addition to the players. Start with Standard if you want time to ride out and regroup between attacks.
 
 ### Rival houses
 
