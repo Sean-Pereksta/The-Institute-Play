@@ -1,5 +1,12 @@
 # The Institute · Steel & Standards
 
+## 0.9.2 · Five-House Campaign
+
+* Chrome can now present a frame without waiting for a general graphics state query. The browser still uses the actual clipping state for each frame.
+* The game prepares more of the soldiers’ uniforms, forge glow and broken gate debris during loading.
+* If the browser stops accepting the original click while the armies load, click inside the battle to capture the mouse.
+* Returning players can reuse unchanged game data when a small update shifts the position of the artwork in the download.
+
 ## 0.9.1 · Smoother browser battles
 
 * Solo browser matches can catch up by two simulation steps per frame again. Online rooms retain the three-step limit. Both run at 30 simulation ticks per second.

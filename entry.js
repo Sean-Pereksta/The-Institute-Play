@@ -62,7 +62,7 @@ function launch() {
   frame = document.createElement('iframe');
   frame.title = 'The Institute game';
   frame.allow = 'autoplay; fullscreen; gamepad';
-  frame.src = 'battle/index.html?v=091' + (params.has('meter') ? '&meter' : '');
+  frame.src = 'battle/index.html?v=092' + (params.has('meter') ? '&meter' : '');
   $('arena').append(frame);
   frame.focus();
 }
