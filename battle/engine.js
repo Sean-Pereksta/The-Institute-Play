@@ -157,7 +157,7 @@ async function boot() {
   if (missing.length) throw Error('This browser needs '+missing.join(', ')+'. Enable hardware acceleration or use another browser.');
   show(3,'Loading the game',MB(index.transfer)+' MB including engine files');
   const engine = new Engine({
-    executable:'game',canvas,canvasResizePolicy:online?0:2,focusCanvas:true,ensureCrossOriginIsolationHeaders:false,
+    executable:'game',canvas,canvasResizePolicy:2,focusCanvas:true,ensureCrossOriginIsolationHeaders:false,
     fileSizes:{'game.wasm':index.files['game.wasm'][0]},
     onPrint:log,
     onPrintError:(...args)=>{

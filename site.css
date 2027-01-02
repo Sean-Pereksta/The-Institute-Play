@@ -125,3 +125,5 @@ dt{color:#e5edf3}dd{text-align:right;color:var(--honey);font-weight:600}
 [data-records][data-state=retry] svg,[data-records][data-state=changed] svg{color:#fda88e}
 header [data-records]{margin-left:auto;margin-right:clamp(12px,2vw,32px)}
 @media(max-width:680px){[data-records] span{display:none}[data-records]{min-width:32px}header [data-records]{margin-right:9px}}
+
+:where(button,a)[data-pad]:focus{outline:3px solid #ffe2a2;outline-offset:4px}

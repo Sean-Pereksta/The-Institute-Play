@@ -8,7 +8,7 @@ const shortcuts = [
   ["Lock on / release", "Tap or hold N", "Tap or hold R3"],
   ["Strike / heavy", "Tap or hold left click", "Tap or hold RT"],
   ["Parry / guard", "Tap or hold right click", "Tap or hold LT"],
-  ["Front kick", "Both mouse buttons", "LT + RT"],
+  ["Front kick", "Tap both mouse buttons", "Tap L2 + R2 (LT + RT)"],
   ["Dodge", "Q", "B"],
   ["Interact / mount", "E", "X"],
   ["Switch / inventory", "R / U", "Tap or hold Y"],
@@ -61,7 +61,7 @@ function launch() {
   frame = document.createElement('iframe');
   frame.title = 'The Institute game';
   frame.allow = 'autoplay; fullscreen; gamepad';
-  frame.src = 'battle/index.html?v=082' + (params.has('meter') ? '&meter' : '');
+  frame.src = 'battle/index.html?v=090' + (params.has('meter') ? '&meter' : '');
   $('arena').append(frame);
   frame.focus();
 }
@@ -133,3 +133,33 @@ else fetch('battle/index.json').then(r=>r.json()).then(data=>{
   if (data.transfer > 0) $('transfer').textContent = Math.ceil(data.transfer / 1000000) + ' MB in browser';
 }).catch(()=>{});
 
+
+// The landing screen and its dialogs use the same controls as the rooms.
+let lastPad='',padRepeat=0;
+function navigateLanding(t){
+  requestAnimationFrame(navigateLanding);
+  if(document.hidden)return;
+  const modal=document.querySelector('dialog[open]');
+  if(!modal&&frame)return;
+  let pad;
+  try{pad=Array.from(navigator.getGamepads()).find(p=>p?.connected);}catch{return;}
+  if(!pad)return;
+  const down=i=>pad.buttons[i]?.pressed;
+  const [x=0,y=0]=pad.axes;
+  const k=down(1)?'back':down(0)||down(9)?'ok':down(12)||down(14)||y<-.62||x<-.62?'prev':down(13)||down(15)||y>.62||x>.62?'next':'';
+  if(!k||document.documentElement.dataset.records){lastPad=k;return;}
+  if(lastPad===k&&(t<padRepeat||k==='ok'||k==='back'))return;
+  padRepeat=t+(lastPad===k?140:360);lastPad=k;
+  if(k==='back'){if(modal)modal.close();return;}
+  const scope=modal||$('landing');
+  const list=[...scope.querySelectorAll('a[href],button:not(:disabled)')].filter(el=>el.getClientRects().length);
+  const i=list.indexOf(document.activeElement);
+  if(k==='ok'&&i>=0){list[i].click();return;}
+  const selected=i<0?(modal?list[0]:$('launch')):list[(i+list.length+(k==='prev'?-1:1))%list.length];
+  if(!selected)return;
+  document.querySelector('[data-pad]')?.removeAttribute('data-pad');
+  selected.setAttribute('data-pad','');
+  selected.focus({preventScroll:true});selected.scrollIntoView({block:'nearest'});
+}
+window.addEventListener('pointerdown',()=>document.querySelector('[data-pad]')?.removeAttribute('data-pad'),true);
+requestAnimationFrame(navigateLanding);

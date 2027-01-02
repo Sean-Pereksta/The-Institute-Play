@@ -1,5 +1,13 @@
 # The Institute 0.8.2 · Steel & Standards
 
+## 0.9.0 · Five Houses
+
+* Online rooms support two to five players. Lead separate Houses in Campaign, split across two teams in Duel or stand together in co-op. Each House has one captain. Everyone can build.
+* Play Last Stand until a raider carries the flag beyond the keep. Strike the carrier and touch the fallen flag to return it. Each player count has its own rankings on each difficulty.
+* Each device renders its own view, starts movement and attacks locally and mixes its own sound. Pick a graphics setting on your own screen from Controls.
+* A perfect parry leaves a longer opening and a blue cue for a counter. Tap L2 and R2 together to kick. A short approach step closes a small gap, and a sidestep can still beat the kick.
+* Both long weapons make space on a light attack. Spears push farther. A trident shove slows an immediate rush back in. A charged thrust can still catch a sidestep.
+
 ## 0.8.2
 
 - Last Stand continues until the hall falls. Attacks change direction, run in several ranks and reuse a bounded army. The score counts waves cleared, then raiders defeated.

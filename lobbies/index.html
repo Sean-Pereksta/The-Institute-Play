@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#0b1522">
 <title>Online lobbies • The Institute</title>
 <link rel="icon" href="../eagle.svg">
-<link rel="stylesheet" href="../site.css?v=082">
-<link rel="stylesheet" href="rooms.css?v=082">
-<script defer src="../records.js?v=082"></script>
-<script defer src="rooms.js?v=082"></script>
+<link rel="stylesheet" href="../site.css?v=090">
+<link rel="stylesheet" href="rooms.css?v=090">
+<script defer src="../records.js?v=090"></script>
+<script defer src="rooms.js?v=090"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -26,7 +26,7 @@
   <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
   <a class="back-lobby" href="https://catnmice.com/" target="_top">Cat’N Mice</a>
  </header>
- <div id="intro"><img src="../eagle.svg" alt=""><div><p class="kicker">Steel &amp; Standards</p><h1>Online lobbies</h1></div></div>
+ <div id="intro"><img src="../eagle.svg" alt=""><div><p class="kicker">Steel &amp; Standards &nbsp; / &nbsp; 2–5 players</p><h1>Online lobbies</h1></div></div>
  <div id="notice" role="alert" hidden></div>
  <section id="chooser">
   <form id="create" class="folio">
@@ -40,7 +40,7 @@
     <label><input name="mode" type="radio" value="coop" checked><span><svg><use href="#shield"/></svg>Co-op</span></label>
     <label><input name="mode" type="radio" value="rival"><span><svg><use href="#cross"/></svg>Competitive</span></label>
    </fieldset>
-   <p id="hint">Fight for one House. You command the army and your guest fights as a soldier.</p>
+   <p id="hint">Fight for one House. The host commands the army. All five players can build.</p>
    <div class="pair">
     <label>Your House<select id="house" aria-label="Your House"></select></label>
     <label>Your fighter<select id="face"></select></label>
@@ -56,6 +56,7 @@
     <h2>Join by code</h2>
     <div class="code-entry">
      <input id="code" type="text" inputmode="numeric" autocomplete="off" placeholder="0000" maxlength="4" pattern="[0-9]{4}" required aria-label="Four-digit room code">
+     <button type="button" id="codePad" aria-label="On-screen keypad" title="Open keypad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><path d="M5 5h.1M12 5h.1M19 5h.1M5 12h.1M12 12h.1M19 12h.1M5 19h.1M12 19h.1M19 19h.1"/></svg></button>
      <button class="alternate" id="join" type="submit">Join</button>
     </div>
    </form>
@@ -68,16 +69,14 @@
    <div><p class="kicker" id="rules"></p><h2 id="title"></h2></div>
    <button id="invite" title="Copy invitation link"><span>Invite code</span><b id="number"></b><svg><use href="#copy"/></svg></button>
   </div>
-  <div id="seats">
-   <div id="first" class="place">
-    <div class="standard"><img src="../eagle.svg" alt=""></div>
-    <div><p class="kicker">P1 &nbsp;•&nbsp; Commander</p><h3></h3><p class="detail"></p></div>
-   </div>
-   <div id="second" class="place">
-    <div class="standard"><img src="../eagle.svg" alt=""></div>
-    <div><p class="kicker" id="role"></p><h3></h3><p class="detail"></p></div>
-   </div>
-  </div>
+  <p id="tally" class="kicker"></p>
+  <div id="seats" aria-live="polite"></div>
+  <template id="seat">
+    <article class="place">
+      <div class="standard"><img src="../eagle.svg" alt=""></div>
+      <div><p class="kicker"></p><h3></h3><p class="detail"></p><p class="state"></p></div>
+    </article>
+  </template>
   <div class="pair" id="chooseGuest" hidden>
    <label>Your House<select id="guestHouse"></select></label>
    <label>Your fighter<select id="guestFace"></select></label>
@@ -85,15 +84,14 @@
   <div class="brief"><p id="objective"></p><p id="message" role="status"></p></div>
   <div id="roomActions"><button class="alternate" id="cancel">Leave lobby</button><button class="main" id="ready" disabled>Ready</button></div>
  </section>
-  <p id="padTip" hidden>D-pad up/down to move · Left/right to choose · A to select</p>
- <p id="network">The host runs the battle. Use a desktop browser and a fast connection. The two devices connect directly and can see each other’s network address. Choose Code only to invite friends.</p>
+ <p id="padTip" hidden>↑ ↓ Move &nbsp; · &nbsp; ← → Choose &nbsp; · &nbsp; A Select &nbsp; · &nbsp; B Back &nbsp; · &nbsp; X Enter code</p>
+ <p id="network">Each player renders their own view. Use a desktop browser with WebGL 2. Direct connections share network addresses with the host. Choose Code only for a private game.</p>
  <noscript>Enable JavaScript to join a match.</noscript>
 </main>
 <section id="field" hidden>
  <div id="tools">
   <button id="leave"><svg><use href="#back"/></svg>Leave</button>
   <span id="assignment"></span>
-  <button id="unmute" hidden>Enable sound</button>
   <span id="ping" title="Round trip time"></span>
   <button type="button" data-records title="Last Stand records"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11V8q0 7-5.5 7T6.5 8ZM6.5 5H2.4q0 7 5.7 7M17.5 5h4.1q0 7-5.7 7M12 15v5M7.5 21h9"/></svg><span>Records</span></button>
   <button id="help">Controls</button>
@@ -101,26 +99,31 @@
  </div>
  <div id="arena">
   <div id="view">
-   <video id="video" playsinline autoplay tabindex="0" aria-label="Player 2. Click to control your soldier." hidden></video>
    <div id="loading" hidden><img src="../eagle.svg" alt=""><h2 id="loadTitle">Entering the valley</h2><progress id="progress" max="100" value="1"></progress><p id="loadDetail"></p></div>
   </div>
   <span id="prompt" hidden>Click to look around or use your controller</span>
   <div id="stalled" role="status" hidden><h2 id="pause">Reconnecting</h2><p id="reason"></p><button class="main" id="return" hidden>Return to lobbies</button></div>
  </div>
 </section>
+<dialog id="padKeys" aria-labelledby="keyHeading">
+ <h2 id="keyHeading"></h2><output id="typed"></output><div id="keyGrid"></div>
+ <div class="actions"><button id="closeKeys" class="alternate">Cancel</button><span>B Back &nbsp; · &nbsp; X Delete</span></div>
+</dialog>
 <dialog id="manual">
  <h2 id="heading">In the field</h2><p id="blurb"></p>
  <dl>
   <dt>Move &amp; look</dt><dd>WASD, mouse  /  sticks</dd>
   <dt>Attack &amp; guard</dt><dd>Left, right click  /  RT, LT</dd>
-   <dt>Guard kick</dt><dd>Both mouse buttons  /  LT + RT</dd>
+   <dt>Guard kick</dt><dd>Tap both mouse buttons  /  L2 + R2 (LT + RT)</dd>
    <dt>Lock on</dt><dd>N or middle click &nbsp;/&nbsp; R3</dd>
    <dt>Dodge · Jump</dt><dd>Q · Space &nbsp;/&nbsp; B · A</dd>
    <dt>Use or mount</dt><dd>E &nbsp;/&nbsp; X</dd>
-   <dt>Switch · Pack</dt><dd>R · I &nbsp;/&nbsp; Tap · Hold Y</dd>
+   <dt>Switch · Pack</dt><dd>R · U &nbsp;/&nbsp; Tap · Hold Y</dd>
    <dt>Map · Skills</dt><dd>M · F7 &nbsp;/&nbsp; Tap · Hold View</dd>
    <dt class="order">Call &amp; command</dt><dd class="order">Hold C + G &nbsp;/&nbsp; LB + RB</dd>
-  <dt>Release mouse</dt><dd>Esc</dd>
+  <dt>Build</dt><dd>B &nbsp;/&nbsp; Build in command wheel</dd>
+  <dt><label for="graphics">This screen</label></dt><dd><select id="graphics" aria-label="Local graphics"><option value="3">Adaptive</option><option value="2">Speed</option><option value="1">Balanced</option><option value="0">Detail</option></select></dd>
+   <dt>Release mouse</dt><dd>Esc</dd>
  </dl>
  <div class="actions"><button class="alternate" id="end">Leave match</button><button class="main" id="resume">Resume</button></div>
 </dialog>

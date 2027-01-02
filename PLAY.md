@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.8.2
+Steel & Standards 0.9.0
 
 ## Quick start
 
@@ -22,13 +22,14 @@ Look for two equipment caches, deer, ore, wood and three horses on your side of 
 
 ### Play together
 
-**Online**  Use matching 0.8.2 Online folders on both Windows PCs. Extract each copy, open **Start-Online.exe** and leave it running. Keep the two extracted folders beside one another to open that lobby from the Windows gallery with **O** or by holding **View** and releasing. Pick Last Stand for co-op defense. Campaign and Duel also support competitive play. The host runs the simulation and streams the guest’s view and game audio.
+**Online**  Open **Online lobbies** from the browser or press **O** in the gallery. If you downloaded the Online folder, extract the whole folder and open **Start-Online.exe**. Each person uses their own browser. Check the room’s capacity before sharing the code.
 
-1. Choose **Co-op** or **Competitive**, then pick your House, fighter and enemy skill. Create a public lobby to appear in the list, or select **Code only** and share the four digits. Click the code to copy the invitation.
-2. The guest picks a fighter and presses **Ready**. In Competitive the guest also chooses a rival House. The host starts the match. Allow time for the host's first download and castle setup.
-3. Click inside the game to look around. Both online seats use the first keyboard layout, including **F7** for skills. **Tab** opens the online controls. The battle continues while they are open. Use **Leave** to end the match.
+1. Choose **Campaign**, **1v1 Duel** or **Last Stand**. Choose your House and fighter, set the difficulty and create a public or code-only room. Select the four digits to copy an invitation.
+2. In competitive Campaign each player commands one House. In competitive Duel the first and second players captain the two Houses. Later arrivals alternate sides, so five players fight three against two. In co-op everyone defends the host’s House. Anyone can build or repair. Only captains issue troop orders.
+3. Use the left stick or D-pad to move. Left and right change a setting. **A** accepts, **B** goes back and **X** opens the code keypad. Each guest marks **Ready**. The host starts once everyone has joined.
+4. Click inside the view or use a controller. Every online player uses the first keyboard layout, including **F7** for skills. **Tab** or **Start** opens controls and graphics for this screen. Choose **Speed** on slower hardware or **Detail** for maximum clarity. Your team keeps playing while this menu is open.
 
-Use a desktop browser with hardware acceleration. Host on the faster computer and keep its tab active. Direct connections can expose your network address to the other player and some networks block them. A brief disconnect pauses the match. A guest can try refreshing the same tab to reconnect. Closing the host tab ends the battle.
+Use a desktop browser with hardware acceleration. Host on the faster computer and keep its tab active. Each browser draws the battlefield and handles local movement, camera, attack animations and sound. The host settles hits, orders, supplies and victory. Direct connections can expose network addresses to other players and some networks block them. A guest can try refreshing the same tab to reconnect. Closing the host tab ends the battle.
 
 **Split screen**  Press **2** or D-pad up. Change seats with **T** or D-pad down, and change Houses with **Q** or the shoulder buttons. Click **Mode** or press **M** or **D-pad up** again to switch between Co-op and Competitive. Co-op shares one House. Competitive gives each player a House. Selecting the other player’s crest swaps sides. **Enter** or **A** starts the selected battle. Last Stand keeps both players on the same side.
 
@@ -66,12 +67,12 @@ In a campaign, each leader starts with a training sword and a house tunic. Look 
 
 Press **F8** in the gallery or select **Last Stand**. Choose Solo or Co-op and pick your House. The mountains surround a single keep. Defend the standard in its hall for as many waves as you can. The invaders win if they hold the standard uncontested for eight seconds. Step inside the gold ring around the standard to halt their progress. The ring turns red when the enemy controls it and blue when contested. Clear the ring to reverse their progress.
 
-1. **Prepare.** You have 22 seconds. P1 commands and starts with a spear. P2 is a soldier with a gladius and scutum. Both carry a House blade, a recurve bow and a trident. Check the courtyard chest for armor, more weapons and arrows. Your archers take the walls.
+1. **Prepare.** You have 22 seconds. P1 commands and starts with a spear. The other players serve as soldiers. Everyone carries a House blade, a recurve bow and a trident. Check the courtyard chest for armor, more weapons and arrows. Your archers take the walls.
 2. **Watch the roads.** Red markers indicate the next approach. The vanguard comes down the center, then the east and west wings attack in turn. Two mounted soldiers lead the fourth wave. Wave five brings cavalry down all three roads. After that, the approaches rotate and the breaks shorten. Up to 40 raiders attack at once. The last three enemies appear on your compass. Wave three arrives in two groups. Later waves can bring three groups down the roads. Watch for reinforcements before you leave the gate.
 3. **Repair in the break.** Clear a wave to receive 12 timber, 4 ore, 20 food and up to 42 HP of healing. Captains get at least 24 arrows. Fallen allies rally within four seconds. Repair delays lift for both gates. Check the courtyard chest after waves two and four for upgraded armor, weapons and bows. The garrison also receives better equipment as the siege progresses. Use **B**, then **E**, or D-pad left and **A**. Join a teammate on the same job to speed it up.
-4. **Hold the hall.** Each clear adds one wave to your score. If the invaders take the hall, kills from that last wave still count. Losing a gate alone never ends the battle. A fallen player returns after 14 seconds during an assault. Your House keeps fighting while you recover.
+4. **Stop the escape.** Raiders must steal your standard and carry it outside the keep to win. Knock down the carrier and touch the dropped flag before another raider takes it. You can still win the wave after both gates fall. Each clear scores a wave, and kills made during the last wave count. A fallen defender returns after 14 seconds during an assault.
 
-**Records.** Sign in to [Cat’N Mice](https://catnmice.com/lobby/lobby.html) before launching The Institute. A new best saves after each wave and when the hall falls. Open **Records** above the game or **Rankings → All game standings** in the lobby. The board counts completed waves first and raiders defeated second. Each difficulty has its own Solo and Co-op boards. Ties share a place.
+**Records.** Sign in to [Cat’N Mice](https://catnmice.com/lobby/lobby.html) before launching The Institute. A new best saves after each wave and when a raider escapes with the flag. Open **Records** above the game or **Rankings → All game standings** in the lobby. The board counts completed waves first and raiders defeated second. Each difficulty has separate boards for one, two, three, four and five players. Ties share a place.
 
 Online partners each use their own signed-in profile, including when joining by invitation. A shared screen saves one co-op result to the launching profile. Guest runs stay unranked. If you change accounts, reopen the game before starting another scored run. The Windows build keeps personal bests locally. Use the Cat’N Mice lobby for online records.
 
@@ -275,7 +276,7 @@ Tap **C**, **LB**, or player two’s **Num 7** to clear your selection. This kee
 
 ### Guard and archery
 
-Turn toward the attacker. Tap right click or **LT** on the **green star** to parry, then attack to counter. Within 28° of center, you have the full 188 milliseconds before contact. At 44° that drops to roughly 113 milliseconds. Beyond that angle, a perfect parry is out of reach. A quick counter gets a short step toward the opponent you just parried if you keep them lined up. Further around your shoulder you can still block within reach of your guard, especially with a shield. You cannot parry a cut from behind.
+Turn toward the attacker. Tap right click or **LT** on the **green star** to parry, then attack as the blue counter mark drains. A perfectly parried foe stays open for about three quarters of a second. Within 28° of center, you have the full 188 milliseconds before contact. At 44° that drops to roughly 113 milliseconds. Beyond that angle, a perfect parry is out of reach. A quick counter gets a short step toward the opponent you just parried if you keep them lined up. Further around your shoulder you can still block within reach of your guard, especially with a shield. You cannot parry a cut from behind.
 
 A tap on the **yellow shield** protects you from one blow for up to 325 milliseconds, or 425 with Long Guard. Hold to keep blocking. Face a cut squarely to save energy. A normal sword block costs 22 guard and a heavy block costs 42. A shield reduces those costs to 15 and 35. Three heavy hits can break a standard full guard. Time a parry or dodge to save it. Press **Q** with a direction to dodge. While choosing a building, **Q** cycles the plans instead.
 
@@ -465,11 +466,11 @@ Tap **middle mouse**, **N**, **R3** or player two’s **O** to lock on. Aim towa
 
 **Tap to cut.** The first movement starts on the press. Hold for about a quarter-second to commit to a heavy strike. A guard or dodge in the first instant can cancel a cut for stamina. During recovery the game remembers a legal next action for up to 120 ms. A well-timed sidestep moves you out of the blade’s path. Combat dodges have no automatic immunity.
 
-**Front kick.** From the ground, press both mouse buttons or both triggers together. Local keyboard P2 presses Num 0 and Num . together. Watch for the rising knee. After a visible windup the heel drives through a guard, costs 18 stamina and leaves a covered opponent open for about 0.8 seconds. Step sideways during the windup. A kick at the top of the stairs can send a fighter tumbling.
+**Front kick.** From the ground, tap both mouse buttons or **L2 + R2** together. Your fighter judges the distance once and can take a short step toward a nearby enemy. Local keyboard P2 presses Num 0 and Num . together. Watch for the rising knee. After a visible windup the heel drives through a guard, costs 18 stamina and leaves a covered opponent open for about 0.8 seconds. Step sideways during the windup. A kick at the top of the stairs can send a fighter tumbling.
 
 **Make space.** Tap attack when a foe crowds the point of a spear or trident. A short two-handed shove creates room. The haft deals no damage and a tip graze deals one quarter of a thrust. A well-timed parry can stop it. Other weapons use compact strikes at close range, including a shield bump, pommel jab and bow push.
 
-**Choose a polearm.** The spear has the strongest shove and 25% more knockback on ordinary grounded hits. Hold attack for a straight heavy trident thrust to catch a sidestep. The middle tine deals full damage. An outside tine deals 70% and holds slightly longer. The brief catch slows sideways movement by 35%. You can still guard, retreat or dodge. After release the target resists another catch for 1.5 seconds.
+**Choose a polearm.** The spear has the strongest shove and the most knockback on ordinary grounded hits. A trident shove checks a rush back in for a moment without preventing retreat. Hold attack for a straight heavy trident thrust to catch a sidestep. The middle tine deals full damage. An outside tine deals 70% and holds slightly longer. The brief catch slows sideways movement by 35%. You can still guard, retreat or dodge. After release the target resists another catch for 1.5 seconds.
 
 **Shape a cut.** Strafe left or right to choose the opening side with a blade. Back up with a House blade, gladius or training sword for a short thrust. Paired blades alternate two faster contacts, and linking the next pair speeds up the flurry.
 

@@ -2,26 +2,34 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.8.2** is a third-person siege game for solo play, local split screen or two players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.9.0** is a third-person siege game for solo play, local split screen or up to five players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
-[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.8.2/The-Institute-0.8.2-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
+[Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.9.0/The-Institute-0.9.0-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 438 MB and expands to 1.15 GB. The release includes a SHA-256 checksum.
 
-## What changed in 0.8.2
+## 0.9.0 · Five Houses
+
+* Online rooms support two to five players. Lead separate Houses in Campaign, split across two teams in Duel or stand together in co-op. Each House has one captain. Everyone can build.
+* Play Last Stand until a raider carries the flag beyond the keep. Strike the carrier and touch the fallen flag to return it. Each player count has its own rankings on each difficulty.
+* Each device renders its own view, starts movement and attacks locally and mixes its own sound. Pick a graphics setting on your own screen from Controls.
+* A perfect parry leaves a longer opening and a blue cue for a counter. Tap L2 and R2 together to kick. A short approach step closes a small gap, and a sidestep can still beat the kick.
+* Both long weapons make space on a light attack. Spears push farther. A trident shove slows an immediate rush back in. A charged thrust can still catch a sidestep.
+
+## Earlier updates
 
 [Play from Cat’N Mice](https://catnmice.com/lobby/lobby.html) · [Last Stand records](https://catnmice.com/game/the-institute/?scores=1)
 
 - Last Stand continues until the hall falls. Attacks change direction, run in several ranks and reuse a bounded army. The score counts waves cleared, then raiders defeated.
-- Launch from Cat’N Mice to save personal records and compare the ten solo and co-op difficulty boards. Each online player uses their own profile. Windows keeps local records.
+- Launch from Cat’N Mice to save personal records and compare the 25 boards for each party size and difficulty. Each online player uses their own profile. Windows keeps local records.
 - Choose Build → Fort with 35 timber. Seven palisades and two towers cost 55 in total. The crew works in 5-timber stages. Return to the rear bench after an attack to finish the job.
-- Both co-op players can build, join a crew and repair gates. Only player one can order troops. Each player has 30 slots.
+- All co-op players can build, join a crew and repair gates. Only player one can order troops. Each player has 30 slots.
 - Defend position sends up to two archers to each nearby tower. A palisade has 150 HP, an archer tower 300 and a watchtower 360. Friendly blades, arrows and blocked soldiers leave defenses intact.
 
 
 Music follows the fight. The lyre and flute give way to low brass when an enemy takes your standard. A faster string line follows the run home with a flag. Choose **Music** in the gallery or press **[** and **]** to set its level. The master sound toggle stays in the field manual. Listen for different sounds on shield hits, deflections and close shoves.
 
-**Campaign**, **1v1 Duel** and **Last Stand** are the three battlefields. In Last Stand, hold a mountain keep against endless waves. Play solo, share a screen or take the walls with a friend [online](https://sean-pereksta.github.io/The-Institute-Play/lobbies/?stand=1). Enemies can win by occupying the hall alone for eight seconds.
+**Campaign**, **1v1 Duel** and **Last Stand** are the three battlefields. In Last Stand, hold a mountain keep against endless waves. Play solo, share a screen or take the walls with a friend [online](https://sean-pereksta.github.io/The-Institute-Play/lobbies/?stand=1). Raiders must capture your standard and escape the keep.
 
 Press **F6 / L3** to enter the **Practice Range**. Pick a weapon at the rack, chase the moving target or practice from horseback. At close range a spear creates space and a heavy trident thrust can check a sidestep. Press attack and guard together to kick. Face the incoming blow to parry and strike back.
 
@@ -55,11 +63,11 @@ On Windows, try **Speed** at 1280 × 720. Press **F9** to change the graphics mo
 
 Open **Online lobbies** in a desktop browser, or press **O** in the Windows gallery. Create a public room or share the four-digit code of a private room with a friend. Pick your fighter, have the guest press **Ready**, then launch the campaign from the host.
 
-* **Co-op** puts both players in one House. P1 commands the army. P2 fights as a soldier with their own skills, inventory and equipment.
+* **Co-op** puts everyone in one House. The host commands the army. Everyone can build, fight, resupply and equip gear.
 * **Competitive** puts the two captains in rival Houses with independent armies.
 * **Local split screen** uses the same campaign rules. Pick the same House for co-op or different Houses for competition.
 
-The game downloads about 224 MB on the first browser launch. Use the faster computer to host. It renders both views and streams the guest's view and game audio to their device. Keep the host tab open. Direct connections can reveal network addresses to both players and may be blocked on some networks.
+The first browser download is about 225 MB. Use the faster computer to host. Every device renders one full view and controls its own sound. A guest can refresh the same tab to reconnect. Closing the host tab ends the game.
 
 ## Longbow
 
