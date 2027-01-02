@@ -46,6 +46,7 @@ document.querySelectorAll('[data-controls]').forEach(b => b.onclick = () => {
   try { pad = navigator.getGamepads && Array.from(navigator.getGamepads()).some(p => p?.connected); } catch {}
   bindings(pad ? 2 : controls);
   help.showModal();
+  pollLanding();
 });
 function focusGame() {
   if (frame && !document.querySelector('dialog[open]')) {
@@ -61,7 +62,7 @@ function launch() {
   frame = document.createElement('iframe');
   frame.title = 'The Institute game';
   frame.allow = 'autoplay; fullscreen; gamepad';
-  frame.src = 'battle/index.html?v=090' + (params.has('meter') ? '&meter' : '');
+  frame.src = 'battle/index.html?v=091' + (params.has('meter') ? '&meter' : '');
   $('arena').append(frame);
   frame.focus();
 }
@@ -77,12 +78,14 @@ function finish() {
     history.replaceState(null,'',location.pathname + (params.size ? '?' + params : ''));
   }
   $('launch').focus({preventScroll:true});
+  pollLanding();
 }
 $('launch').onclick = launch;
 $('leave').onclick = () => {
   if (!playing) return finish();
   $('confirm').returnValue = 'keep';
   $('confirm').showModal();
+  pollLanding();
 };
 $('confirm').onclose = () => $('confirm').returnValue === 'exit' ? finish() : focusGame();
 window.addEventListener('message', event => {
@@ -111,6 +114,7 @@ $('fullscreen').onclick = async () => {
 document.addEventListener('fullscreenchange', focusGame);
 $('watch').onclick = () => {
   $('cinema').showModal();
+  pollLanding();
   if (!$('film').src) $('film').src = 'highlights.mp4';
   $('film').play().catch(()=>{});
 };
@@ -135,12 +139,20 @@ else fetch('battle/index.json').then(r=>r.json()).then(data=>{
 
 
 // The landing screen and its dialogs use the same controls as the rooms.
-let lastPad='',padRepeat=0;
-function navigateLanding(t){
+// The battle owns controller input while the landing screen is hidden.
+// Poll again when a dialog opens, the tab returns or the player leaves.
+let lastPad='',padRepeat=0,padScheduled=false;
+function pollLanding(){
+  if(padScheduled||document.hidden)return;
+  padScheduled=true;
   requestAnimationFrame(navigateLanding);
+}
+function navigateLanding(t){
+  padScheduled=false;
   if(document.hidden)return;
   const modal=document.querySelector('dialog[open]');
   if(!modal&&frame)return;
+  pollLanding();
   let pad;
   try{pad=Array.from(navigator.getGamepads()).find(p=>p?.connected);}catch{return;}
   if(!pad)return;
@@ -162,4 +174,5 @@ function navigateLanding(t){
   selected.focus({preventScroll:true});selected.scrollIntoView({block:'nearest'});
 }
 window.addEventListener('pointerdown',()=>document.querySelector('[data-pad]')?.removeAttribute('data-pad'),true);
-requestAnimationFrame(navigateLanding);
+document.addEventListener('visibilitychange',pollLanding);
+pollLanding();

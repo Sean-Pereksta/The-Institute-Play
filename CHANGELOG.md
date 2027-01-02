@@ -1,4 +1,13 @@
-# The Institute 0.8.2 · Steel & Standards
+# The Institute · Steel & Standards
+
+## 0.9.1 · Smoother browser battles
+
+* Solo browser matches can catch up by two simulation steps per frame again. Online rooms retain the three-step limit. Both run at 30 simulation ticks per second.
+* The game prepares the gate glow, shafts of light and weapon sparks during loading. Closed hall doors hide furniture and flames until the doors open, and the camera can skip individual courtyard decorations outside the view.
+* Distant mountains in Duel and Last Stand use fewer triangles. Roads, collision, troop counts and weapon timing stay the same.
+* On high-resolution screens, Adaptive and Speed limit the number of pixels drawn for the solo 3D view. The interface stays at screen resolution. The launcher stops reading the controller while the battle has control.
+
+The Windows download remains at 0.9.0.
 
 ## 0.9.0 · Five Houses
 

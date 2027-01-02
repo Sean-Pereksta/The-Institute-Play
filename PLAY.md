@@ -1,6 +1,6 @@
 # The Institute · Steel & Standards
 
-Steel & Standards 0.9.0
+Steel & Standards · Browser 0.9.1 · Windows 0.9.0
 
 ## Quick start
 

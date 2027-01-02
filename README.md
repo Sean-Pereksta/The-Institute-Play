@@ -2,11 +2,15 @@
 
 ![A mounted supply party runs into a spear line on the bridge to Thunderhold](bridge.webp)
 
-**Steel & Standards · 0.9.0** is a third-person siege game for solo play, local split screen or up to five players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
+**Steel & Standards · 0.9.1** is a third-person siege game for solo play, local split screen or up to five players online. In Campaign, five Houses each field twenty soldiers on the first four difficulties. Your captain can lead a charge, stop a flag thief or leave the fight to bring home a load of iron. The battle continues either way.
 
 [Play in your browser](https://sean-pereksta.github.io/The-Institute-Play/) · [Online lobbies](https://sean-pereksta.github.io/The-Institute-Play/lobbies/) · [Get the Windows x64 build](https://github.com/Sean-Pereksta/The-Institute-Play/releases/download/v0.9.0/The-Institute-0.9.0-Windows.zip) · [Search the field manual](https://sean-pereksta.github.io/The-Institute-Play/manual.html) · [Text edition](PLAY.md) · [Release notes](CHANGELOG.md)
 
 Extract the entire Windows ZIP, open the folder and run **The-Institute.exe**. Keep the data pack and the two subfolders next to the executable. A Windows download is about 438 MB and expands to 1.15 GB. The release includes a SHA-256 checksum.
+
+## 0.9.1 · Browser performance
+
+The browser now prepares gate effects before battle and draws less hidden scenery in castles and on the mountain pass. [Read the changes](CHANGELOG.md). The Windows download remains at 0.9.0.
 
 ## 0.9.0 · Five Houses
 
